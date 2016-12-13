@@ -1,5 +1,5 @@
 ### Sistema operacional personalizado para configuração de referência
 
-Enquanto o projeto anterior faz análise de hardware disponível, o presente projeto visa "montar" o Sistema Operacional a ser empregado pelo hardware definido. O objetivo é "maximizar" a potencialidade do hardware, o que em geral significa eliminar componentes desnecessários.
+Enquanto o Projeto [Hardware](https://github.com/kyriosdata/db/wiki/Hardware) define uma configuração (hardware) de referência, o presente projeto visa "montar" um Sistema Operacional a ser utilizado pela configuração definida, em particular, capaz de ser executada na Plataforma Intel Galileo. O objetivo de "criar" um sistema operacional personalizado para a Plataforma Galileo é "maximizar" o uso dos recursos desse hardware ao eliminar componentes "desnecessários" ou que não trarão "benefícios".
 
-Experimento usando ferramenta como UniK (https://github.com/emc-advanced-dev/unik). Realizar testes usando VirtualBox (dentre outros). A "prova de conceito" deve incluir uma aplicação qualquer que faz uso de todos os serviços esperados pelo HealthDB. Por exemplo, o HDB fará uso do sistema de arquivos, então é necessário que o aplicativo.
+O experimento deverá fazer uso de ferramenta como UniK (https://github.com/emc-advanced-dev/unik) ou outra considerada mais apropriada. Realizar testes usando VirtualBox (dentre outros). A "prova de conceito" deve incluir uma aplicação qualquer que faz uso de todos os serviços esperados pelo HealthDB.
