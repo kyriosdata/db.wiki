@@ -2,7 +2,7 @@
 A implementação de um SGBD deve ser precedida pela definição da arquitetura de software correspondente, que é o objetivo do presente projeto. 
 
 #### Ferramentas
-- Documentação da arquitetura [(Documenting Architecture Decisions)]
+- - Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
 
 
 #### Entregáveis
