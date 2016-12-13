@@ -1,6 +1,6 @@
 - [Análise de Arquitetura](https://github.com/kyriosdata/db/wiki/An%C3%A1lise-de-arquitetura)
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
-- [Governança HealthDB](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
+- [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
 - [Portal](https://github.com/kyriosdata/db/wiki/Portal)
