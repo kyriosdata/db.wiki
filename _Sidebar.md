@@ -1,3 +1,4 @@
+- [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Governança HealthDB](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
 - [Portal](https://github.com/kyriosdata/db/wiki/Portal)
