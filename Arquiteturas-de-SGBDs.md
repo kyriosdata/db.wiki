@@ -1,5 +1,13 @@
 ### Análise de arquiteturas de SGBDs
-A definição da Arquitetura de Software do HealthDB deve ser estabelecida com base nos requisitos estabelecidos para esse SGBD. Contudo, SGBDs são ferramentas de "longa" existência e cujas experiências e aprendizados anteriores não podem ser ignorados. O presente projeto visa _analisar_ a arquitetura de software de cinco SGBDs: [hsqldb](http://hsqldb.org/), [H2](http://www.h2database.com/html/main.html), [Derby](http://db.apache.org/derby/derby_comm.html), [SQLite](https://sqlite.org/) e [Realm](https://realm.io/). O objetivo é que essa análise sirva como um insumo relevante para a definição da arquitetura de software do HealthDB. 
+A definição da Arquitetura de Software do HealthDB deve ser estabelecida com base nos requisitos estabelecidos para esse SGBD. Contudo, SGBDs são ferramentas de "longa" existência e cujas experiências e aprendizados anteriores não podem ser ignorados. O presente projeto visa _analisar_ a arquitetura de software de cinco SGBDs:
+
+- [SQLite](https://sqlite.org/)
+- [Realm](https://realm.io/) (visto como substituto do SQLite) (ambos open-source) [fontes](https://github.com/realm)
+- [HSQLDB](http://hsqldb.org/)
+- [H2](http://www.h2database.com/)
+- [Derby](http://db.apache.org/derby/derby_comm.html
+
+O objetivo é que essa análise sirva como um insumo relevante para a definição da arquitetura de software do HealthDB. 
 
 #### Entregáveis
 - Levantamento das arquiteturas dos SGBDs (citados acima).
