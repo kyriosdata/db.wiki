@@ -7,3 +7,8 @@ Existem várias ferramentas para auxiliar a documentação de projetos de softwa
 - https://readthedocs.org/
 - https://github.com/lord/slate
 - http://www.mkdocs.org/
+
+#### Entregáveis
+- Análise da documentação de cinco (veja acima) SGBDs.
+- Proposta de documentação para o HealthDB baseada na análise citada acima.
+- Ilustração do formato da documentação a ser adotada.
