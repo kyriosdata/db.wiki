@@ -1,11 +1,12 @@
-Commodity hardware (definição aqui)
+Commodity hardware (definição [aqui](http://www.webopedia.com/TERM/C/commodity_hardware.html))
 
-Só em Goiás existem milhares de unidades de atendimento ambulatorial. Naturalmente, qualquer investimento em TI para "informatizá-las" significa recursos financeiros significativos. Esse projeto deve investigar "hardware de baixo custo" e balancear com os recursos que oferece, definindo uma configuração de referência. Essa configuração será considerada para a definição de restrições para o software.
+Em Goiás existem milhares de unidades de atendimento ambulatorial básico. Em consequência, qualquer investimento em TI para "informatizá-las" significa recursos financeiros significativos. O objetivo desse projeto é definir "hardware de baixo custo", o que exige "balanceamento com os recursos oferecidos", para uma configuração de referência a ser utilizada pelo SisVida. O principal impacto esperado dessa definição é um conjunto de possíveis restrições para eventual software que se diz apto a ser executado em tal configuração. A configuração a ser definida deve estar baseada na Plataforma Galileo, ou seja, a configuração deverá indicar onde a Plataforma Galileo ultrapassa os requisitos esperados ou onde essa Plataforma deve ser estendida para atingir a configuração definida. Uma prova de conceito deverá fornecer indicadores de como a Plataforma Galileo se comporta para essa finalidade.
 
-Qual o hardware de "baixo custo" e adequado para executar o healthdb, inclusive clientes? Deve ser claro que um computador "recente" é suficiente, contudo, uma plataforma de baixo custo baseada em Arduino, por exemplo, é viável?
-Quais os hardwares que deveríamos ter como foco?
-Qual a capacidade desse hardware? O que ele deve oferecer como mínimo?
-Quais as restrições que impões sobre o software?
-Quais os dispositivos de comunicação (hubs, roteadores,)? Qual a configuração deles?
-Quais são os monitores, telas ou displays de baixo custo visando uma adoção de custo reduzido em grande escala (por exemplo, todo o estado)?
-Quais são os critérios relevantes para escolha desse display? Resolução, cores, custo, e outros?
+As perguntas abaixo estabelecem um contexto para a definição da configuração de referência:
+- Qual o hardware de "baixo custo" e adequado para executar o healthdb, inclusive clientes? Deve ser claro que um computador "recente" é suficiente, contudo, uma plataforma de baixo custo baseada em Arduino, por exemplo, é viável?
+- Quais os hardwares que deveríamos ter como foco?
+- Qual a capacidade desse hardware? O que ele deve oferecer como mínimo?
+- Quais as restrições que impões sobre o software?
+- Quais os dispositivos de comunicação (hubs, roteadores,)? Qual a configuração deles?
+- Quais são os monitores, telas ou displays de baixo custo visando uma adoção de custo reduzido em grande escala (por exemplo, todo o estado)?
+- Quais são os critérios relevantes para escolha desse display? Resolução, cores, custo, e outros?
