@@ -6,6 +6,7 @@
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
+- [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
 - [Portal](https://github.com/kyriosdata/db/wiki/Portal)
