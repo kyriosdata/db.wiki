@@ -1,1 +1,1 @@
-- SGCN
+- [SGCN](https://github.com/kyriosdata/db/wiki/SGCN)
