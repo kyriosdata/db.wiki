@@ -5,7 +5,7 @@ A definição da Arquitetura de Software do HealthDB deve ser estabelecida com b
 - [Realm](https://realm.io/) (visto como substituto do SQLite) (ambos open-source) [fontes](https://github.com/realm)
 - [HSQLDB](http://hsqldb.org/)
 - [H2](http://www.h2database.com/)
-- [Derby](http://db.apache.org/derby/derby_comm.html
+- [Derby](http://db.apache.org/derby/derby_comm.html)
 
 O objetivo é que essa análise sirva como um insumo relevante para a definição da arquitetura de software do HealthDB. 
 
