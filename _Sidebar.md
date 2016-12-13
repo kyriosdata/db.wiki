@@ -1,6 +1,7 @@
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
 - [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
 - [Arquiteturas de SGBDs](https://github.com/kyriosdata/db/wiki/Arquiteturas-de-SGBDs)
+- [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
