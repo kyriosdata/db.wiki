@@ -1,0 +1,15 @@
+### Entrega Contínua
+Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Projeto HealthDB, o que inclui as ferramentas, os recursos a serem empregados, a configuração inicial (prova de conceito) e processos correspondentes.
+
+#### Ferramentas 
+
+- https://devops.com/9-open-source-devops-tools-love/
+- Definição e implantação de "entrega contínua" para o projeto. 
+- Inclui busca por ferramentas seguida da seleção, para os vários ambientes de desenvolvimento. 
+- Como empacotar o resultado (db)? Packer (https://www.packer.io/)?
+- Entrega contínua para HealthDB.
+- [Packer](https://www.packer.io/) para auxiliar a entrega contínua.
+
+#### Entregáveis
+- Documentação do ambiente de entrega contínua (detalhando o processo).
+- Infraestrutura disponibilizada que implementa o ambiente em questão (documentado no item acima).
