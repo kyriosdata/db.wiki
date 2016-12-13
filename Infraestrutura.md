@@ -5,4 +5,7 @@ O presente projeto visa analisar ferramentas disponíveis, SGBDs disponíveis, j
 Atualmente há considerável conjunto de tecnologias que podem ser empregadas pelo Projeto HealthDB. Naturalmente, a definição daquelas a serem utilizadas devem ser fruto de análise criteriosa a ser adotada pela governança do projeto. A intenção é orientar desenvolvedores de software e a evolução do produto. 
 
 #### Entregáveis
-- Versão 1.0 do "Radar Tecnológico" para o HealthDB.
+- Levantamento de tecnologias relevantes sugeridas (duas referências citadas acima).
+- Levantamento de tecnologias relevantes empregadas por SGBDs (cinco referências citadas acima).
+- Análise das tecnologias relevantes (dois itens acima).
+- Registro do resultado da análise (versão 1.0) no "Radar Tecnológico" do HealthDB.
