@@ -8,5 +8,6 @@
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
 - [Portal](https://github.com/kyriosdata/db/wiki/Portal)
+- [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
 - [SGCN](https://github.com/kyriosdata/db/wiki/SGCN)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
