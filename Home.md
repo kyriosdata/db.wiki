@@ -1,6 +1,7 @@
-### Bem-vindo ao projeto HealthDB
+### Bem-vindo ao Programa HealthDB (objetivo)
 
-HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de definição de dados é [ADL](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) e cuja linguagem de manipulação de dados é [AQL](http://www.openehr.org/releases/QUERY/latest/docs/AQL/AQL.html). O Projeto HealthDB inclui a definição e o desenvolvimento do SGBD HealthDB.
+HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de definição de dados é [ADL](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) e cuja linguagem de manipulação de dados é [AQL](http://www.openehr.org/releases/QUERY/latest/docs/AQL/AQL.html). O Programa (conjunto de projetos) HealthDB inclui a definição e o desenvolvimento do SGBD HealthDB.
+
 
 
 Contudo, algumas "partes" relevantes são reconhecidamente necessárias, cada uma delas descrita por um link abaixo. 
