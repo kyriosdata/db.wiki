@@ -1,6 +1,7 @@
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
 - [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
 - [Arquiteturas de SGBDs](https://github.com/kyriosdata/db/wiki/Arquiteturas-de-SGBDs)
+- [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
