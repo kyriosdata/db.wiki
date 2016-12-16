@@ -1,6 +1,6 @@
 ### Bem-vindo ao projeto!
 
-A documentação do projeto ainda está em elaboração. Por enquanto podemos adiantar "partes" relevantes, cada uma delas descrita por um link abaixo. 
+O Projeto de P&D está em elaboração. Contudo, algumas "partes" relevantes são reconhecidamente necessárias, cada uma delas descrita por um link abaixo. 
 
 #### URGENTES
 Domínio das questões de integração com serviços já disponíveis e que oferecem acesso a ou são o destino de informações em saúde no Brasil.
