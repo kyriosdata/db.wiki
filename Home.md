@@ -1,6 +1,9 @@
-### Bem-vindo ao projeto!
+### Bem-vindo ao projeto HealthDB
 
-O Projeto de P&D está em elaboração. Contudo, algumas "partes" relevantes são reconhecidamente necessárias, cada uma delas descrita por um link abaixo. 
+HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de definição de dados é ADL e cuja linguagem de manipulação de dados é AQL. O Projeto HealthDB tem como objetivo definir e desenvolver o SGBD HealthDB. 
+
+
+Contudo, algumas "partes" relevantes são reconhecidamente necessárias, cada uma delas descrita por um link abaixo. 
 
 #### URGENTES
 Domínio das questões de integração com serviços já disponíveis e que oferecem acesso a ou são o destino de informações em saúde no Brasil.
