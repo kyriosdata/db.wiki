@@ -1,0 +1,3 @@
+### Descrição
+
+Conforme o portal do [e-SUS Atenção Básica](http://dab.saude.gov.br/portaldab/esus.php), por simplicidade, e-SUS AB, "é uma estratégia do Departamento de Atenção Básica para reestruturar as informações da Atenção Básica em nível nacional. Esta ação está alinhada com a proposta mais geral de reestruturação dos Sistemas de Informação em Saúde do Ministério da Saúde, entendendo que a qualificação da gestão da informação é fundamental para ampliar a qualidade no atendimento à população. A estratégia e-SUS AB, faz referência ao processo de informatização qualificada do SUS em busca de um SUS eletrônico."
