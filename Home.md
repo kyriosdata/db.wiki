@@ -10,10 +10,16 @@ O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das lingua
 O desenvolvimento do HealthDB inclui a realização de experimentos e a construção propriamente dita do HealthDB. Convém esclarecer que os experimentos serão utilizados para fornecer insumos para a definição do HealthDB e, ocasionalmente, podem ser "convertidos" em partes "definitivas" do HealthDB. 
 
 ## Projetos do Programa HealthDB
+A definição e o desenvolvimento do HealthDB poderá ocorrer em paralelo. Em consequência, alguns dos projetos citados abaixo tem como foco a definição do SGBD, enquanto outros concentram-se em componentes previstos para o SGBD. 
 
-Contudo, algumas "partes" relevantes são reconhecidamente necessárias, cada uma delas descrita por um link abaixo. 
+#### Definição
+- [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
+- [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
+- [Arquiteturas de SGBDs](https://github.com/kyriosdata/db/wiki/Arquiteturas-de-SGBDs)
+- [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
+- [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 
-#### URGENTES
+#### Urgentes
 Domínio das questões de integração com serviços já disponíveis e que oferecem acesso a ou são o destino de informações em saúde no Brasil.
 
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
@@ -22,4 +28,22 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [e-SUS AB](https://github.com/kyriosdata/db/wiki/e-SUS-AB)
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [SIGTAP](https://github.com/kyriosdata/db/wiki/SIGTAP)
+
+#### Básicos
+- [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
+- [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
+- [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
+- [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
+- [Portal](https://github.com/kyriosdata/db/wiki/Portal)
+
+#### Experimentos
+
+- [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
+- [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
+- [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
+- [SGCN](https://github.com/kyriosdata/db/wiki/SGCN)
+- [SISB](https://github.com/kyriosdata/db/wiki/SISB)
+- [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
+- [SO](https://github.com/kyriosdata/db/wiki/SO)
+
 
