@@ -8,4 +8,6 @@ A documentação do projeto ainda está em elaboração. Por enquanto podemos ad
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
 - [e-SUS AB](https://github.com/kyriosdata/db/wiki/e-SUS-AB)
+- [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [SIGTAP](https://github.com/kyriosdata/db/wiki/SIGTAP)
+
