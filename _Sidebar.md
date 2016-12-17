@@ -13,7 +13,7 @@
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Ember](https://github.com/kyriosdata/db/wiki/Ember)
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
-- [EPA](https://github.com/kyriosdata/db/wiki/EPA)
+- [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA)
 - [e-SUS AB](https://github.com/kyriosdata/db/wiki/e-SUS-AB)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
