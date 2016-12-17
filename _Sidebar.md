@@ -2,6 +2,7 @@
 - [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
+- [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
