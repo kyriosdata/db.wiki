@@ -20,6 +20,7 @@
 - [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API)
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
+- [Palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
 - [Portal](https://github.com/kyriosdata/db/wiki/Portal)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
