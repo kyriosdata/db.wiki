@@ -8,7 +8,7 @@ Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web 
 ### Requisitos
 - Execução de consultas AQL
 - Criação de contas de acesso (e permissões)
-- Executar sentenças em GraphQL (veja imagem abaixo)
+- Executar sentenças em [GraphQL](http://graphql.org/) (veja imagem abaixo)
 - Inserir dados (archetype-based)
 - Cadastrar arquétipos
 - Consultar e alterar configuração do HD
