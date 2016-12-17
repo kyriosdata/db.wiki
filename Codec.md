@@ -1,0 +1,11 @@
+### Descrição
+Conforme [Wikipedia](https://en.wikipedia.org/wiki/Codec), um _codec_ é um dispositivo ou programa para codificar e decodificar um _stream_ de dados digitais ou um sinal. Um _codec_ realiza a codificação para transmissão ou armazenamento, possivelmente em formato criptografado. A função de decodificação do _codec_ realiza a operação inversa, disponibilizando os dados no formato original, próprio para o uso pretendido.
+
+Apesar do volume significativo de informação em saúde para ser armazenada e transmitida não é conhecido um _codec_ específico para o domínio específico da saúde. Em particular, nenhum para informações registradas por meio do modelo de referência do openEHR, CIMI e FHIR. 
+
+### Objetivo
+O presente projeto visa definir e desenvolver um _codec_ para atender grafos de objetos baseados nos modelos de referência do  openEHR, CIMI e FHIR. Convém observar que, nesse caso, são três _codecs_ distintos. 
+
+### Entregáveis
+- Estratégia a ser utilizada pelo _codec_. Deve considerar desempenho de operação, capacidade de compressão e dificuldade de implementação.
+- Implementação da estratégia. 
