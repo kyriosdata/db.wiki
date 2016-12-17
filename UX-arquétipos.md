@@ -10,6 +10,14 @@ Dessa forma, a geração de interface gráfica para exibir dados ou "criar" dado
 
 Criar mecanismo para "acoplar" a um arquétipo, assim como uma folha de estilo se aplica a uma página HTML, para fornecer orientações para a geração de interface gráfica de qualidade, empregando o _framework_ Ember, de forma automática.
 
+### Entregáveis
+- Um "objeto de interação" proposto para cada um dos arquétipos selecionados.
+- Documentação de uso de cada objeto de interação.
+- Os itens acima deve ser produzidos para:
+ - Web (Ember)
+ - Android
+ - iOS
+
 ### Links relevantes
 - [flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/).
 - [Ember](http://emberjs.com/)
