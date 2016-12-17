@@ -1,9 +1,17 @@
 ### Descrição
 
-A execução de um SIS exige autenticação e autorização "fortes". Em geral empregando um certificado digital acessado via smart card. Em consequência, faz-se necessário definir mecanismo de acesso a um _smart card_ para efeito de autenticação e autorização. 
+A execução de um SIS exige autenticação "forte" e assinatura digital. Nesses casos um certificado digital é empregado. sEm consequência, faz-se necessário definir mecanismo de acesso a um _smart card_ para efeito de autenticação e autorização. 
 
 ### Objetivo
-Definir mecanismo para uso de _smart card_ para atender necessidades de autenticação e autorização. Deve considerar a possibilidade dessa identificação ser realizada via browser em execução no computador com o qual o _smart card_ está conectado.
+Definir mecanismo para uso de _smart card_ para atender necessidades de autenticação e assinatura digital. Deve considerar a possibilidade dessa necessidade ser realizada via browser em execução no computador com o qual o _smart card_ está conectado.
+
+### Requisitos
+- Mínimo esforço de configuração do computador empregado.
+- Exigências mínimas em termo do software a ser desenvolvido para executar essas operações.
+
+### Entregáveis
+- Identificação de mecanismos de autenticação e assinatura digital usando certificado digital. Deve considerar a possibilidade dessas operações serem realizadas por uma aplicação em execução em um browser usando JavaScript. 
+- Requisitos definidos para o software em execução no computador a partir do qual essas operações serão executadas.
 
 ### Links relevantes
 
