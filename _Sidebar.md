@@ -9,6 +9,7 @@
 - [Cliente](https://github.com/kyriosdata/db/wiki/Cliente)
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
+- [Codec](https://github.com/kyriosdata/db/wiki/Codec)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
