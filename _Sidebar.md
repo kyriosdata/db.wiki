@@ -16,6 +16,7 @@
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
 - [Portal](https://github.com/kyriosdata/db/wiki/Portal)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
+- [Segurança](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a)
 - [SGCN](https://github.com/kyriosdata/db/wiki/SGCN)
 - [SIGTAP](https://github.com/kyriosdata/db/wiki/SIGTAP)
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
