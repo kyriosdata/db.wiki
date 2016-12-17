@@ -3,6 +3,7 @@ A definição da Arquitetura de Software do HealthDB deve ser estabelecida com b
 
 - [Accumulo](https://accumulo.apache.org/)
 - [Cassandra](http://cassandra.apache.org/)
+- [Couchbase](http://www.couchbase.com/)
 - [MongoDB](https://www.mongodb.com/)
 
 O objetivo é que essa análise sirva como um insumo relevante para a definição da arquitetura de software do HealthDB. 
