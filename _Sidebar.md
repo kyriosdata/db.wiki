@@ -17,6 +17,7 @@
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
 - [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA)
 - [e-SUS AB](https://github.com/kyriosdata/db/wiki/e-SUS-AB)
+- [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
 - [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API)
