@@ -4,6 +4,7 @@
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
+- [Cliente](https://github.com/kyriosdata/db/wiki/Cliente)
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
