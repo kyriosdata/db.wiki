@@ -5,6 +5,10 @@ O desenvolvimento de interfaces por meio das quais profissionais da saúde inter
 ### Objetivo
 Coletar melhores práticas, diretrizes e orientações para o desenvolvimento de interfaces gráficas para sistemas de informação em saúde. 
 
+### Entregáveis
+- Documentação que registra melhores práticas (descrição delas) e origem (de onde foram obtidas).
+- Ilustração das melhores práticas (item acima).
+
 ### Links relevantes
 
 - http://www.mscui.net/
