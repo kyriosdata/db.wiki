@@ -15,6 +15,7 @@
 - [e-SUS AB](https://github.com/kyriosdata/db/wiki/e-SUS-AB)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
+- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API)
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
