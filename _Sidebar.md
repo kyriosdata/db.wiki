@@ -27,4 +27,4 @@
 - [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
-- [UX](https://github.com/kyriosdata/db/wiki/UX)
+- [UX segurança](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a)
