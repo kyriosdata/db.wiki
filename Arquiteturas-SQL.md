@@ -1,4 +1,4 @@
-### Análise de arquiteturas de SGBDs
+### Análise de arquiteturas de SGBDs Relacionais
 A definição da Arquitetura de Software do HealthDB deve ser estabelecida com base nos requisitos estabelecidos para esse SGBD. Contudo, SGBDs são ferramentas de "longa" existência e cujas experiências e aprendizados anteriores não podem ser ignorados. O presente projeto visa _analisar_ a arquitetura de software de cinco SGBDs:
 
 - [SQLite](https://sqlite.org/)
