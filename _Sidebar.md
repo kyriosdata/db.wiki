@@ -35,3 +35,4 @@
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 - [UX arquétipos](https://github.com/kyriosdata/db/wiki/UX-arqu%C3%A9tipos)
 - [UX segurança](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a)
+- [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
