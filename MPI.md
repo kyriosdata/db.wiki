@@ -1,0 +1,5 @@
+### Contexto
+MPI (Master Patient Index) é um banco de dados que armazena informações sobre pacientes. Também pode incluir informações sobre profissionais de saúde, recursos e outros ([aqui](http://searchhealthit.techtarget.com/definition/master-patient-index-MPI)).
+
+### Objetivo
+Definir a relação do HealthDB com um MPI, em particular, com claro impacto no escopo de atuação do HealthDB, por exemplo, talvez com a inclusão dessa funcionalidade. Isso deve ser investigado à luz do serviço do [CNS]().
