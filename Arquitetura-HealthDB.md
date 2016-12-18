@@ -23,3 +23,6 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 - [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA) (AST for AQL -> HealthDB instruction set machine)
 - Executor (HealthDB instruction set -> ResultSet)
 - Codec (ResultSet -> HealthDB data format)
+
+### Links relevantes
+- [Calcite](http://calcite.apache.org/) oferece uma organização que pode ser empregada de forma semelhante para AQL.
