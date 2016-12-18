@@ -14,3 +14,4 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 
 ### Links relevantes
 - Analisar estratégias empregadas em cenários semelhantes ([EventStore](https://github.com/EventStore/EventStore)).
+- [Netty](http://netty.io/)
