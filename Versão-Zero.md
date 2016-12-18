@@ -5,13 +5,18 @@ Uma prova de conceito permite validar/verificar uma proposta e é considerado um
 Definir característica e a implementação correspondente de uma prova de conceito para o HealthDB. Essa prova de conceito deverá considerar ferramentas e noções iniciais da arquitetura (e projeto detalhado) flexíveis o suficiente para evolução da versão zero. 
 
 ### Requisitos
-- Arquitetura baseada em plugins (IHealtDBPlugin) com identificação de plugins em configuração e dos serviços básicos como Logging, por exemplo, disponível aos plugins. Transparência para acesso: (a) memória; (b) arquivo; (c) logging; (d) parser (AQL e ADL);
+- Arquitetura baseada em plugins (IHealtDBPlugin) com identificação de plugins em configuração e dos serviços básicos como Logging, por exemplo, disponível aos próprios plugins. 
+- Acesso local (API)
 - Logging
 - Monitoramento
-- Acesso remoto
+- Acesso remoto (API)
 - Instalação (inicialização)
 - Configuração
 - Autenticação
+- AQL Parser (conversor AQL -> Abstract Sintax Tree)
+- Execution Plan AQL (AST -> HealthDB instruction set machine)
+- Executor (HealthDB instruction set -> ResultSet)
+- Codec (ResultSet -> HealthDB data format)
 
 ### Entregáveis
 - Definição e uso de componentes, ferramentas, de fato exercitar a infraestrutura definida para o desenvolvimento do projeto.
