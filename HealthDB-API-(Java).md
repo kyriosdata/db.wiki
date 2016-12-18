@@ -25,3 +25,4 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 - [Spray](http://spray.io/)
 - [Grizzly](https://grizzly.java.net/)
 - [Vert.x](http://vertx.io/)
+- [Mina](https://mina.apache.org/)
