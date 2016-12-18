@@ -10,7 +10,7 @@ O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das lingua
 O desenvolvimento do HealthDB inclui a realização de experimentos e a construção propriamente dita do HealthDB. Convém esclarecer que os experimentos serão utilizados para fornecer insumos para a definição do HealthDB e, ocasionalmente, podem ser "convertidos" em partes "definitivas" do HealthDB. 
 
 #### Estudo de caso
-O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um Sistema de Informação em Saúde (SIS) selecionado como estudo de caso de aplicação do HealthDB.
+O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um Sistema de Informação em Saúde (SIS) selecionado como estudo de caso de aplicação do HealthDB. Adicionalmente tem-se outros projetos que contribuem com esse objetivo: [prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o) para acesso de farmácias e postos de dispensação a prescrições e [Arden](https://github.com/kyriosdata/db/wiki/Arden) para ilustrar como sistemas de apoio à decisão podem interagir com o HealthDB.
 
 ## Projetos do Programa HealthDB
 A definição e o desenvolvimento do HealthDB poderá ocorrer em paralelo. Em consequência, alguns dos projetos citados abaixo tem como foco a definição do SGBD, enquanto outros concentram-se em componentes previstos para o SGBD. 
