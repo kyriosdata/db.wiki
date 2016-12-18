@@ -1,6 +1,6 @@
 ### Descrição
 
-Um SGBD é geralmente acompanhado de cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. 
+Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. 
 
 ### Objetivo
 Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web com a qual um desenvolvedor ou administrador de uma instância do HealthDB realiza operações típicas de desenvolvimento ou administração. 
@@ -13,5 +13,6 @@ Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web 
 - Cadastrar arquétipos
 - Consultar e alterar configuração do HD
 - Efetuar operações de manutenção como backup.
+- Monitoramento da instância
 
 ![image](https://cloud.githubusercontent.com/assets/1735792/19311280/0ba232f2-9064-11e6-83f6-3176d8ff3d20.png)
