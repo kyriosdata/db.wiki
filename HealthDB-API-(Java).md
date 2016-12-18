@@ -6,6 +6,12 @@ Um SGBD oferece seus serviços por meio de uma API (Application Programming Inte
 
 O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à semelhança de outros SGBDs, por meio da qual requisições são enviadas, assim como as respostas produzidas por tais requisições são transferidas de volta para o cliente de forma "eficiente". 
 
+### Requisitos
+- Múltiplas conexões simultaneamente.
+- Cada cliente pode criar uma única conexão por vez com o HealthDB.
+- Cada conexão pode ser reutilizada de forma concorrente pelo Cliente.
+- Cliente pode fechar uma conexão e abrir uma outra.
+
 ### Entregáveis
 - Definição da HealthDB API
 - Implementação da HealthDB API
