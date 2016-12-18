@@ -19,6 +19,7 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 ![image](https://cloud.githubusercontent.com/assets/1735792/18794399/bd0cba04-8195-11e6-8763-f9afac71919d.png)
 
 ### Links relevantes
+- [CoralReactor](http://www.coralblocks.com/index.php/category/coralreactor/) fastest library
 - Analisar estratégias empregadas em cenários semelhantes ([EventStore](https://github.com/EventStore/EventStore)).
 - [Netty](http://netty.io/)
 - [Spray](http://spray.io/)
