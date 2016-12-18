@@ -6,3 +6,7 @@ Desenvolver software que ilustra o emprego de uma função de um sistema de apoi
 
 ### Entregáveis
 - Software em execução que ilustra o emprego de conhecimento clínico registrado na sintaxe de Arden com interação com o HealthDB.
+
+### Links relevantes
+
+- https://plri.github.io/arden2bytecode/
