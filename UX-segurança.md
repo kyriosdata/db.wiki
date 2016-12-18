@@ -1,6 +1,6 @@
-### Descrição
+### Contexto
 
-O desenvolvimento de interfaces por meio das quais profissionais da saúde interagem com informação em saúde é um componente crítico de um SIS. A segurança do usuário é um dos aspectos relevantes nesse processo. 
+O desenvolvimento de interfaces "seguras" é imperativo para um SIS, pois é por meio delas que informação em saúde é gerida por profissionais de saúde. Convém destacar que erros irreparáveis podem ser atribuídos a interfaces inadequadas.
 
 ### Objetivo
 Coletar melhores práticas, diretrizes e orientações para o desenvolvimento de interfaces gráficas para sistemas de informação em saúde. 
