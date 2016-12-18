@@ -17,9 +17,9 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 - Logging
 - Monitoramento
 - Autenticação
-- ADL Parser (conversor ADL -> Abstract Syntax Tree Definition)
-- Schema Generator (Abstract Syntax Tree Definition -> schema format)
-- AQL Parser (conversor AQL -> Abstract Syntax Tree Query)
-- Execution Plan AQL (ASTQ -> HealthDB instruction set machine)
+- ADL Parser (conversor ADL -> Abstract Syntax Tree for ADL)
+- Schema Generator (Abstract Syntax Tree for ADL -> schema format)
+- AQL Parser (conversor AQL -> Abstract Syntax Tree for AQL)
+- Execution Plan AQL (AST for AQL -> HealthDB instruction set machine)
 - Executor (HealthDB instruction set -> ResultSet)
 - Codec (ResultSet -> HealthDB data format)
