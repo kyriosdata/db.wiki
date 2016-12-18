@@ -39,6 +39,7 @@
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
+- [Plano de Testes](https://github.com/kyriosdata/db/wiki/Teste)
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 - [UX arquétipos](https://github.com/kyriosdata/db/wiki/UX-arqu%C3%A9tipos)
 - [UX segurança](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a)
