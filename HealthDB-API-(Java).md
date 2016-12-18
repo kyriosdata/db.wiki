@@ -26,3 +26,6 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 - [Grizzly](https://grizzly.java.net/)
 - [Vert.x](http://vertx.io/)
 - [Mina](https://mina.apache.org/)
+- [Apache Commons Net](http://commons.apache.org/proper/commons-net/)
+- [Apache](http://hc.apache.org/)
+- [JSocket](https://github.com/czifro-tech/jsocket)
