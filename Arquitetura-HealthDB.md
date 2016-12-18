@@ -17,6 +17,10 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 - Logging
 - Monitoramento
 - Autenticação
+- Buffer management
+- File manager
+- Transaction manager
+- Catalog manager
 - Query (processing)
  - ADL Parser (conversor ADL -> Abstract Syntax Tree for ADL)
  - [Physical Schema Generator](https://github.com/kyriosdata/db/wiki/PSG) (Abstract Syntax Tree for ADL -> Physical Schema)
