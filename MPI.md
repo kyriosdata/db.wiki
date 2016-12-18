@@ -6,3 +6,6 @@ Definir a relação do HealthDB com um MPI, em particular, com claro impacto no 
 
 ### Entregáveis
 - Definição clara do escopo do HealthDB em relação ao MPI, ao CNS e ao CNES. Possivelmente tem impacto na [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa).
+
+### Requisitos
+- Esclarecer se uma solução como [OpenEMPI](http://www.openempi.org/) deve ser acessada pelo HealthDB via plugin que pode ser substituído por outro que acessa CNS/CNES.
