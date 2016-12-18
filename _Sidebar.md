@@ -21,6 +21,7 @@
 - [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
+- [HealthDB API (C)](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C))
 - [HealthDB API (Java)](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java))
 - [HealthDB API (JavaScript)](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript))
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
