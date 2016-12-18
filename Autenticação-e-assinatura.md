@@ -1,4 +1,4 @@
-### Descrição
+### Contexto
 
 A execução de um SIS exige autenticação "forte" e assinatura digital. Nesses casos um certificado digital é empregado. Em consequência, faz-se necessário definir um mecanismo de acesso a um _smart card_ ou outro dispositivo para efeito de autenticação e autorização a partir de informações contidas em um certificado digital. Convém observar que o certificado digital será utilizado por código em execução no computador empregado pelo profissional de saúde que usa o SIS. 
 
