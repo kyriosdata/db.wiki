@@ -18,7 +18,7 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 - Monitoramento
 - Autenticação
 - ADL Parser (conversor ADL -> Abstract Syntax Tree for ADL)
-- Physical Schema Generator (Abstract Syntax Tree for ADL -> Physical Schema)
+- [Physical Schema Generator](https://github.com/kyriosdata/db/wiki/PSG) (Abstract Syntax Tree for ADL -> Physical Schema)
 - AQL Parser (conversor AQL -> Abstract Syntax Tree for AQL)
 - [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA) (AST for AQL -> HealthDB instruction set machine)
 - Executor (HealthDB instruction set -> ResultSet)
