@@ -14,7 +14,8 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 
 ### Entregáveis
 - Definição da HealthDB API
-- Implementação da HealthDB API
+- Implementação da HealthDB API (lado servidor)
+- Implementação da HealthDB API (cliente)
 
 ![image](https://cloud.githubusercontent.com/assets/1735792/18794399/bd0cba04-8195-11e6-8763-f9afac71919d.png)
 
