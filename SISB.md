@@ -12,4 +12,4 @@ O HealthDB é um SGBD voltado para atender Sistemas de Informação em Saúde (S
 
 - [openeyes](http://www.openeyes.org.uk/) Código fonte: [aqui](https://github.com/openeyes).
 - [Prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o) é um outro estudo de caso do HealthDB que ilustra cliente típico a ser disponibilizado em farmácia ou ponto de dispensação que exige acesso à prescrição para um dado paciente. 
-- [Arden](https://github.com/kyriosdata/db/wiki/Arden) é uma proposta de sistema (software) que interage com o HealthDB para desempenhar ação típico de um Sistema de Apoio à Decisão em saúde. 
+- [Arden](https://github.com/kyriosdata/db/wiki/Arden) é uma proposta de sistema (software) que interage com o HealthDB para desempenhar ação típico de um sistema de apoio à decisão em saúde. 
