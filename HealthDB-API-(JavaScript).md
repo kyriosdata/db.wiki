@@ -4,14 +4,13 @@ Veja descrição análoga para a HealthDB API ([Java](https://github.com/kyriosd
 
 ### Objetivo
 
-Definir e desenvolver a HealthDB API em JavaScript. 
+Definir e desenvolver a HealthDB API (cliente) em JavaScript. 
 
 ### Requisitos
-- Experimento usando asm.js e webassembly são relevantes nesse contexto.
+- Experimento usando asm.js e webassembly deve ser avaliado.
 
 ### Entregáveis
-- Definição da HealthDB API
-- Implementação da HealthDB API
+- Implementação da HealthDB API (cliente) em JavaScript.
 
 ### Links relevantes
 - [Socket.io](http://socket.io/)
