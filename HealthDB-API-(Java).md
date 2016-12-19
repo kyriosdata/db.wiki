@@ -19,6 +19,8 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 ![image](https://cloud.githubusercontent.com/assets/1735792/18794399/bd0cba04-8195-11e6-8763-f9afac71919d.png)
 
 ### Links relevantes
+- [Socket Programming in Java](http://www.javaworld.com/article/2853780/core-java/socket-programming-for-scalable-systems.html)
+- [Examples Socket](http://cs.lmu.edu/~ray/notes/javanetexamples/)
 - [QuickServer](http://www.quickserver.org/)
 - [CoralReactor](http://www.coralblocks.com/index.php/category/coralreactor/) fastest library
 - Analisar estratégias empregadas em cenários semelhantes ([EventStore](https://github.com/EventStore/EventStore)).
