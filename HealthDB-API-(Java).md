@@ -20,6 +20,7 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 
 ### Links relevantes
 - [Socket Programming in Java](http://www.javaworld.com/article/2853780/core-java/socket-programming-for-scalable-systems.html)
+- [Outra explanação](http://crunchify.com/java-nio-non-blocking-io-with-server-client-example-java-nio-bytebuffer-and-channels-selector-java-nio-vs-io/)
 - [Examples Socket](http://cs.lmu.edu/~ray/notes/javanetexamples/)
 - [RockSaw](https://www.savarese.com/software/rocksaw/)
 - [QuickServer](http://www.quickserver.org/)
