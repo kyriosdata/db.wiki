@@ -12,7 +12,7 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 ### Alguns componentes candidatos
 - Configuração
 - Instalação (inicialização)
-- Acesso local console (API)
+- Acesso local console (API). Nem todo servidor possui serviços gráficos.
 - Acesso remoto (API)
 - Logging
 - Monitoramento
