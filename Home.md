@@ -17,11 +17,6 @@ O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/
 ## Projetos do Programa HealthDB
 Os vários projetos que compõem o Programa HealthDB seguem classificados abaixo. 
 
-#### Segurança
-- [Autenticação & Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))
-- [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
-- [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
-
 #### Definição
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
 - [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
@@ -29,7 +24,7 @@ Os vários projetos que compõem o Programa HealthDB seguem classificados abaixo
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 
-#### Urgentes
+#### Integração com serviços e bases de dados
 Domínio das questões de integração com serviços já disponíveis e que oferecem acesso a ou são o destino de informações em saúde no Brasil.
 
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
@@ -57,3 +52,7 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
 
 
+#### Segurança
+- [Autenticação & Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))
+- [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
+- [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
