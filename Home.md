@@ -15,7 +15,12 @@ O desenvolvimento do HealthDB inclui a realização de experimentos e a constru�
 O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um Sistema de Informação em Saúde (SIS) selecionado como estudo de caso de aplicação do HealthDB. Adicionalmente tem-se outros projetos que contribuem com esse objetivo: [prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o) para acesso de farmácias e postos de dispensação a prescrições e [Arden](https://github.com/kyriosdata/db/wiki/Arden) para ilustrar como sistemas de apoio à decisão podem interagir com o HealthDB.
 
 ## Projetos do Programa HealthDB
-A definição e o desenvolvimento do HealthDB poderá ocorrer em paralelo. Em consequência, alguns dos projetos citados abaixo tem como foco a definição do SGBD, enquanto outros concentram-se em componentes previstos para o SGBD. 
+Os vários projetos que compõem o Programa HealthDB seguem classificados abaixo. 
+
+#### Segurança
+- [Autenticação & Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))
+- [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
+- [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
 
 #### Definição
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
