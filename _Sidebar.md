@@ -7,7 +7,7 @@
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 - [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
-- [Certificado digital]https://github.com/kyriosdata/db/wiki/Certificado-digital)
+- [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
 - [Cliente](https://github.com/kyriosdata/db/wiki/Cliente)
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
