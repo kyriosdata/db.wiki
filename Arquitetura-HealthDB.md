@@ -13,7 +13,8 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 
 #### User interface layer
 - HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
-- Cliente administrativo. O [Cliente](https://github.com/kyriosdata/db/wiki/Cliente) oferece acesso ao HealthDB para operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. 
+- Cliente administrativo (GUI). O [Cliente](https://github.com/kyriosdata/db/wiki/Cliente) oferece acesso ao HealthDB para operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. 
+- Cliente administrativo (console). Assegura acesso aos serviços do HealthDB por meio de console. 
 
 #### Application layer
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
@@ -24,28 +25,26 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 #### Archetype layer
 - ADL Parser. Responsável por receber um arquétipo descrito em ADL e produzir a árvore sintática abstrata correspondente.
 - AQL Parser. Responsável por produzir a árvore sintática abstrata para uma dada consulta AQL de entrada.
-- [Physical Schema Generator](https://github.com/kyriosdata/db/wiki/PSG) recebe uma árvore sintática abstrata de um arquétipo e produz um esquema interno em conformidade com a _storage engine_ empregada pelo HealthDB.
-- [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA). Responsável por produzir um plano de execução para a árvore sintática abstrata correspondente a uma consulta AQL. 
-- Compilador. Responsável por converter o plano de execução em instruções para a máquina abstrata HealthDB. 
-- HVM. A HealthDB Virtual Machine (HVM) executa instruções conforme o serviço de _storage engine_ empregado (camada imediatamente abaixo). 
+- [Physical Schema Generator](https://github.com/kyriosdata/db/wiki/PSG) recebe uma árvore sintática abstrata de um arquétipo e produz um esquema conformidade com a _storage engine_ empregada pelo HealthDB.
+- [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA). Responsável por produzir um plano de execução para a árvore sintática abstrata correspondente a uma consulta AQL. O plano emprega a linguagem da HVM.
+- HVM. A HealthDB Virtual Machine (HVM) executa instruções conforme o serviço de _storage engine_ empregado (camada imediatamente abaixo).
 
 #### Storage engine
-
-
-
-### Alguns componentes candidatos
-- Configuração
-- Instalação (inicialização)
-- Acesso local console (API). Nem todo servidor possui serviços gráficos.
-- Acesso remoto (API)
-- Logging
-- Monitoramento
-- Storage manager
+- Native
  - Buffer management
  - File manager
  - Transaction manager
  - Catalog manager
  - Data dictionary manager
+- SQL
+- NoSQL
+
+### Alguns componentes candidatos
+- Configuração
+- Instalação (inicialização)
+- Acesso remoto (API)
+- Logging
+- Monitoramento
 - Codec (ResultSet -> HealthDB data format)
 
 ### Links relevantes
