@@ -10,7 +10,7 @@
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
-- [Cliente administrativo (GUI)](https://github.com/kyriosdata/db/wiki/Cliente-administrativo-(GUI))
+- [Cliente (GUI)](https://github.com/kyriosdata/db/wiki/Cliente-(GUI))
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
