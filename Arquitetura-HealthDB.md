@@ -4,10 +4,15 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 ### Ferramentas
 - Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
 
-
 ### Entregáveis
 - Documentação da Arquitetura de Software do HealthDB (considerar padrões aplicáveis).
 - Prova de conceito (demonstração da viabilidade da arquitetura proposta acima).
+
+### Visão de módulos
+Os módulos do HealthDB estão organizados em camadas: (a) user interface layer; (b) application layer; (c) archetype layer e (d) storage layer.
+
+#### User interface layer
+- HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). Essa camada ainda inclui um [Cliente](https://github.com/kyriosdata/db/wiki/Cliente) por meio do qual administradores e desenvolvedores podem realizar várias tarefas. 
 
 ### Alguns componentes candidatos
 - Configuração
