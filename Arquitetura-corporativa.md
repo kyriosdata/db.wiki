@@ -11,4 +11,4 @@ Definição do contexto organizacional no qual o HealthDB oferece valor.
 
 ### Visão geral (mais alto nível)
 
-![image](https://cloud.githubusercontent.com/assets/1735792/21337084/5c6c6ec8-c651-11e6-9d02-c57f33af17de.png)
+![image](https://cloud.githubusercontent.com/assets/1735792/21392457/19f3cb46-c777-11e6-96bc-d3802df3e091.png)
