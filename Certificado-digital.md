@@ -12,6 +12,7 @@ Definir mecanismo para uso de _smart card_ ou outro dispositivo que mantém um c
 ### Entregáveis
 - Identificação de mecanismos de autenticação e assinatura digital usando certificado digital. Deve considerar a possibilidade dessas operações serem realizadas por uma aplicação em execução em um browser usando JavaScript. 
 - Requisitos identificados para o software (cliente) empregado pelo profissional de saúde. Por exemplo, linguagem de programação, bibliotecas, sistema operacional, versões e outras. 
+- Implementação do mecanismo que faz acesso ao certificado digital para as finalidades de autenticação e assinatura digital.
 
 ### Links relevantes
 
