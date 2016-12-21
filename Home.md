@@ -34,7 +34,7 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [SIGTAP](https://github.com/kyriosdata/db/wiki/SIGTAP)
 
-#### Básicos
+#### Governança e gerenciamento
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
@@ -46,7 +46,6 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
-- [SGCN](https://github.com/kyriosdata/db/wiki/SGCN)
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
@@ -56,3 +55,4 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [Autenticação & Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
 - [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
+- [SGCN](https://github.com/kyriosdata/db/wiki/SGCN)
