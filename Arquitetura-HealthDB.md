@@ -31,6 +31,7 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 
 #### Storage engine
 - Native
+ - Codec
  - Buffer management
  - File manager
  - Transaction manager
@@ -45,7 +46,6 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - Acesso remoto (API)
 - Logging
 - Monitoramento
-- Codec (ResultSet -> HealthDB data format)
 
 ### Links relevantes
 - [Calcite](http://calcite.apache.org/) oferece uma organização que pode ser empregada de forma semelhante para AQL.
