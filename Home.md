@@ -17,12 +17,12 @@ O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/
 ## Projetos do Programa HealthDB
 Os vários projetos que compõem o Programa HealthDB seguem classificados abaixo. 
 
-#### Definição
+#### Arquitetura
+- [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
-- [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
-- [Arquiteturas de SGBDs](https://github.com/kyriosdata/db/wiki/Arquiteturas-de-SGBDs)
-- [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
-- [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
+- [Arquiteturas SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
+- [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
+- [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 
 #### Integração com serviços e bases de dados
 Domínio das questões de integração com serviços já disponíveis e que oferecem acesso a ou são o destino de informações em saúde no Brasil.
