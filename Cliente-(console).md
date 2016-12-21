@@ -6,4 +6,8 @@ Um SGBD pode ser executado em ambiente no qual o acesso deve ocorrer por meio de
 - Implementação de aplicativo que interage com o usuário via linha de comandos em conformidade com o modelo de interação planejado para o HealthDB.
 
 ### Links relevantes
+- [Spring Shell](http://projects.spring.io/spring-shell/)
+- [Clamshell](https://github.com/vladimirvivien/clamshell-cli)
+- [CLI Toolkit](http://alexis.royer.free.fr/CLI/)
+- [Commons CLI](http://commons.apache.org/proper/commons-cli/)
 - [cli](https://github.com/martin-magakian/cli-java-prototype)
