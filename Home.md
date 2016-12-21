@@ -24,7 +24,7 @@ Os vários projetos que compõem o Programa HealthDB seguem classificados abaixo
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 
-#### Integração com serviços e bases de dados
+#### Integração com serviços e dados
 Domínio das questões de integração com serviços já disponíveis e que oferecem acesso a ou são o destino de informações em saúde no Brasil.
 
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
@@ -33,6 +33,7 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [e-SUS AB](https://github.com/kyriosdata/db/wiki/e-SUS-AB)
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [SIGTAP](https://github.com/kyriosdata/db/wiki/SIGTAP)
+- [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
 
 #### Governança e gerenciamento
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
@@ -47,7 +48,6 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
-- [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
 
 
