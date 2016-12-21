@@ -15,6 +15,24 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
 - Cliente administrativo. O [Cliente](https://github.com/kyriosdata/db/wiki/Cliente) oferece acesso ao HealthDB para operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. 
 
+#### Application layer
+- Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
+- Caso de uso Importar/Exportar dados. 
+- Caso de uso gerenciamento de arquétipos.
+- Caso de uso Execução de consulta AQL. 
+
+#### Archetype layer
+- ADL Parser. Responsável por receber um arquétipo descrito em ADL e produzir a árvore sintática abstrata correspondente.
+- AQL Parser. Responsável por produzir a árvore sintática abstrata para uma dada consulta AQL de entrada.
+- [Physical Schema Generator](https://github.com/kyriosdata/db/wiki/PSG) recebe uma árvore sintática abstrata de um arquétipo e produz um esquema interno em conformidade com a _storage engine_ empregada pelo HealthDB.
+- [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA). Responsável por produzir um plano de execução para a árvore sintática abstrata correspondente a uma consulta AQL. 
+- Compilador. Responsável por converter o plano de execução em instruções para a máquina abstrata HealthDB. 
+- HVM. A HealthDB Virtual Machine (HVM) executa instruções conforme o serviço de _storage engine_ empregado (camada imediatamente abaixo). 
+
+#### Storage engine
+
+
+
 ### Alguns componentes candidatos
 - Configuração
 - Instalação (inicialização)
@@ -22,19 +40,12 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - Acesso remoto (API)
 - Logging
 - Monitoramento
-- Autenticação
 - Storage manager
  - Buffer management
  - File manager
  - Transaction manager
  - Catalog manager
  - Data dictionary manager
-- Query (processing)
- - ADL Parser (conversor ADL -> Abstract Syntax Tree for ADL)
- - [Physical Schema Generator](https://github.com/kyriosdata/db/wiki/PSG) (Abstract Syntax Tree for ADL -> Physical Schema)
- - AQL Parser (conversor AQL -> Abstract Syntax Tree for AQL)
- - [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA) (AST for AQL -> HealthDB instruction set machine)
-- Executor (HealthDB instruction set -> ResultSet)
 - Codec (ResultSet -> HealthDB data format)
 
 ### Links relevantes
