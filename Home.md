@@ -35,6 +35,12 @@ Domínio das questões de integração com serviços já disponíveis e que ofer
 - [SIGTAP](https://github.com/kyriosdata/db/wiki/SIGTAP)
 - [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
 
+#### Experiência do usuário
+- [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR)
+- [Ember](https://github.com/kyriosdata/db/wiki/Ember)
+- [UX arquétipos](https://github.com/kyriosdata/db/wiki/UX-arqu%C3%A9tipos)
+- [UX segurança](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a)
+
 #### Governança e gerenciamento
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
