@@ -6,6 +6,7 @@
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 - [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR)
+- [Autenticação & Autorização (A2)](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
