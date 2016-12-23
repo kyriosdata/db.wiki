@@ -8,3 +8,4 @@
 #### AQL
 - http://www.slideshare.net/borutf/querying-ehr-data-with-archetype-query-language 
 - http://www.slideshare.net/borutf/openehr-and-ihe-ecosystem?next_slideshow=1
+- http://www.slideshare.net/pablitox/design-and-implementation-of-clinical-databases-using-openehr
