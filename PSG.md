@@ -1,5 +1,13 @@
 ### Contexto
-Um arquétipo (ADL) é interpretado pelo HealthDB como um esquema lógico dos dados. Naturalmente, para que dados correspondentes possam ser armazenados e posteriormente recuperados é necessário converter um arquétipo (esquema lógico) em um esquema físico correspondente. 
+Um arquétipo (ADL) é interpretado pelo HealthDB como um esquema lógico dos dados. Naturalmente, para que dados correspondentes possam ser armazenados e posteriormente recuperados é necessário converter um arquétipo (esquema lógico) em um esquema físico correspondente. O email abaixo
 
+```
+As openEHR has no specification for a persistence model, there is no such
+thing as a conformant DB schema.  At Ocean we have developed a DB schema
+that is still evolving but this is transparent to any application as the API
+is based on the openEHR Information Model.  We may explore alternate DB
+schema's and even alternate data store technology, but again this will be
+transparent to the application.
+```
 ### Objetivo
 Definição de um gerador de esquema físico a partir do esquema lógico registrado em um arquétipo (ADL). 
