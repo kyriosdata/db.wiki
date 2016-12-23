@@ -4,3 +4,6 @@
 
 #### Uso de RDF
 - http://yosemitemanifesto.org/
+
+#### AQL
+- http://www.slideshare.net/borutf/querying-ehr-data-with-archetype-query-language 
