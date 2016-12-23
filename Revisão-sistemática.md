@@ -1,0 +1,2 @@
+- Semantic interoperability in standardized electronic health record databases ([aqui](http://dl.acm.org/citation.cfm?id=2166789&dl=ACM&coll=DL&CFID=707587019&CFTOKEN=82414580))
+- Semantic Interoperability in Healthcare Information for EHR Databases ([aqui](http://link.springer.com/chapter/10.1007%2F978-3-642-12038-1_11))
