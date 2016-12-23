@@ -39,6 +39,7 @@
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
 - [Requisitos](https://github.com/kyriosdata/db/wiki/Requisitos)
 - [ResultSet](https://github.com/kyriosdata/db/wiki/ResultSet)
+- [Revisão sistemática](https://github.com/kyriosdata/db/wiki/Revis%C3%A3o-sistem%C3%A1tica)
 - [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
 - [SGCN](https://github.com/kyriosdata/db/wiki/SGCN)
 - [SIGTAP](https://github.com/kyriosdata/db/wiki/SIGTAP)
