@@ -6,13 +6,13 @@ Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual adminis
 Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web com a qual um desenvolvedor ou administrador de uma instância do HealthDB realiza operações típicas de desenvolvimento ou administração. 
 
 ### Requisitos
-- Execução de consultas AQL
-- Criação de contas de acesso (e permissões)
+- Execução de consultas AQL. Ver exemplos do Think!EHR Explorer.
+- Criação de contas de acesso (e permissões).
 - Executar sentenças em [GraphQL](http://graphql.org/) (veja imagem abaixo)
 - Inserir dados (archetype-based)
 - Cadastrar arquétipos
 - Consultar e alterar configuração do HD
 - Efetuar operações de manutenção como backup.
-- Monitoramento da instância
+- Monitoramento da instância.
 
 ![image](https://cloud.githubusercontent.com/assets/1735792/19311280/0ba232f2-9064-11e6-83f6-3176d8ff3d20.png)
