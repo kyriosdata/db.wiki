@@ -1,5 +1,5 @@
 ### Contexto
-Um arquétipo (ADL) é interpretado pelo HealthDB como um esquema lógico dos dados. Naturalmente, para que dados correspondentes possam ser armazenados e posteriormente recuperados é necessário converter um arquétipo (esquema lógico) em um esquema físico correspondente. O email abaixo
+Um arquétipo (ADL) é interpretado pelo HealthDB como um esquema lógico dos dados. Naturalmente, para que dados correspondentes possam ser armazenados e posteriormente recuperados é necessário converter um arquétipo (esquema lógico) em um esquema físico correspondente. O [email](http://lists.openehr.org/pipermail/openehr-technical_lists.openehr.org/2007-November/003133.html) abaixo, extraído das listas de discussão do openEHR fornece informações sobre o assunto:
 
 ```
 As openEHR has no specification for a persistence model, there is no such
