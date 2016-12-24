@@ -1,0 +1,2 @@
+- Análise de desempenho e consumo de memória da AQL (parser disponível) comparado com Calcite, por exemplo. Garbage free?
+- Pré-compilação de AQL em linguagem interna? Compressão e pré-processamento (checagens) realizadas no cliente (HealthDB API)?
