@@ -6,3 +6,5 @@ Investigar o emprego de [WebAssembly](http://webassembly.org/) como meio de impl
 
 ### Links relevantes
 - [WebAssembly home](http://webassembly.org/)
+- [Rust environment para execução](https://www.rust-lang.org/en-US/)
+- [Compiling Rust to webassembly?](https://users.rust-lang.org/t/compiling-to-the-web-with-rust-and-emscripten/7627)
