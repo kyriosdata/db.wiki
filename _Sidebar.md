@@ -52,3 +52,4 @@
 - [UX segurança](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a)
 - [Versão Zero](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero)
 - [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
+- [TODO](https://github.com/kyriosdata/db/wiki/TODO)
