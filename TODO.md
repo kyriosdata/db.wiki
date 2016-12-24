@@ -1,3 +1,3 @@
 - Análise de desempenho e consumo de memória da AQL (parser disponível) comparado com Calcite, por exemplo. Garbage free?
-- Representação "interna" de AQL gerada no cliente, ainda quando se pretende validar. Pré-compilação de AQL em linguagem interna? Compressão e pré-processamento (checagens) realizadas no cliente (HealthDB API)?
+- Representação "interna" de AQL gerada no cliente, ainda quando se pretende validar. Pré-compilação de AQL em linguagem interna? Compressão e pré-processamento (checagens) realizadas no cliente (HealthDB API)? Versão interna de AQL pré-compilada (não necessariamente para consumo humano), mas com lexer e parser resolvidos. 
 - Enviar consulta a empresas fornecedoras de Certificados Digitais (ICP-Brasil) para averiguar "melhor arquitetura" para cliente que depende do uso de certificado? Levantar essa informação dos portais, documentos oferecidos por essas empresas?
