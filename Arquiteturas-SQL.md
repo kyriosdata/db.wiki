@@ -1,7 +1,9 @@
 ### Análise de arquiteturas de SGBDs Relacionais
 A definição da Arquitetura de Software do HealthDB deve ser estabelecida com base nos requisitos estabelecidos para esse SGBD. Contudo, SGBDs são ferramentas de "longa" existência e cujas experiências e aprendizados anteriores não podem ser ignorados. O presente projeto visa _analisar_ a arquitetura de software de cinco SGBDs:
 
-- [SimpleDB](http://www.cs.bc.edu/~sciore/simpledb/intro.html) (uso educacional)
+- Educacional
+ - [SimpleDB](http://www.cs.bc.edu/~sciore/simpledb/intro.html) (uso educacional)
+ - [RedBase] (http://cs.stanford.edu/people/widom/cs346/project.html)
 - [SQLite](https://sqlite.org/)
 - [Realm](https://realm.io/) (visto como substituto do SQLite) (ambos open-source) [fontes](https://github.com/realm)
 - [HSQLDB](http://hsqldb.org/)
