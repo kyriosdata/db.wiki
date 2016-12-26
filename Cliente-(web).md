@@ -17,6 +17,7 @@ Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web 
 - Monitoramento da instância.
 
 #### Links relevantes
+- [Electron](http://electron.atom.io/) caso opção por versão desktop seja realizada.
 - [Falcor](http://netflix.github.io/falcor/)
 - [GraphQL](http://graphql.org/)
 
