@@ -6,3 +6,7 @@ O experimento deverá fazer uso de ferramenta como UniK (https://github.com/emc-
 
 ### Links relevantes
 - UniK (https://github.com/emc-advanced-dev/unik) Mínimo de SO para executar um aplicativo. 
+- [Drawbridge](https://www.microsoft.com/en-us/research/project/drawbridge/)
+- [Unikernels](http://queue.acm.org/detail.cfm?id=2566628)
+- [Mirage](https://mirage.io/)
+- [HaLVM](http://galois.com/project/halvm/)
