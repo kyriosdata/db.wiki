@@ -8,6 +8,7 @@ O presente projeto tem como objetivo fazer uso das "boas práticas" para defini�
 - Deve ser possível explorar (executar os testes) de forma automática, sem intervenção humana.
 - Considerar o uso de **-Xms16m** e **-Xmx16m** para estabelecer exatos 16MB de uso pela JVM. Considere ainda 
 **-XX:PermSize=128m** e **-XX:MaxPermSize=128m** oferece controle similar para classes em Java (classloaders). Considere ainda o uso de **+PrintVMOptions** e as ferramentas [JConsole](http://docs.oracle.com/javase/7/docs/technotes/guides/management/jconsole.html) e [JVisualVM](https://visualvm.github.io/).
+- Código em HTML deve ser verificado com [HTML CodeSniffer](http://squizlabs.github.io/HTML_CodeSniffer/).
 
 ### Entregáveis
 - Plano de testes para o HealthDB.
