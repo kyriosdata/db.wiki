@@ -13,4 +13,5 @@ Não há dúvidas de que a impressão em papel deve ser "evitada", contudo, aind
 
 - JasperReports Studio (geração de templates) (http://community.jaspersoft.com/project/jaspersoft-studio)
 - JasperReports Library (geração de HTML, PDF, Excel, ...) (http://community.jaspersoft.com/project/jasperreports-library).
+- [Recharts](http://recharts.org/)
 
