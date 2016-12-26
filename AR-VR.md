@@ -7,3 +7,8 @@ Explorar formas de empregar AR/VR para navegar entre volumosas bases de dados em
 
 ### Entregáveis
 - Experimento onde base de dados fictícia é utilizada para ilustrar uso de AR/VR.
+
+#### Links relevantes
+- [Card board](https://vr.google.com/intl/en_uk/cardboard/get-cardboard/)
+- [HTC](http://www.vive.com/uk/)
+- [Oculus](https://www.oculus.com/)
