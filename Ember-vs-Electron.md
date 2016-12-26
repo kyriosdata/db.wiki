@@ -14,6 +14,7 @@ Estabelecer paralelo entre Ember e Electron, o que deve orientar a escolha da te
 
 ### Links relevantes
 
+- Existem vários tutoriais sobre Electron. Sugiro [esse](https://www.toptal.com/javascript/electron-cross-platform-desktop-apps-easy).
 - Ember (http://emberjs.com/)
 - Ember-cli (https://ember-cli.com/)
 - Ambiente web para desenvolvimento (http://jsfiddle.net/ember/)
