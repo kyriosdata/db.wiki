@@ -8,6 +8,7 @@ Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web 
 ### Requisitos
 - Execução de consultas AQL. Ver exemplos do Think!EHR Explorer.
 - Criação de contas de acesso (e permissões).
+- Recurso como linguagem natural poderia ser relevante nesse contexto? Por exemplo, [wit.ai](https://wit.ai/).
 - O que as estratégias como [Falcor](http://netflix.github.io/falcor/) e [GraphQL](http://graphql.org/) (veja imagem abaixo) podem fazer pelo cliente para execução de consultas AQL?
 - Inserir dados (archetype-based)
 - Cadastrar arquétipos
