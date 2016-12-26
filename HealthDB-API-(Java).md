@@ -1,6 +1,6 @@
 ### Descrição
 
-Um SGBD oferece seus serviços por meio de uma API (Application Programming Interface). Um cliente em execução em dado processo usam essa API para requisitar a realização de operações pelo HealthDB executado em outro processo. Essa comunicação é várias ordens de grandeza "mais lenta" que acesso à memória RAM, por exemplo, o que significa que seu desempenho tem impacto direto na percepção de latência na perspectiva do cliente.
+Um SGBD oferece seus serviços por meio de uma API (Application Programming Interface). Um cliente em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB executado em outro processo. Essa comunicação é várias ordens de grandeza "mais lenta" que acesso à memória RAM, por exemplo, o que significa que seu desempenho tem impacto direto na percepção de latência na perspectiva do cliente.
 
 ### Objetivo
 
@@ -11,6 +11,8 @@ O presente projeto visa definir e desenvolver uma API nativa do HealthDB, à sem
 - Cada cliente pode criar uma única conexão por vez com o HealthDB.
 - Cada conexão pode ser reutilizada de forma concorrente pelo Cliente.
 - Cliente pode fechar uma conexão e abrir uma outra.
+- Definir de forma exaustiva e detalhada as mensagens trocadas entre cliente e HealthDB.
+- Interação deve ser ilustrada por meio de vários exemplos.
 
 ### Entregáveis
 - Definição da HealthDB API
