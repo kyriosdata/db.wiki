@@ -22,3 +22,4 @@ Estabelecer paralelo entre Ember e Electron, o que deve orientar a escolha da te
 - Ambiente web para desenvolvimento (https://ember-twiddle.com/)
 - https://ghost.org/ (feito com Ember)
 - http://www.discourse.org/ (feito com Ember)
+- [Recharts](http://recharts.org/)
