@@ -29,7 +29,7 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA). Responsável por produzir um plano de execução para a árvore sintática abstrata correspondente a uma consulta AQL. Entrada: árvore sintática e esquema gerado pelo PSG. Saída: sentenças na linguagem HVM.
 - HVM. A HealthDB Virtual Machine (HVM) executa instruções conforme o serviço de _storage engine_ empregado (camada imediatamente abaixo).
 
-#### Storage engine
+#### Storage engine layer
 - Native
  - Codec
  - Buffer management
