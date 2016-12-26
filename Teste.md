@@ -17,3 +17,4 @@ O presente projeto tem como objetivo fazer uso das "boas pr√°ticas" para defini√
 ### Links relevantes
 - [Gauge](http://getgauge.io/)
 - https://en.wikipedia.org/wiki/Test_plan
+- [Santandard JavaScript Code](http://standardjs.com/)
