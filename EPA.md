@@ -1,6 +1,6 @@
 ### Descrição
 
-EPA (Execution Plan for AQL) define como uma dada consulta em AQL deve ser executada. Naturalmente, para qualquer que seja a consulta AQL, um plano correspondente deve ser estabelecido antes que a consulta (o plano) seja executada. 
+[AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta baseada em arquétipos. Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente. Caso a análise seja positiva, então é convertida no plano de execução correspondente, ou EPA (Execution Plan for AQL). 
 
 ### Objetivo
 
