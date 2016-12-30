@@ -8,6 +8,7 @@
 - [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR)
 - [Autenticação & Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
+- [Bot](https://github.com/kyriosdata/db/wiki/Bot)
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
 - [Cliente (console)](https://github.com/kyriosdata/db/wiki/Cliente-(console))
