@@ -11,4 +11,9 @@ O presente projeto visa definir e desenvolver um _codec_ para atender grafos de 
 - Implementação da estratégia. 
 
 ### Requisitos
-- Primeiro byte deve indicar a versão do formato (CODEC). 
+- Primeiros quatro bytes identificam o tipo do arquivo (HealthDB) (HDB) seguido de um byte para identificar a versão (V).
+```
++--------+
+|H D B V |
++--------+
+```
