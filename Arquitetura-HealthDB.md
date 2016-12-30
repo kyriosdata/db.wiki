@@ -27,7 +27,7 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
 
 #### Data layer
-- Data Schema Generator ([DSG](https://github.com/kyriosdata/db/wiki/PSG)). Módulo que recebe uma árvore sintática abstrata de um arquétipo e produz um esquema em conformidade com a _storage engine_ empregada pelo HealthDB.
+- Data Schema Generator ([DSG](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))). Módulo que recebe uma árvore sintática abstrata de um arquétipo e produz um esquema em conformidade com a _storage engine_ empregada pelo HealthDB.
 - HVM. A HealthDB Virtual Machine (HVM) executa instruções conforme o serviço de _storage engine_ empregado (camada imediatamente abaixo).
 
 #### Storage engine layer
