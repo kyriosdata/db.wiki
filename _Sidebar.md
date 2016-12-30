@@ -21,7 +21,7 @@
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Ember vs Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
-- [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA)
+- [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL)
 - [e-SUS AB](https://github.com/kyriosdata/db/wiki/e-SUS-AB)
 - [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
