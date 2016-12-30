@@ -27,9 +27,10 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
 
 #### Data layer
-- Data Schema Generator ([DSG](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))). Módulo que recebe uma árvore sintática abstrata de um arquétipo e produz um esquema em conformidade com a _storage engine_ a ser utilizada pelo HealthDB. Possivelmente cria metadados empregados pelo Storage Engine Query Generator. 
-- Data Query Generator ([DQG](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema em consulta que pode ser executada pela _storage engine_.
-- Storage Engine Conector. Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manger_ requisições.
+- Data Schema Generator ([DSG](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))). Módulo que recebe a representação interna de um arquétipo produzida pelo compilador de ADL e produz: (a) um esquema em conformidade com a _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes. 
+- Data Query Generator ([DQG](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema (metadados) em consulta que pode ser executada pela _storage engine_.
+- Storage Engine Conector. Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manager_ requisições. No sentido inverso, o conector faz uso de um conversor dos dados produzidos pela execução do _storage engine_ no formato empregado internamente pelo HealthDB.
+- Conversor de dados. Responsável pela conversão de dados entre os formatos HealthDB e aquele empregado pela _storage engine_ conforme os metadados produzidos pelo gerador de esquema. 
 
 #### Storage engine layer
 - Native
