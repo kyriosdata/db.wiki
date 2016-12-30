@@ -9,3 +9,6 @@ O presente projeto visa definir e desenvolver um _codec_ para atender grafos de 
 ### Entregáveis
 - Estratégia a ser utilizada pelo _codec_. Deve considerar desempenho de operação, capacidade de compressão e dificuldade de implementação.
 - Implementação da estratégia. 
+
+### Requisitos
+- Primeiro byte deve indicar a versão do formato (CODEC). 
