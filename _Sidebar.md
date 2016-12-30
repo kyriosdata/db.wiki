@@ -16,6 +16,7 @@
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
+- [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL)
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
