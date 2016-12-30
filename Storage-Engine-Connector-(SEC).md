@@ -1,0 +1,2 @@
+#### Contexto
+A _storage engine_ empregada pelo HealthDB não é predefinida, de fato, pode ser "substituída" e, para que a substituição não repercuta nos demais componentes do HealthDB, é necessário um conector que encapsule as diferenças entre as _storage engines_ a serem utilizadas.
