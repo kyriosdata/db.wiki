@@ -20,6 +20,7 @@
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
+- [Data Query Generator](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))
 - [Data Schema Generator](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Ember vs Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
