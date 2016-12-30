@@ -6,4 +6,7 @@
 
 ### Objetivo
 
-O presente projeto visa construir o compilador para ADL a ser utilizado pelo HealthDB. 
+O presente projeto visa construir o compilador para ADL a ser utilizado pelo HealthDB e inclui a definição da representação interna.
+
+#### Requisitos
+- A definição da representação interna deve "facilitar" o consumo do conteúdo de um arquivo ADL para processamento automático.
