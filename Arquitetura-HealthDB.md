@@ -23,8 +23,8 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - Caso de uso Execução de consulta AQL. 
 
 #### Archetype layer
-- ADL Parser. Responsável por receber um arquétipo descrito em ADL e produzir a árvore sintática abstrata correspondente.
-- AQL Parser. Responsável por produzir a árvore sintática abstrata para uma dada consulta AQL de entrada.
+- [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
+- [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
 - Physical Schema Generator ([PSG](https://github.com/kyriosdata/db/wiki/PSG)). Módulo que recebe uma árvore sintática abstrata de um arquétipo e produz um esquema em conformidade com a _storage engine_ empregada pelo HealthDB.
 - [Execution Plan for AQL](https://github.com/kyriosdata/db/wiki/EPA). Responsável por produzir um plano de execução para a árvore sintática abstrata correspondente a uma consulta AQL. Entrada: árvore sintática e esquema gerado pelo PSG. Saída: sentenças na linguagem HVM.
 - HVM. A HealthDB Virtual Machine (HVM) executa instruções conforme o serviço de _storage engine_ empregado (camada imediatamente abaixo).
