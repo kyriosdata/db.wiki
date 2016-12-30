@@ -28,7 +28,7 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 
 #### Data layer
 - Data Schema Generator ([DSG](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))). Módulo que recebe uma árvore sintática abstrata de um arquétipo e produz um esquema em conformidade com a _storage engine_ a ser utilizada pelo HealthDB. Possivelmente cria metadados empregados pelo Storage Engine Query Generator. 
-- Query Generator. Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema em consulta que pode ser executada pela _storage engine_.
+- Data Query Generator ([DQG](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema em consulta que pode ser executada pela _storage engine_.
 - Storage Engine Conector. Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manger_ requisições.
 
 #### Storage engine layer
