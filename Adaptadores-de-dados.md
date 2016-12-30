@@ -1,0 +1,2 @@
+#### Contexto
+A _storage engine_ empregada pelo HealthDB pode ser um SGBD SQL ou um SGBD NoSQL, dentre outras opções. Adicionalmente, cabe ao Data Schema Generator produzir um esquema compatível com um dado arquétipo. Em consequência, o formato "real" dos dados varia conforme a configuração do HealthDB, o que obriga a existência de um adaptador (mais que um simples conversor) que "transforma" dados entre o formato padrão adotado internamente pelo HealthDB e aquele oferecido pela _storage engine_ utilizada.
