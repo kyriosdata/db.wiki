@@ -50,6 +50,7 @@
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [SNOMED-CT](https://github.com/kyriosdata/db/wiki/SNOMED-CT)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
+- [Storage Engine Connector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC))
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 - [UX arquétipos](https://github.com/kyriosdata/db/wiki/UX-arqu%C3%A9tipos)
