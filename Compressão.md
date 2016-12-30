@@ -8,3 +8,6 @@ O objetivo do presente trabalho é investigar implementações disponíveis e or
 - Identificação e definição de cenários de usos de dados.
 - Seleção de algoritmos "compatíveis" com os cenários (acima). 
 - Análise de implementação de pelo menos dois algoritmos selecionados.
+
+#### Links relevantes
+- [Snappy](https://google.github.io/snappy/) usado por CouchStore sempre.
