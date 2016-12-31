@@ -6,4 +6,4 @@ Analisar recursos de visualização para ADL e AQL atualmente empregados seguida
 
 #### Entregáveis
 - Proposta de visualização
-- Implementação de geração de saída para [D3](https://d3js.org/) e [Graphviz](http://www.graphviz.org/).
+- Implementação de geração de saída de AQL, ADL, tabelas e grafos de objetos para [D3](https://d3js.org/) e [Graphviz](http://www.graphviz.org/).
