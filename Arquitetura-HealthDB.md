@@ -22,7 +22,6 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 #### Application layer
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
 - Auditoria.
-- Process Manager.
 - Conexão com serviços externos.
 - Caso de uso Importar/Exportar dados. 
 - Caso de uso gerenciamento de arquétipos.
