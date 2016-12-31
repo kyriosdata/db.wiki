@@ -12,9 +12,11 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 Os módulos do HealthDB estão organizados em camadas: (a) user interface layer; (b) application layer; (c) archetype layer e (d) storage layer.
 
 #### User interface layer
-- HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
 - Cliente ([web](https://github.com/kyriosdata/db/wiki/Cliente-(web))). O Cliente web oferece acesso ao HealthDB para operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas, por meio do _browser_.
 - Cliente ([console](https://github.com/kyriosdata/db/wiki/Cliente-(console))). Assegura acesso aos serviços do HealthDB por meio de console. 
+
+#### Communications layer
+- HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores). Assegura representação do formato empregado pelo HealthDB em XML, JSON e outros, e vice-versa.
 
 #### Application layer
