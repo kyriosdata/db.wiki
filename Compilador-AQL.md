@@ -19,4 +19,6 @@ O presente projeto visa construir o compilador para AQL a ser utilizado pelo Hea
 - P4. Otimizador do plano lógico (reescrita da representação interna).
 
 #### Links relevantes
+- [Antlr](http://www.antlr.org/)
 - [JavaCC](http://javacc.org/)
+- [SableCC](http://www.sablecc.org/)
