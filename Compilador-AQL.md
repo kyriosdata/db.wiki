@@ -17,3 +17,6 @@ O presente projeto visa construir o compilador para AQL a ser utilizado pelo Hea
  - Verificação de tipos. 
 - P3. Gerador do plano lógico (representação interna).
 - P4. Otimizador do plano lógico (reescrita da representação interna).
+
+#### Links relevantes
+- [JavaCC](https://javacc.java.net/)
