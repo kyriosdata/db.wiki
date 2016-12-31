@@ -7,3 +7,11 @@
 ### Objetivo
 
 O presente projeto visa construir o compilador para AQL a ser utilizado pelo HealthDB. 
+
+#### Passos
+- P1. Erros léxicos e sintáticos. Parser recebe a consulta AQL, conforme fornecida, e monta a Árvore Sintática (AS).
+- P2. Validação semântica. AS é validada (_semantic checking_) pelo preprocessador:
+ - Arquétipos referenciados devem estar "cadastrados".
+ - _Paths_ referenciados validados.
+ - Usos dos atributos.
+ - Verificação de tipos. 
