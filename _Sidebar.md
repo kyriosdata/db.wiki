@@ -56,6 +56,6 @@
 - [UX arquétipos](https://github.com/kyriosdata/db/wiki/UX-arqu%C3%A9tipos)
 - [UX segurança](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a)
 - [Versão Zero](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero)
-- [Visualização](https://github.com/kyriosdata/db/wiki/Visualiza%C3%A7%C3%A3o-(ADL,-AQL,-tabelas))
+- [Visualização (ADL, AQL, Tables, Graphs)](https://github.com/kyriosdata/db/wiki/Visualiza%C3%A7%C3%A3o)
 - [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
 - [TODO](https://github.com/kyriosdata/db/wiki/TODO)
