@@ -23,6 +23,7 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
 - Auditoria.
 - Process Manager.
+- Conexão com serviços externos.
 - Caso de uso Importar/Exportar dados. 
 - Caso de uso gerenciamento de arquétipos.
 - Caso de uso Execução de consulta AQL. 
@@ -34,6 +35,7 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 - Data Query Generator ([DQG](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema (metadados) em consulta que pode ser executada pela _storage engine_.
 - [Adaptadores de dados](https://github.com/kyriosdata/db/wiki/Adaptadores-de-dados). Inclui: (a) conversão de dados no formato empregado pelo HealthDB para dados no formato empregado pelo _storage engine_ e (b) conversão de dados no formato utilizado pelo _storage engine_ em dados no formato empregado pelo HealthDB. 
 - [Storage Engine Conector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC)). Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manager_ requisições. No sentido inverso, o conector faz uso de um conversor dos dados produzidos pela execução do _storage engine_ no formato empregado internamente pelo HealthDB.
+- Metadata Manager. Oferece serviços para persistência de informações sobre dados. 
 
 #### Storage engine layer
 - Native
