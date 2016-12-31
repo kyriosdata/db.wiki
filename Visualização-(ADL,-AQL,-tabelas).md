@@ -10,3 +10,4 @@ Analisar recursos de visualização para ADL e AQL atualmente empregados seguida
 
 #### Links relevantes
 - [Bibliotecas](http://abeautifulwww.com/2008/09/08/20-useful-visualization-libraries/)
+- [GraphStream](http://graphstream-project.org/)
