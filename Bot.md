@@ -11,3 +11,5 @@ Propor uso de _bot_ para localização de arquétipos na base do CKM.
 - [Amazon Lex](https://aws.amazon.com/lex/)
 - [Google Actions](https://developers.google.com/actions/)
 - [Microsoft Bot](https://dev.botframework.com/)
+- [wit.ai](https://wit.ai/)
+
