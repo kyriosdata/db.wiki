@@ -9,7 +9,9 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 - Prova de conceito (demonstração da viabilidade da arquitetura proposta acima).
 
 ### Visão de módulos
-Os módulos do HealthDB estão organizados em camadas: (a) user interface layer; (b) application layer; (c) archetype layer e (d) storage layer.
+Os módulos do HealthDB estão organizados em camadas cujas dependências são indicadas pelas orientações das setas na figura abaixo.
+
+![image](https://cloud.githubusercontent.com/assets/1735792/21581329/16790962-d015-11e6-8dd8-7bb4b2eb6d43.png)
 
 #### User interface layer
 - Cliente ([web](https://github.com/kyriosdata/db/wiki/Cliente-(web))). O Cliente web oferece acesso ao HealthDB para operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas, por meio do _browser_.
