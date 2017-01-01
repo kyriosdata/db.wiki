@@ -57,6 +57,7 @@ Os módulos do HealthDB estão organizados em camadas: (a) user interface layer;
 ### Links relevantes
 - [Architecture of a Database System](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
 - [Comentários](https://blog.acolyer.org/2015/01/20/architecture-of-a-database-system/) sobre texto acima.
+- [Layered architecture](https://msdn.microsoft.com/en-us/library/ee658109.aspx) base para as camadas acima.
 - [Evaluating Model-Driven Development for large-scale EHRs through the openEHR approach](http://www-sciencedirect-com.ez49.periodicos.capes.gov.br/science/article/pii/S1386505616300247)
 - [Evaluation of software maintainability with openEHR – a comparison of architectures](http://www-sciencedirect-com.ez49.periodicos.capes.gov.br/science/article/pii/S1386505614001415)
 - [Evolutionary architecture](https://www.thoughtworks.com/insights/blog/microservices-evolutionary-architecture) aplica-se nesse caso?
