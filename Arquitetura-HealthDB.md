@@ -17,11 +17,10 @@ As _tiers_ indicam como as camadas podem estar distribuídas em um ambiente de e
 
 ![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/21582994/a72fa11c-d053-11e6-8920-4fd71efa6484.png) 
 
+Os principais componentes de cada uma das camadas são identificados abaixo. 
+
 #### User interface layer
 - Cliente Administrativo e Desenvolvimento ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
-
-#### Communications layer
-- HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
 
 #### Application layer
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
@@ -40,17 +39,18 @@ As _tiers_ indicam como as camadas podem estar distribuídas em um ambiente de e
 - Metadata Manager. Oferece serviços para persistência de informações sobre dados. 
 
 #### Storage engine layer
-- Native
+- Native. Implementação personalizada para contemplar apenas os requisitos do HealthDB, por exemplo, não inclui a noção de transação.  
  - Codec
  - Buffer management
  - File manager
  - Transaction manager
  - Catalog manager
  - Data dictionary manager
-- SQL
+- SQL. 
 - NoSQL
 
-### Alguns componentes candidatos
+#### Outros componentes
+- HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
 - Configuração
 - Instalação (inicialização)
 - Acesso remoto (API)
