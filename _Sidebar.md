@@ -11,6 +11,7 @@
 - [Bot](https://github.com/kyriosdata/db/wiki/Bot)
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
+- Cliente ([CAD](https://github.com/kyriosdata/db/wiki/CAD))
 - [Cliente (console)](https://github.com/kyriosdata/db/wiki/Cliente-(console))
 - [Cliente (gui)](https://github.com/kyriosdata/db/wiki/Cliente-(gui))
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
