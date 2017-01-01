@@ -40,22 +40,11 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 
 #### Storage engine layer
 - Native. Implementação personalizada para contemplar apenas os requisitos do HealthDB, por exemplo, não inclui a noção de transação.  
- - Codec
- - Buffer management
- - File manager
- - Transaction manager
- - Catalog manager
- - Data dictionary manager
 - SQL. 
 - NoSQL
 
-#### Outros componentes
+#### Interação com o HealthDB
 - HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
-- Configuração
-- Instalação (inicialização)
-- Acesso remoto (API)
-- Logging
-- Monitoramento
 
 ### Links relevantes
 - [Architecture of a Database System](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
