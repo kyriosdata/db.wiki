@@ -11,7 +11,7 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 ### Visão de camadas
 As camadas do HealthDB e as dependências são indicadas na figura abaixo.
 
-![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/21582899/d72d6510-d04f-11e6-987d-621e78dde1a6.png)
+![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/21582970/8f1f6b26-d052-11e6-8447-72476e2e32b6.png)
 
 #### User interface layer
 - Cliente Administrativo e Desenvolvimento ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
