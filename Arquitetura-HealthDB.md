@@ -8,10 +8,14 @@ A implementação de um SGBD deve ser precedida pela definição da arquitetura 
 - Documentação da Arquitetura de Software do HealthDB (considerar padrões aplicáveis).
 - Prova de conceito (demonstração da viabilidade da arquitetura proposta acima).
 
-### Visão de camadas
-As camadas do HealthDB e as dependências são indicadas na figura abaixo.
+### Visão de camadas (e _tiers_)
+As camadas do HealthDB e os usos permitidos das funções que oferecem são indicadas na figura abaixo. Essa é uma organização lógica das responsabilidades do HealthDB.
 
 ![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/21582970/8f1f6b26-d052-11e6-8447-72476e2e32b6.png)
+
+As _tiers_ indicam como as camadas podem estar distribuídas em um ambiente de execução. À semelhança de SGBDs convencionais, o HealthDB pode ser executado em um único nó (nesse caso, todas as camadas são executadas em um único computador). O cenário mais provável, contudo, é ilustrado na figura abaixo, onde as camadas _Application layer_ e _Data layer_ são executadas em uma única _tier_. De fato, os componentes que implementam essa camada são executados por um único processo (em tempo, podem fazer uso de várias _threads_). A visão de processos fornece detalhes.
+
+![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/21582994/a72fa11c-d053-11e6-8920-4fd71efa6484.png) 
 
 #### User interface layer
 - Cliente Administrativo e Desenvolvimento ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
