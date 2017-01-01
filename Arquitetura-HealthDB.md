@@ -14,7 +14,7 @@ As camadas do HealthDB e as dependências são indicadas na figura abaixo.
 ![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/21581353/4b8f72a2-d016-11e6-9e62-8906673cf8ab.png)
 
 #### User interface layer
-- Cliente Administrativo e Desenvolvimento (CAD). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Fornecido em duas versões: 
+- Cliente Administrativo e Desenvolvimento ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Fornecido em duas versões: 
  - Versão [web](https://github.com/kyriosdata/db/wiki/Cliente-(web)).
  - Versão [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)). Nem todo ambiente de execução do HealthDB é acompanhado de ambiente gráfico.
 
