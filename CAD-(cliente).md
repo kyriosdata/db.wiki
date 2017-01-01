@@ -9,7 +9,6 @@ Definição dos serviços oferecidos pelo cliente de administração e de desenv
 - Interagir com o HealthDB por meio da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
 - Edição, submissão e visualização dos resultados de consultas AQL. Ver exemplos do Think!EHR Explorer.
 - Criação de contas de acesso (e permissões).
-- Recurso como linguagem natural poderia ser relevante nesse contexto? Por exemplo, [wit.ai](https://wit.ai/).
 - O que as estratégias como [Falcor](http://netflix.github.io/falcor/) e [GraphQL](http://graphql.org/) (veja imagem abaixo) podem fazer pelo cliente para execução de consultas AQL?
 - Inserir dados (archetype-based)
 - Cadastrar arquétipos
