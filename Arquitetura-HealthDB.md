@@ -14,9 +14,7 @@ As camadas do HealthDB e as dependências são indicadas na figura abaixo.
 ![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/21581353/4b8f72a2-d016-11e6-9e62-8906673cf8ab.png)
 
 #### User interface layer
-- Cliente Administrativo e Desenvolvimento ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões:
- - Versão [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)).
- - Versão [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)). Nem todo ambiente de execução do HealthDB é acompanhado de ambiente gráfico.
+- Cliente Administrativo e Desenvolvimento ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
 
 #### Communications layer
 - HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
