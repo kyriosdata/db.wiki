@@ -18,15 +18,13 @@ As camadas do HealthDB e as dependências são indicadas na figura abaixo.
 
 #### Communications layer
 - HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
-- [Conversores](https://github.com/kyriosdata/db/wiki/Conversores). Assegura representação do formato empregado pelo HealthDB em XML, JSON e outros, e vice-versa.
 
 #### Application layer
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
 - Auditoria.
 - Conexão com serviços externos utilizados pelo HealthDB, por exemplo, CNS, CNES e outros. 
-- Caso de uso Importar/Exportar dados. 
-- Caso de uso gerenciamento de arquétipos.
-- Caso de uso Execução de consulta AQL. 
+- Gerencia os casos de uso do HealthDB: Importar/Exportar dados; gerenciamento de arquétipos; execução de consulta AQL. 
+- [Conversores](https://github.com/kyriosdata/db/wiki/Conversores). Assegura representação do formato empregado pelo HealthDB em XML, JSON e outros, e vice-versa.
 
 #### Data layer
 - [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
