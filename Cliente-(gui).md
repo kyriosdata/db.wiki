@@ -1,9 +1,9 @@
 ### Descrição
 
-Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. Embora a referência é para um aplicativo web (via browser), a alternativa desktop também é possível, conforme a ser decidido por [Ember & Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron).
+Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. Atualmente duas formas são comumente encontradas para aplicativos gráficos: web ou desktop. 
 
 ### Objetivo
-Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web com a qual um desenvolvedor ou administrador de uma instância do HealthDB realiza operações típicas de desenvolvimento ou administração. O cliente irá interagir com o HealthDB por meio da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
+Definir e desenvolver um cliente gráfico por meio do qual um desenvolvedor ou administrador de uma instância do HealthDB realiza operações típicas de desenvolvimento ou administração. O cliente irá interagir com o HealthDB por meio da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
 
 ### Requisitos
 - Execução de consultas AQL. Ver exemplos do Think!EHR Explorer.
@@ -17,6 +17,7 @@ Definir e desenvolver um cliente gráfico oferecido por meio de aplicação web 
 - Monitoramento da instância.
 
 #### Links relevantes
+- [Ember & Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Electron](http://electron.atom.io/) caso opção por versão desktop seja realizada.
 - [Falcor](http://netflix.github.io/falcor/)
 - [GraphQL](http://graphql.org/)
