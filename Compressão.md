@@ -13,3 +13,4 @@ O objetivo do presente trabalho é investigar implementações disponíveis e or
 - [Snappy](https://google.github.io/snappy/) usado por CouchStore sempre.
 - [Infoq Lzfse](https://www.infoq.com/news/2016/07/apple-lzfse-lossless-opensource)
 - [lz4](https://cyan4973.github.io/lz4/)
+- [WiredTiger](https://docs.mongodb.com/manual/core/wiredtiger/#compression) uses block compression with snappy.
