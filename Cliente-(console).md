@@ -7,6 +7,15 @@ Um SGBD pode ser executado em ambiente no qual o acesso deve ocorrer por meio de
 - Identificar estratégia de implementação de interação via linha de comandos em Java. Inclui eventual seleção de biblioteca ou ferramenta disponível. 
 - Implementação de aplicativo que interage com o usuário via linha de comandos em conformidade com o modelo de interação planejado para o HealthDB, para acesso aos serviços oferecidos pelo HealthDB por meio da [API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) definida para tal.
 
+#### Visão
+````
+$> hdb
+HealthDB console interface (1.0.0.0)
+Copyright (c) 2017 by UFG
+
+hdb> 
+````
+
 ### Links relevantes
 - [Spring Shell](http://projects.spring.io/spring-shell/)
 - [Clamshell](https://github.com/vladimirvivien/clamshell-cli)
