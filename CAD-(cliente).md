@@ -3,7 +3,7 @@
 Um SGBD é geralmente fornecido com um cliente por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. 
 
 ### Objetivo
-Definição dos serviços oferecidos pelo cliente fornecido com o HealthDB.
+Definição dos serviços oferecidos pelo cliente de administração e de desenvolvimento do HealthDB.
 
 ### Requisitos
 - Interagir com o HealthDB por meio da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
