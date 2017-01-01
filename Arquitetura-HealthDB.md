@@ -13,7 +13,7 @@ As camadas do HealthDB e os usos permitidos das funções que oferecem são indi
 
 ![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/21582970/8f1f6b26-d052-11e6-8447-72476e2e32b6.png)
 
-As _tiers_ indicam como as camadas podem estar distribuídas em um ambiente de execução. À semelhança de SGBDs convencionais, o HealthDB pode ser executado em um único nó (nesse caso, todas as camadas são executadas em um único computador). O cenário mais provável, contudo, é ilustrado na figura abaixo, onde as camadas _Application layer_ e _Data layer_ são executadas em uma única _tier_. De fato, os componentes que implementam essa camada são executados por um único processo (em tempo, podem fazer uso de várias _threads_). A visão de processos fornece detalhes.
+As _tiers_ indicam como as camadas podem estar distribuídas em um ambiente de execução. À semelhança de SGBDs convencionais, o HealthDB pode ser executado em um único nó (nesse caso, todas as camadas são executadas em um único computador). O cenário mais provável, contudo, é ilustrado na figura abaixo, onde as camadas _Application layer_ e _Data layer_ são executadas em uma única _tier_. De fato, os componentes que implementam essas duas camadas são executados em um único processo (a visão de processos fornece detalhes). As demais camadas podem ser executadas em _tiers_ distintas ou não. 
 
 ![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/21582994/a72fa11c-d053-11e6-8920-4fd71efa6484.png) 
 
