@@ -17,3 +17,6 @@ Um SGBD para a elaboração de SIS em todo o Brasil significa que deve ser asseg
 - Como medir a qualidade do serviço oferecido? Como monitorar?
 - Como monitorar aspectos de segurança e privacidade? Quais os processos?
 - Processos de comunicação para interessados no projeto? O que é necessário?
+
+#### Links relevantes
+- [Portal](https://github.com/kyriosdata/db/wiki/Portal)
