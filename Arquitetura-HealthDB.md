@@ -39,7 +39,7 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 - Metadata Manager. Oferece serviços para persistência de informações sobre dados. 
 
 #### Storage engine layer
-- Native. Implementação personalizada para contemplar apenas os requisitos do HealthDB, por exemplo, não inclui a noção de transação. Inclui _file manager_, _buffer manager_ e componentes similares.
+- Native. Implementação personalizada para contemplar apenas os requisitos do HealthDB, por exemplo, não inclui a noção de transação. Inclui _file manager_, _buffer manager_ e componentes similares. O [Codec](https://github.com/kyriosdata/db/wiki/Codec) é um dos principais componentes, responsável pela representação (empacotamento) dos dados.
 - SQL. 
 - NoSQL
 
