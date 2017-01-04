@@ -10,4 +10,4 @@ Referências:
 - ABNT NBR ISO 22301:2013 -- Segurança da sociedade -- Sistema de gestão de continuidade de negócios -- Requisitos [2]
 
 #### Objetivo
-Conceber um SGCN para o HealthDB. O SGCN definido provavelmente induz a definição de funções compatíveis, o que deve gerar [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos).
+Conceber um SGCN para o HealthDB. O SGCN definido provavelmente induz a definição de funções compatíveis, o que deve gerar [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos). Deve-se observar, sobre esse aspecto, eventuais orientações fornecidas pela ([Certificação da SBIS](http://www.sbis.org.br/certificacao-sbis)).
