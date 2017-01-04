@@ -1,8 +1,15 @@
+#### Contexto
+A construção de um produto de software para o qual se prevê uma "longa" vida envolve planejamento além do desenvolvimento propriamente dito. A evolução (continuidade) do produto é um dos componentes relevantes na vida de um produto de software.
 
-## Elaboração de Plano de Governança de TI para HealthDB
+#### Objetivo
+Elaborar um plano de governança de TI para o HealthDB. 
 
+#### Requisitos
+
+- Orientar interessados no patrocínio do projeto.
 Um SGBD para a elaboração de SIS em todo o Brasil significa que deve ser assegurada a "continuidade" do projeto com evoluções naturais do código. 
 
+#### Questões relevantes
 - Como o projeto será mantido?
 - Alguma instituição será responsável?
 - uma prestadora de serviço será criada?
