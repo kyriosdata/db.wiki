@@ -12,3 +12,6 @@ Atualmente há considerável conjunto de tecnologias que podem ser empregadas pe
 - Levantamento de tecnologias relevantes empregadas por SGBDs (cinco referências citadas acima).
 - Análise das tecnologias relevantes (dois itens acima).
 - Registro do resultado da análise (versão 1.0) no "Radar Tecnológico" do HealthDB.
+
+#### Links relevantes
+- [ProGuard](https://www.guardsquare.com/en/proguard)
