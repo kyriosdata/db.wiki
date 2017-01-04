@@ -37,7 +37,7 @@
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
 - [LMAX Disrupter](https://github.com/kyriosdata/db/wiki/LMAX-Disrupter)
-- [Monitoramento](https://github.com/kyriosdata/db/wiki/Monitoramento)
+- [Monitoramento e Logging](https://github.com/kyriosdata/db/wiki/Monitoramento-e-Logging)
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
 - [Palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes)
