@@ -1,3 +1,5 @@
-## Portal do projeto HealthDB
+#### Contexto
+O Programa HealthDB é extenso e exige a participação de vários integrantes internos: pesquisadores; estudantes; técnicos e outros. Além da comunidade externa, que inclui usuários e colaboradores. Nesse cenário, a comunicação torna-se um fator relevante de sucesso, inclusive para orientar ações do programa. 
 
-O Projeto HealthDB depende de presença clara e objetiva na internet até para estimular a contribuição de terceiros (interessados no projeto). 
+#### Objetivo
+Comunicar de forma clara e objetiva na internet as ações em andamento, resultados e outras informações úteis para a comunidade envolvida com o HealthDB.
