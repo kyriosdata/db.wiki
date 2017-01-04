@@ -36,6 +36,7 @@
 - [HealthDB API (JavaScript)](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript))
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
+- [LMAX Disrupter](https://github.com/kyriosdata/db/wiki/LMAX-Disrupter)
 - [Monitoramento](https://github.com/kyriosdata/db/wiki/Monitoramento)
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
 - [Palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave)
