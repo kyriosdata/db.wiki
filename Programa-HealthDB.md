@@ -1,4 +1,4 @@
-#### Bem-vindo ao Programa HealthDB
+#### Bem-vindo!
 O Programa HealthDB é formado por uma coleção de projetos que envolvem atividades de pesquisa, inovação e desenvolvimento. 
 
 #### Objetivo
