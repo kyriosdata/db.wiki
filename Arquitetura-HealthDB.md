@@ -34,12 +34,11 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
 - Data Schema Generator ([DSG](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))). Módulo que recebe a representação interna de um arquétipo produzida pelo compilador de ADL e produz: (a) um esquema em conformidade com a _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes. 
 - Data Query Generator ([DQG](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema (metadados) em consulta que pode ser executada pela _storage engine_.
-- [Adaptadores de dados](https://github.com/kyriosdata/db/wiki/Adaptadores-de-dados). Inclui: (a) conversão de dados no formato empregado pelo HealthDB para dados no formato empregado pelo _storage engine_ e (b) conversão de dados no formato utilizado pelo _storage engine_ em dados no formato empregado pelo HealthDB. 
 - [Storage Engine Conector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC)). Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manager_ requisições. No sentido inverso, o conector faz uso de um conversor dos dados produzidos pela execução do _storage engine_ no formato empregado internamente pelo HealthDB.
 - Metadata Manager. Oferece serviços para persistência de informações sobre dados. 
 
 #### Storage engine layer
-- Adaptador. Converte código imperativo na linguagem HML (HealthDB Machine Language) em sentenças correspondentes para um _Storage Engine_ específico.
+- [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptadores-de-dados. Realiza várias funções que permitem "isolar" uma implementação específica dos serviços de armazenamento empregada da camada de dados.
 - Native. Implementação personalizada para contemplar apenas os requisitos do HealthDB, por exemplo, não inclui a noção de transação. Inclui _file manager_, _buffer manager_ e componentes similares. O [Codec](https://github.com/kyriosdata/db/wiki/Codec) é um dos principais componentes, responsável pela representação dos dados no formato do HealthDB, assim como o Adapter, responsável pelo processo de empacotamento do resultado de consultas.
 - SQL. 
 - NoSQL
