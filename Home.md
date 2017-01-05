@@ -6,11 +6,11 @@ O Programa HealthDB é responsável pelo desenvolvimento do HealthDB e compreend
 #### Objetivo
 > Definir e desenvolver o HealthDB.
 
-#### Definição do HealthDB
-O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do SGBD com seus clientes e as funções a serem oferecidas pelo SGBD. Essa perspectiva funcional, contudo, precisa ser complementada com requisitos de qualidade (requisitos "não funcionais"). De posse de um conjunto "razoável" de requisitos pode-se conceber uma arquitetura de software que o satisfaça. 
+#### Definir o HealthDB
+O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do SGBD com seus clientes. Essa perspectiva funcional, contudo, precisa ser complementada com requisitos de qualidade (requisitos "não funcionais") e por iniciativas de pesquisa, algumas de inovação.
 
-#### Desenvolvimento do HealthDB
-O desenvolvimento do HealthDB inclui a realização de experimentos e a construção propriamente dita do HealthDB. Convém esclarecer que os experimentos serão utilizados para fornecer insumos para a definição do HealthDB e, ocasionalmente, podem ser "convertidos" em partes "definitivas" do HealthDB. 
+#### Desenvolver o HealthDB
+O desenvolvimento do HealthDB inclui a realização de experimentos e de construção propriamente dita. Convém esclarecer que os experimentos podem fornecer insumos para a definição (item anterior). 
 
 #### Estudo de caso
 O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um Sistema de Informação em Saúde (SIS) selecionado como estudo de caso de aplicação do HealthDB. Adicionalmente tem-se outros projetos que contribuem com esse objetivo: [prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o) para acesso de farmácias e postos de dispensação a prescrições e [Arden](https://github.com/kyriosdata/db/wiki/Arden) para ilustrar como sistemas de apoio à decisão podem interagir com o HealthDB.
