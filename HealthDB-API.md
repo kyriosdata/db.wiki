@@ -1,6 +1,6 @@
 ### Descrição
 
-Um SGBD oferece seus serviços por meio de uma API (Application Programming Interface). Um cliente em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB executado em outro processo, possivelmente em outro continente. 
+Um SGBD oferece seus serviços por meio de uma API (Application Programming Interface). Um cliente em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB executado em outro processo, possivelmente em outro continente. Dois componentes implementam essa API, um executado pelo cliente e outro executado pelo HealthDB. Ambos implementam o _message endpoint_ utilizado por cada um deles. 
 
 ### Objetivo
 
