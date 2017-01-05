@@ -1,2 +1,4 @@
 #### Contexto
-A _storage engine_ empregada pelo HealthDB pode ser um SGBD SQL ou um SGBD NoSQL, dentre outras opções. Adicionalmente, cabe ao Data Schema Generator produzir um esquema compatível com um dado arquétipo. Em consequência, o formato "real" dos dados varia conforme a configuração do HealthDB, o que obriga a existência de um adaptador (mais que um simples conversor) que "transforma" dados entre o formato padrão adotado internamente pelo HealthDB e aquele oferecido pela _storage engine_ utilizada.
+A _storage engine_ empregada pelo HealthDB pode ser um SGBD SQL ou um SGBD NoSQL, dentre outras opções. A independência do HealthDB para o _Storage Engine_ empregado é mantida pelo _Adaptador_, que possui várias responsabilidades.
+
+O _Adaptador_: (a) converte código imperativo na linguagem HML (HealthDB Machine Language) em sentenças correspondentes para um _Storage Engine_ específico; (b) converte dados no formato empregado pelo HealthDB (codec) para dados no formato empregado pelo _storage engine_; e (c) converte dados no formato utilizado pelo _storage engine_ em dados no formato empregado pelo HealthDB. 
