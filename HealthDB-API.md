@@ -25,7 +25,9 @@ O presente projeto visa definir e desenvolver a API nativa do HealthDB, por meio
 ![image](https://cloud.githubusercontent.com/assets/1735792/18794399/bd0cba04-8195-11e6-8763-f9afac71919d.png)
 
 #### Links relevantes para JavaScript
+- [asm.js](http://asmjs.org/)
 - [Socket.io](http://socket.io)
+- [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
 
 #### Links relevantes para Java
 - [Socket Programming in Java](http://www.javaworld.com/article/2853780/core-java/socket-programming-for-scalable-systems.html)
