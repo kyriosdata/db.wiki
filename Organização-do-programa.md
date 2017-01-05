@@ -1,4 +1,17 @@
-## Projetos do Programa HealthDB
+## Objetivos e escopo do programa
+> * Definir e desenvolver o HealthDB.
+> * Desenvolver um estudo de caso.
+
+##### Definir o HealthDB
+O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do HealthDB com seus clientes. Essa perspectiva funcional precisa ser complementada com requisitos de qualidade (requisitos "não funcionais") e por iniciativas de pesquisa, algumas de inovação.
+
+##### Desenvolver o HealthDB
+Inclui a realização de experimentos e de desenvolvimento de software. Convém esclarecer que os experimentos podem fornecer insumos para a definição (item anterior). 
+
+##### Estudo de caso
+O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
+
+## Organização do programa
 Os vários projetos que compõem o Programa HealthDB seguem classificados abaixo. 
 
 #### Arquitetura
