@@ -7,12 +7,13 @@ O Programa HealthDB é responsável pelo desenvolvimento do HealthDB e compreend
 > * Definir e desenvolver o HealthDB.
 > * Desenvolver um estudo de caso.
 
-#### Definir o HealthDB
+##### Definir o HealthDB
 O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do SGBD com seus clientes. Essa perspectiva funcional, contudo, precisa ser complementada com requisitos de qualidade (requisitos "não funcionais") e por iniciativas de pesquisa, algumas de inovação.
 
-#### Desenvolver o HealthDB
+##### Desenvolver o HealthDB
 O desenvolvimento do HealthDB inclui a realização de experimentos e de construção propriamente dita. Convém esclarecer que os experimentos podem fornecer insumos para a definição (item anterior). 
 
-#### Estudo de caso
+##### Estudo de caso
 O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um Sistema de Informação em Saúde (SIS) selecionado como estudo de caso de aplicação do HealthDB. Adicionalmente tem-se outros projetos que contribuem com esse objetivo: [prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o) para acesso de farmácias e postos de dispensação a prescrições e [Arden](https://github.com/kyriosdata/db/wiki/Arden) para ilustrar como sistemas de apoio à decisão podem interagir com o HealthDB.
 
+#### Por onde começar?
