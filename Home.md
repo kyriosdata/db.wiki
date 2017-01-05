@@ -3,8 +3,9 @@ HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de defi
 
 O Programa HealthDB é responsável pelo desenvolvimento do HealthDB e compreende uma coleção de projetos que envolvem atividades de pesquisa, inovação e desenvolvimento. 
 
-#### Objetivo
-> Definir e desenvolver o HealthDB.
+#### Objetivos
+> * Definir e desenvolver o HealthDB.
+> * Desenvolver um estudo de caso.
 
 #### Definir o HealthDB
 O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do SGBD com seus clientes. Essa perspectiva funcional, contudo, precisa ser complementada com requisitos de qualidade (requisitos "não funcionais") e por iniciativas de pesquisa, algumas de inovação.
