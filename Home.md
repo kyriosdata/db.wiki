@@ -4,4 +4,7 @@ HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de defi
 O Programa HealthDB é uma coleção de projetos que envolvem atividades de pesquisa, inovação e desenvolvimento pertinentes ao HealthDB.
 
 ## Por onde começar?
-Você deve compreender o problema, além do escopo e da [organização](https://github.com/kyriosdata/db/wiki/Organiza%C3%A7%C3%A3o-do-programa) do programa. O passo seguinte é consultar a [arquitetura](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) do HealthDB, a partir do qual vários outros elementos relevantes serão encontrados. Se você tem dúvidas, faça-me saber (fabio@inf.ufg.br).
+Você deve compreender o problema, além da [visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral) do programa. O passo seguinte é consultar a [arquitetura](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) do HealthDB, a partir da qual vários outros elementos relevantes serão encontrados. 
+
+## Contato
+Talvez eu possa esclarecer sua dúvida e, com certeza, receber suas críticas e sugestões pelo email fabio@inf.ufg.br.
