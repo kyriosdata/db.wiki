@@ -1,4 +1,4 @@
-#### Bem-vindo!
+### Bem-vindo!
 HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de definição de dados é [ADL](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) e cuja linguagem de manipulação de dados é [AQL](http://www.openehr.org/releases/QUERY/latest/docs/AQL/AQL.html). 
 
 O Programa HealthDB é uma coleção de projetos que envolvem atividades de pesquisa, inovação e desenvolvimento pertinentes ao HealthDB.
@@ -16,5 +16,5 @@ Inclui a realização de experimentos e de desenvolvimento de software. Convém 
 ##### Estudo de caso
 O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
 
-#### Por onde começar?
+### Por onde começar?
 Você deve compreender o problema e a organização do programa. O passo seguinte é consultar a arquitetura do HealthDB, a partir do qual vários outros elementos relevantes serão encontrados. Se você tem dúvidas, faça-me saber (fabio@inf.ufg.br).
