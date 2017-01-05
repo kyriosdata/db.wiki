@@ -40,8 +40,8 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 #### Storage engine layer
 - [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador). Realiza várias funções que permitem "isolar" uma implementação específica dos serviços de armazenamento da camada de dados.
 - Native. Implementação personalizada para contemplar apenas os requisitos do HealthDB, por exemplo, não inclui a noção de transação. Inclui _file manager_, _buffer manager_ e componentes similares. O [Codec](https://github.com/kyriosdata/db/wiki/Codec) é um dos principais componentes, responsável pela representação dos dados no formato do HealthDB, assim como o Adapter, responsável pelo processo de empacotamento do resultado de consultas.
-- SQL. 
-- NoSQL
+- SQL. Representa um SGBD relacional. Esse componente é externo ao HealthDB e, caso empregado, demanda implementação de [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador) específico. 
+- NoSQL. Representa um SGBD NoSQL. Esse componente é externo ao HealthDB. Caso seja empregado, demanda implementação de [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador) específico.
 
 #### Interação com o HealthDB
 - HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
