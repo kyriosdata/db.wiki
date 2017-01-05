@@ -44,7 +44,7 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 - NoSQL. Representa um SGBD NoSQL. Esse componente é externo ao HealthDB. Caso seja empregado, demanda implementação de [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador) específico.
 
 #### Interação com o HealthDB
-- HealthDB API. Clientes interagem com o HealthDB por meio dessa API. Três implementações estão previstas: (a) [C](https://github.com/kyriosdata/db/wiki/HealthDB-API-(C)); (b) [Java](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)) e (c) [JavaScript](https://github.com/kyriosdata/db/wiki/HealthDB-API-(JavaScript)). 
+- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para e do HealthDB faz uso dessa API. 
 
 ### Links relevantes
 - [Architecture of a Database System](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
