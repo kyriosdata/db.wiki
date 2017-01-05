@@ -1,0 +1,1 @@
+### Se o HealthDB é a solução, qual é o problema?
