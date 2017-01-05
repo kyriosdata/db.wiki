@@ -1,19 +1,20 @@
 #### Bem-vindo!
-HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de definição de dados é [ADL](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) e cuja linguagem de manipulação de dados é [AQL](http://www.openehr.org/releases/QUERY/latest/docs/AQL/AQL.html). Desenvolvedores e programas usam ADL e AQL para interagirem com o HealthDB, que é responsável pelo armazenamento e recuperação dos dados.
+HealthDB é um sistema de gerenciamento de banco de dados cuja linguagem de definição de dados é [ADL](http://www.openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) e cuja linguagem de manipulação de dados é [AQL](http://www.openehr.org/releases/QUERY/latest/docs/AQL/AQL.html). 
 
-O Programa HealthDB é responsável pelo desenvolvimento do HealthDB e compreende uma coleção de projetos que envolvem atividades de pesquisa, inovação e desenvolvimento. 
+O Programa HealthDB é uma coleção de projetos que envolvem atividades de pesquisa, inovação e desenvolvimento pertinentes ao HealthDB.
 
-#### Objetivos
+#### Objetivos do programa
 > * Definir e desenvolver o HealthDB.
 > * Desenvolver um estudo de caso.
 
 ##### Definir o HealthDB
-O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do SGBD com seus clientes. Essa perspectiva funcional, contudo, precisa ser complementada com requisitos de qualidade (requisitos "não funcionais") e por iniciativas de pesquisa, algumas de inovação.
+O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do HealthDB com seus clientes. Essa perspectiva funcional precisa ser complementada com requisitos de qualidade (requisitos "não funcionais") e por iniciativas de pesquisa, algumas de inovação.
 
 ##### Desenvolver o HealthDB
-O desenvolvimento do HealthDB inclui a realização de experimentos e de construção propriamente dita. Convém esclarecer que os experimentos podem fornecer insumos para a definição (item anterior). 
+Inclui a realização de experimentos e de desenvolvimento de software. Convém esclarecer que os experimentos podem fornecer insumos para a definição (item anterior). 
 
 ##### Estudo de caso
-O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um Sistema de Informação em Saúde (SIS) selecionado como estudo de caso de aplicação do HealthDB. Adicionalmente tem-se outros projetos que contribuem com esse objetivo: [prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o) para acesso de farmácias e postos de dispensação a prescrições e [Arden](https://github.com/kyriosdata/db/wiki/Arden) para ilustrar como sistemas de apoio à decisão podem interagir com o HealthDB.
+O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
 
 #### Por onde começar?
+Você deve compreender o problema e a organização do programa. O passo seguinte é consultar a arquitetura do HealthDB, a partir do qual vários outros elementos relevantes serão encontrados. Se você tem dúvidas, faça-me saber (fabio@inf.ufg.br).
