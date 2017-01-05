@@ -1,2 +1,7 @@
 ### Se o HealthDB é a solução, qual é o problema?
-Dois requisitos específicos de um Sistema de Informação em Saúde (SIS) são o motivo da existência do HealthDB: o armazenamento e a interoperabilidade. O HealthDB oferece serviços de armazenamento de informação em saúde baseados no conceito de arquétipos, ocultando do SIS detalhes de implementação correspondentes. Adicionalmente, pe 
+Um requisito específico de um Sistema de Informação em Saúde (SIS) é o motivo da existência do HealthDB: o armazenamento. 
+
+O HealthDB oferece serviços de armazenamento de informação em saúde cujos detalhes de implementação são ocultados do SIS. Esse benefício é obtido pelo emprego do conceito de [arquétipo](https://github.com/kyriosdata/db/wiki/Arqu%C3%A9tipo), o HealthDB apenas o implementa. 
+
+Adicionalmente, arquétipo é a base dos padrões de interoperabilidade definidos pela Portaria 2073 do Ministério da Saúde do Brasil. Isso significa que o SIS que faz uso do HealthDB também é "amigável" à interoperabilidade no âmbito do Brasil. 
+ 
