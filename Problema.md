@@ -1,2 +1,2 @@
 ### Se o HealthDB é a solução, qual é o problema?
-O escopo mais amplo são os Sistemas de Informação em Saúde (SISs), em particular, o armazenamento e a troca de informações em saúde.
+Dois requisitos específicos de um Sistema de Informação em Saúde (SIS) são o motivo da existência do HealthDB: o armazenamento e a interoperabilidade. O HealthDB oferece serviços de armazenamento de informação em saúde baseados no conceito de arquétipos, ocultando do SIS detalhes de implementação correspondentes. Adicionalmente, pe 
