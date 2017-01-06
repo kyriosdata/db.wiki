@@ -47,6 +47,7 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 - [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para e do HealthDB faz uso dessa API. 
 
 ### Links relevantes
+- Livros clássicos de SGBD possuem apresentação, breve, mas explícita para documentar a arquitetura de software.
 - [Architecture of a Database System](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
 - [Comentários](https://blog.acolyer.org/2015/01/20/architecture-of-a-database-system/) sobre texto acima.
 - [Layered architecture](https://msdn.microsoft.com/en-us/library/ee658109.aspx) base para as camadas acima.
