@@ -7,3 +7,4 @@ Investigar o uso de LMAX Disrupter para atender necessidades de concorrência do
 #### Links relevantes
 - [LMAX Disrupter](http://lmax-exchange.github.io/disruptor/).
 - Martin Fowler's [explantion](http://martinfowler.com/articles/lmax.html)
+- Outra [explanação](http://blog.codeaholics.org/2011/the-disruptor-lock-free-publishing/)
