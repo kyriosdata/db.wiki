@@ -4,7 +4,7 @@
 
 ![hdb-compiler](https://cloud.githubusercontent.com/assets/1735792/21683780/0786c608-d342-11e6-9d77-d984b67e69d4.png)
 
-As funções (processos) acima são implementados pelos componentes abaixo. 
+As funções (processos) acima são implementados pelos componentes abaixo. Observe que várias funções foram agrupadas no componente Compilador AQL, assim como no componente Compilador RI. Esses componentes, por sua vez, são utilizados pelo Processador AQL. 
 
 ![hdb-compiler-components](https://cloud.githubusercontent.com/assets/1735792/21718050/df0fce4e-d3fb-11e6-89be-3855b0e1df02.png)
 ### Objetivo
