@@ -13,15 +13,14 @@ As funções (processos) acima são implementados pelos componentes abaixo. Obse
 
 O presente projeto visa construir o compilador para AQL a ser utilizado pelo HealthDB. 
 
-#### Passos
-- P1. Erros léxicos e sintáticos. Parser recebe a consulta AQL, conforme fornecida, e monta a Árvore Sintática (AS).
-- P2. Validação semântica. AS é validada (_semantic checking_) pelo preprocessador:
- - Arquétipos referenciados devem estar "cadastrados".
- - _Paths_ referenciados validados.
- - Usos dos atributos.
- - Verificação de tipos. 
-- P3. Gerador do plano lógico (representação interna).
-- P4. Otimizador do plano lógico (reescrita da representação interna).
+#### Requisitos
+- R1. Erros léxicos e sintáticos resultam em código de erro específico.
+- R2. Análise semântica deve incluir:
+ - Verificação da existência de arquétipos no catálogo do HealthDB.
+ - Validar _paths_ referenciados.
+ - Verificação de uso consistente dos tipos de atributos.
+- R3. Código em RI gerado é considerado correto da perspectiva léxica e sintática. Isso significa que o Compilador RI não precisa realizar verificações correspondentes. 
+- R4. Código RI e HML possivelmente é código binário (visando eficiência) com representação textual para facilitar a verificação.
 
 #### Links relevantes
 - [Antlr](http://www.antlr.org/)
