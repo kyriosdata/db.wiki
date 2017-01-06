@@ -4,9 +4,9 @@
 
 ![hdb-compiler](https://cloud.githubusercontent.com/assets/1735792/21683780/0786c608-d342-11e6-9d77-d984b67e69d4.png)
 
-As funções (processos) acima são implementados pelos componentes abaixo. Observe que várias funções foram agrupadas no componente Compilador AQL, assim como no componente Compilador RI. Esses componentes, por sua vez, são utilizados pelo Processador AQL. 
+As funções (processos) acima são implementados pelos componentes abaixo. Observe que várias funções foram agrupadas no componente Compilador AQL, assim como no componente Compilador RI. Esses componentes, por sua vez, são utilizados pelo Processador AQL, mas não diretamente, mas pelas interfaces correspondentes, o que assegura independência do HealthDB de versões desses compiladores. A intenção é a mesma com a interface IAdaptador, contudo, nessa figura, nem a interface nem o componente que a implementa estão conectados a outros elementos do HealthDB. Isso porque o fluxo de controle do Compilador RI para o Adaptador é distinto do fluxo de dados e executado por elemento além do escopo "compilação". Dito isso, o Adaptador foi mantido para identificar a implementação de todos os processos no diagrama de fluxo de dados acima. 
 
-![hdb-compiler-components](https://cloud.githubusercontent.com/assets/1735792/21718050/df0fce4e-d3fb-11e6-89be-3855b0e1df02.png)
+![hdb-compiler-components](https://cloud.githubusercontent.com/assets/1735792/21718290/b1890434-d3fd-11e6-8f9b-b439a6a05b9d.png)
 
 
 ### Objetivo
