@@ -1,5 +1,9 @@
 #### Contexto
-A construção de um produto de software para o qual se prevê uma "longa" vida envolve planejamento além do desenvolvimento propriamente dito. A evolução (continuidade) do produto é um dos componentes relevantes na vida de um produto de software.
+
+> W. Edwards Deming disse: 
+> * "A system must be managed. It will not manage itself. Left to themselves, components become selfish, competitive, independent profit centers, and thus destroy the system. The secret is cooperation between components toward the aim of the organization."
+
+A construção de uma solução de software para o qual se prevê uma "longa" vida envolve planejamento além do desenvolvimento propriamente dito. Vários atores estão envolvidos, vários precisam ser atendidos, requisitos funcionais e de qualidade podem ser conflitantes e, junto a outras questões, tudo precisa ser "coordenado", conforme Edwards Deming sugere na sentença acima.
 
 #### Objetivo
 Elaborar um plano de governança de TI para o HealthDB. 
