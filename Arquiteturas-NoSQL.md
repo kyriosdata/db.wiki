@@ -1,13 +1,14 @@
 ### Análise de arquiteturas de SGBDs ditos NoSQL
-A definição da Arquitetura de Software do HealthDB deve ser estabelecida com base nos requisitos estabelecidos para esse SGBD. Contudo, SGBDs são ferramentas de "longa" existência e cujas experiências e aprendizados anteriores não podem ser ignorados. O presente projeto visa _analisar_ a arquitetura de software de cinco SGBDs:
+A definição da Arquitetura de Software do HealthDB deve ser estabelecida com base nos requisitos correspondentes. Contudo, SGBDs são ferramentas de "longa" existência e cujas experiências e aprendizados anteriores não podem ser ignorados. O presente projeto visa _analisar_ arquitetura de software de SGBDs NoSQL:
 
 - [Accumulo](https://accumulo.apache.org/)
 - [Cassandra](http://cassandra.apache.org/)
 - [Couchbase](http://www.couchbase.com/)
 - [CouchDB](http://couchdb.apache.org/)
 - [MongoDB](https://www.mongodb.com/)
+- [Unqlite](https://unqlite.org/)
 
-O objetivo é que essa análise sirva como um insumo relevante para a definição da arquitetura de software do HealthDB. 
+O objetivo é que essa análise sirva como um insumo para a verificação dos requisitos do HealthDB e para a definição da arquitetura de software do HealthDB. 
 
 #### Entregáveis
 - Levantamento das arquiteturas dos SGBDs (citados acima).
