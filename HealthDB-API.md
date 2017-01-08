@@ -46,4 +46,3 @@ O presente projeto visa definir e desenvolver a API nativa do HealthDB, por meio
 - [Apache](http://hc.apache.org/)
 - [JSocket](https://github.com/czifro-tech/jsocket)
 - [Socket Client](https://github.com/socketio/socket.io-client-java)
-- [Hornet](http://hornetq.jboss.org/)
