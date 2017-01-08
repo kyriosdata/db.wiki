@@ -48,6 +48,7 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 
 ### Links relevantes
 - [Transação](http://narayana.io/)
+- [Transação key/value](http://infinispan.org/)
 - Livros clássicos de SGBD possuem apresentação, breve, mas explícita para documentar a arquitetura de software.
 - [Architecture of a Database System](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
 - [Comentários](https://blog.acolyer.org/2015/01/20/architecture-of-a-database-system/) sobre texto acima.
