@@ -1,3 +1,9 @@
+#### Contexto
+A necessidade de "grande" espaço para armazenamento de dados em saúde, ou mesmo a necessidade para mantê-los "disponíveis", ou ainda a necessidade de redução de latência podem exigir estratégias além daquelas convencionalmente oferecidas em um cenário _on-premise_. 
+
+#### Objetivo
+Analisar padrões arquiteturais como aqueles em [Cloud Architecture Patterns](https://www.amazon.com/Cloud-Architecture-Patterns-Using-Microsoft-ebook/dp/B009G8PYY4/ref=sr_1_1?s=books&ie=UTF8&qid=1483910273&sr=1-1&keywords=cloud+architecture+patterns) para possível utilização ou definição de requisitos correspondentes a serem satisfeitos pelo HealthDB.
+
 ### Manutenção de petabytes de dados
 Informação em saúde é ampla e volumosa. Para todo o estado de Goiás algumas estimativas podem chegar a petabytes de informações. Considerado esse volume, o presente projeto visa a definição da arquitetura suficiente para gerir esse volume de informações de forma "eficiente". 
 
