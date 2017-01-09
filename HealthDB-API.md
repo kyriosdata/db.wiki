@@ -2,11 +2,7 @@
 
 O HealthDB oferece seus serviços por meio de uma API (Application Programming Interface). Um cliente em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em outro processo, possivelmente em outro continente. Dois componentes implementam essa API, um executado pelo cliente e outro executado pelo HealthDB. Esses componentes implementam, respectivamente, o _message endpoint_ utilizado pelo cliente e pelo HealthDB.
 
-### Objetivo
-
-O presente projeto visa definir e desenvolver a API nativa do HealthDB, por meio da qual uma aplicação cliente interage com outra aplicação, nesse caso o HealthDB, por meio da troca de mensagens entre eles.  
-
-### Requisitos
+#### Requisitos
 - Considerar terminologia e recursos de [integração](http://www.enterpriseintegrationpatterns.com/patterns/messaging/) possivelmente relevantes nesse contexto.
 - Desempenho.
 - Segurança.
@@ -18,9 +14,9 @@ O presente projeto visa definir e desenvolver a API nativa do HealthDB, por meio
 - Interação deve ser ilustrada por meio de vários exemplos.
 - Implementações devem ser disponibilizadas em: Java; JavaScript; C; C# e Swift.
 
-### Entregáveis
+#### Entregáveis
 - Definição da HealthDB API
-- Implementação da HealthDB API. Ou seja, componente empregado pelo cliente e pelo servidor. 
+- Implementação da HealthDB API: hdbapi-client e hdbapi-server, respectivamente o componente empregado pelo cliente e pelo servidor.
 
 ![image](https://cloud.githubusercontent.com/assets/1735792/18794399/bd0cba04-8195-11e6-8763-f9afac71919d.png)
 
