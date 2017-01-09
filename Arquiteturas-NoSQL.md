@@ -6,6 +6,7 @@ A definição da Arquitetura de Software do HealthDB deve ser estabelecida com b
 - [Cassandra](http://cassandra.apache.org/)
 - [Couchbase](http://www.couchbase.com/)
 - [CouchDB](http://couchdb.apache.org/)
+- [ElasticSearch](https://www.elastic.co/products/elasticsearch)
 - [MongoDB](https://www.mongodb.com/)
 - [Unqlite](https://unqlite.org/)
 
