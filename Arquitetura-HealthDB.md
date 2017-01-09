@@ -1,6 +1,5 @@
-### Contexto
-A implementação de um SGBD deve ser precedida pela definição da arquitetura de software correspondente, que é o objetivo do presente projeto. Isso não significa que toda a arquitetura de software deve ser previamente definida. Adicionalmente, uma [prova de conceito](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero) inicial está prevista para o HealthDB. A definição da arquitetura deve estar baseada em conjunto "sólido" de [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos) e "restrições" identificadas, possivelmente a partir da experiência com SGBDs [existentes](https://github.com/kyriosdata/db/wiki/Arquiteturas-de-SGBDs). 
-
+#### Contexto
+A arquitetura de software é um instrumento relevante para qualquer SGBD. Uma [prova de conceito](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero) inicial está prevista para o HealthDB. A definição da arquitetura deve estar baseada em conjunto "sólido" de [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos).
 ### Ferramentas
 - Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
 
