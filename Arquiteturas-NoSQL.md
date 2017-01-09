@@ -8,6 +8,7 @@ A definição da Arquitetura de Software do HealthDB deve ser estabelecida com b
 - [CouchDB](http://couchdb.apache.org/)
 - [ElasticSearch](https://www.elastic.co/products/elasticsearch)
 - [MongoDB](https://www.mongodb.com/)
+- [Neo4j](https://github.com/neo4j/neo4j)
 - [Redis](https://redis.io/)
 - [Unqlite](https://unqlite.org/)
 
