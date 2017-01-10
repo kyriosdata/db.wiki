@@ -23,4 +23,5 @@ hdb>
 - [Clamshell](https://github.com/vladimirvivien/clamshell-cli)
 - [CLI Toolkit](http://alexis.royer.free.fr/CLI/)
 - [Commons CLI](http://commons.apache.org/proper/commons-cli/)
+- [JLine](https://github.com/jline/jline3)
 - [cli](https://github.com/martin-magakian/cli-java-prototype)
