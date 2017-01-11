@@ -14,4 +14,4 @@ A atenção à saúde é realizada, em parte, pelo atendimento a paciente, que �
  
 ![image](https://cloud.githubusercontent.com/assets/1735792/21394167/9db2e0dc-c77e-11e6-8fcf-8966c97c1f5f.png)
 
-O serviço de acesso à informação em saúde é imprescindível para a compreensão do contexto do HealthDB. Sem ele o SIS só poderia oferecer, apenas aos profissionais de saúde que o usa, as informações que o próprio gerou. Ou seja, informação em saúde gerada por outros atores da saúde não seriam exibidas pelo serviço "Consultar registro do paciente", tampouco as informações geridas pelo SIS estariam disponíveis com facilidade a outros atores. 
+O serviço de acesso à informação em saúde é imprescindível para a compreensão do contexto do HealthDB. Sem ele o SIS só poderia oferecer, apenas aos profissionais de saúde que o usa, as informações que o próprio gerou. Ou seja, informação em saúde gerada por outros atores da saúde não seriam exibidas pelo serviço "Consultar registro do paciente", tampouco as informações geridas pelo SIS, aquelas registradas pelo serviço "Acrescentar dados ao registro", estariam disponíveis com facilidade a outros atores. 
