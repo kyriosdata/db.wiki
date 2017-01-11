@@ -43,6 +43,10 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 - SQL. Representa um SGBD relacional. Esse componente é externo ao HealthDB e, caso empregado, demanda implementação de [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador) específico. 
 - NoSQL. Representa um SGBD NoSQL. Esse componente é externo ao HealthDB. Caso seja empregado, demanda implementação de [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador) específico.
 
+#### Infrastructure layer
+Embora não exibida nas figuras acima, a camada de infraestrutura oferece serviços comuns a mais de uma das camadas acima. 
+- _FileManger_. Gerencia de arquivos. 
+
 ### Links relevantes
 - [Transação](http://narayana.io/)
 - [Transação key/value](http://infinispan.org/)
