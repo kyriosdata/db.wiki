@@ -15,7 +15,7 @@ O Sistema de Informação em Saúde (SIS) é reapresentado na perspectiva lógic
 
 ![02 - contexto healthdb](https://cloud.githubusercontent.com/assets/1735792/21868172/b5b1ca84-d838-11e6-82cb-5aa0bd39de24.png)
 
-Dentre os requisitos do HealthDB está a conformidade com os padrões nacionais estabelecidos para troca de informação em saúde, o objetivo é, conforme a figura esclarece, "reduzir o esforço de produção de SIS interoperável". O HealthDB (_Health Database_) é o SGBD empregado pelo SIS. Na figura ainda está presente o Produto HealthDB, que inclui o SGBD HealthDB e documentação, dentre outros artefatos. Ainda se observa o Programa HealthDB cuja função é produzir o Produto HealthDB. A documentação, em boa parte dos casos e por simplicidade, usa o nome HealthDB para fazer referência ao SGBD HealthDB.  
+Dentre os requisitos do HealthDB está a conformidade com os padrões nacionais estabelecidos para troca de informação em saúde, o objetivo é, conforme a figura esclarece, "reduzir o esforço de produção de SIS interoperável". O HealthDB (_Health Database_) é o SGBD empregado pelo SIS. Na figura ainda está presente o Produto HealthDB, que inclui o software do HealthDB e a documentação, dentre outros artefatos. Ainda se observa o Programa HealthDB cuja função é produzir o Produto HealthDB. Em temo, onde não dito diferente, o nome HealthDB é utilizado para fazer referência ao SGBD HealthDB.  
 
 #### Links relevantes
 
