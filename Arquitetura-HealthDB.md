@@ -45,7 +45,10 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 
 #### Infrastructure layer
 Embora não exibida nas figuras acima, a camada de infraestrutura oferece serviços comuns a mais de uma das camadas acima. 
-- _FileManger_. Gerencia de arquivos. 
+- _FileManager_. Encapsula serviço de acesso a arquivos. 
+- _RingBuffer_. Encapsula serviço de controle de acesso à memória compartilhada.
+- _LogManager_. Mantém registro de informações relevantes geradas durante a execução do HealthDB. 
+ 
 
 ### Links relevantes
 - [Transação](http://narayana.io/)
