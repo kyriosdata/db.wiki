@@ -1,8 +1,8 @@
 ### Contexto
-Um importante aspecto para fornecer evidências da qualidade de um produto de software além de fornecer uma "rede de proteção" para mudanças, que são esperadas e ocorrerão com frequência, são os testes. 
+Qualidade é aderência a requisitos e, portanto, dois aspectos relevantes automaticamente devem ser observados: (a) a definição dos requisitos (nesse contexto aqueles pertinentes à qualidade) e a verificação/validação de tais requisitos. A definição inclui a identificação de padrões de codificação, normas e outros, além de mecanismos de garantia de qualidade. A verificação/validação é um importante aspecto para fornecer evidências da qualidade, além de fornecer uma "rede de proteção" para mudanças, que são esperadas e ocorrerão com frequência, são os testes. 
 
 ### Objetivo
-O presente projeto tem como objetivo fazer uso das "boas práticas" para definição de planos de testes para o HealthDB. 
+O presente projeto tem como objetivo fazer uso das "boas práticas" para definição do plano de qualidade do HealthDB.
 
 ### Requisitos
 - Deve ser possível explorar (executar os testes) de forma automática, sem intervenção humana.
@@ -14,6 +14,7 @@ O presente projeto tem como objetivo fazer uso das "boas práticas" para defini�
 ### Entregáveis
 - Plano de testes para o HealthDB.
 - Requisitos a serem atendidos pelo HealthDB na perspectiva de execução de testes.
+- Ações pertinentes à qualidade, por exemplo, configuração de [EditorConfig](http://editorconfig.org/) para IDEs utilizados pelo projeto. 
 
 ### Links relevantes
 - [Gauge](http://getgauge.io/)
