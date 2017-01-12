@@ -45,9 +45,10 @@ Os principais componentes de cada uma das camadas são identificados abaixo.
 
 #### Infrastructure layer
 Embora não exibida nas figuras acima, a camada de infraestrutura oferece serviços comuns a mais de uma das camadas acima. 
-- _FileManager_. Encapsula serviço de acesso a arquivos. 
+- _FileManager_. Encapsula serviço de acesso a arquivos. Implementação usando Hadoop HDFS deve ser fornecida.
 - _RingBuffer_. Encapsula serviço de controle de acesso à memória compartilhada.
-- _LogManager_. Mantém registro de informações relevantes geradas durante a execução do HealthDB. 
+- _Logging_. Mantém registro de informações relevantes geradas durante a execução do HealthDB. 
+_ _LoggingService_. Serviço responsável por registrar em meio persistente as informações fornecidas no _logging_.
  
 
 ### Links relevantes
