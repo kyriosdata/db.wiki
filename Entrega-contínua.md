@@ -2,7 +2,7 @@
 Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Projeto HealthDB, o que inclui as ferramentas, os recursos a serem empregados, a configuração inicial (prova de conceito) e processos correspondentes.
 
 #### Ferramentas 
-
+- [DevOps](https://dzone.com/articles/the-ultimate-devops-tools-ecosystem-tutorial-part)
 - https://devops.com/9-open-source-devops-tools-love/
 - Definição e implantação de "entrega contínua" para o projeto. 
 - Inclui busca por ferramentas seguida da seleção, para os vários ambientes de desenvolvimento. 
