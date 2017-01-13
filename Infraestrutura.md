@@ -1,6 +1,6 @@
 ### Contexto
 
-Há um conjunto significativo de ferramentas disponíveis, SGBDs, juntamente com requisitos do Projeto HealthDB, o que permite a definição do "Radar Tecnológico" para o projeto HealthDB. Dentre as ferramentas é conveniente considerar pelos menos as fontes Radar (https://www.thoughtworks.com/radar) e JaxLondon (https://jaxlondon.com/jax-awards/). Além de SGBDs [SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL) e [NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL). Os requisitos do Projeto HealthDB serão fornecidos em documento próprio. 
+Há um conjunto significativo de ferramentas disponíveis e SGBDs existentes, dentre outras fontes de informações, juntamente com requisitos do Projeto HealthDB, que auxiliam a definição do "Radar Tecnológico" para o projeto HealthDB. Dentre as ferramentas é conveniente considerar pelos menos as fontes Radar (https://www.thoughtworks.com/radar) e JaxLondon (https://jaxlondon.com/jax-awards/). Além de SGBDs [SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL) e [NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL). Os requisitos do Projeto HealthDB serão fornecidos em documento próprio. 
 
 ### Objetivo
 Definir o "Radar Tecnológico" empregando a ferramenta fornecida pela ThoughtWorks (https://info.thoughtworks.com/visualize-your-tech-strategy-guide.html) para o HealthDB.
