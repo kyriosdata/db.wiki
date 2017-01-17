@@ -15,3 +15,6 @@ Atualmente há considerável conjunto de tecnologias que podem ser empregadas pe
 
 #### Links relevantes
 - [ProGuard](https://www.guardsquare.com/en/proguard)
+- [YourKit](https://www.yourkit.com/java/profiler/features/)
+- [VisualVM](https://visualvm.github.io/)
+- [JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html)
