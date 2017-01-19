@@ -50,6 +50,7 @@ Embora não exibida nas figuras acima, a camada de infraestrutura oferece servi�
 - _Logging_. Mantém registro de informações relevantes geradas durante a execução do HealthDB.
 - _Log Service_. Serviço responsável por registrar em meio persistente as informações fornecidas no _logging_.
 - _Task Manager_. Gerência das várias tarefas executadas concorrentemente pelo HealthDB.
+- _Config_. Fornece valores empregados para orientar o comportamento do HealthDB em tempo de execução. 
  
 ### Links relevantes
 - [Transação](http://narayana.io/)
