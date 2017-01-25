@@ -1,6 +1,7 @@
 ### Análise de arquiteturas de SGBDs ditos NoSQL
 A definição da Arquitetura de Software do HealthDB deve ser estabelecida com base nos requisitos correspondentes. Contudo, SGBDs são ferramentas de "longa" existência e cujas experiências e aprendizados anteriores não podem ser ignorados. O presente projeto visa _analisar_ arquitetura de software de SGBDs NoSQL:
 
+- [Crate.io](http://crate.io)
 - [Aerospike](http://www.aerospike.com/)
 - [Accumulo](https://accumulo.apache.org/)
 - [Cassandra](http://cassandra.apache.org/)
