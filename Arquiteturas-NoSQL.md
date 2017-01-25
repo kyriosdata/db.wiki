@@ -7,7 +7,7 @@ A definição da Arquitetura de Software do HealthDB deve ser estabelecida com b
 - [Cassandra](http://cassandra.apache.org/)
 - [Couchbase](http://www.couchbase.com/)
 - [CouchDB](http://couchdb.apache.org/)
-- [ElasticSearch](https://www.elastic.co/products/elasticsearch)
+- [ElasticSearch](https://www.elastic.co/products/elasticsearch) (it is not a primary data store)(it is for searches)
 - [MongoDB](https://www.mongodb.com/)
 - [Neo4j](https://github.com/neo4j/neo4j)
 - [Redis](https://redis.io/)
