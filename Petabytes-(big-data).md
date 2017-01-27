@@ -6,6 +6,7 @@ A necessidade de "grande" espaço para armazenamento de dados em saúde, ou mesm
 - Analisar arquiteturas para [Big Data](https://www.amazon.com/Scalable-Big-Data-Architecture-practitioners-ebook/dp/B015PQPA62/ref=sr_1_1?s=books&ie=UTF8&qid=1483912803&sr=1-1&keywords=scalable+big+data+architecture) é recomendado para possível utilização ou definição de requisitos correspondentes a serem satisfeitos pelo HealthDB. 
 - Analisar o uso de [HDFS](https://hadoop.apache.org/docs/r1.2.1/hdfs_design.html) seria suficiente para escalar para petabytes?
 - Como usar o CODEC do HealthDB como formato de dados usados pelo [Spark](http://spark.apache.org/)? Seria relevante?
+- Como integrar com Apache [Flink](https://flink.apache.org/)?
 
 #### Links relevantes
 - [Spark](http://spark.apache.org/)
