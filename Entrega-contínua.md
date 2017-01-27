@@ -1,5 +1,5 @@
-### Entrega Contínua
-Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Projeto HealthDB, o que inclui as ferramentas, os recursos a serem empregados, a configuração inicial (prova de conceito) e processos correspondentes.
+#### Requisitos
+Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Projeto HealthDB, o que inclui as ferramentas, os recursos a serem empregados, a configuração inicial (prova de conceito) e processos correspondentes. O conjunto resultante deve passar no teste de certificação ([aqui](https://martinfowler.com/bliki/ContinuousIntegrationCertification.html)).
 
 #### Ferramentas 
 - [DevOps](https://dzone.com/articles/the-ultimate-devops-tools-ecosystem-tutorial-part)
