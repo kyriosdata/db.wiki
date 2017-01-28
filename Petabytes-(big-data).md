@@ -9,7 +9,7 @@ A necessidade de "grande" espaço para armazenamento de dados em saúde, ou mesm
 - Como integrar com Apache [Flink](https://flink.apache.org/)?
 
 #### Links relevantes
-- [Spark](http://spark.apache.org/)
+- [Spark](http://spark.apache.org/). Criar [Data Source](https://databricks.com/blog/2015/01/09/spark-sql-data-sources-api-unified-data-access-for-the-spark-platform.html) do Spark para CODEC do HealthDB?
 - [Hornet](http://hornetq.jboss.org/)
 - [JGroups](http://jgroups.org/)
 
