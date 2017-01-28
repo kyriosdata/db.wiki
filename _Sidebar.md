@@ -40,7 +40,7 @@
 - [Monitoramento e Logging](https://github.com/kyriosdata/db/wiki/Monitoramento-e-Logging)
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
 - [Palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave)
-- [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes) (big data)
+- [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes-(big-data)) (big data)
 - [Portal](https://github.com/kyriosdata/db/wiki/Portal)
 - [Prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o)
 - [Problema](https://github.com/kyriosdata/db/wiki/Problema)
