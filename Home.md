@@ -8,3 +8,6 @@ A [Arquitetura Corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-co
 
 ## Contato
 Talvez eu possa esclarecer sua dúvida e, com certeza, receber suas críticas e sugestões pelo email fabio@inf.ufg.br.
+
+## Oportunidades de orientação
+Entre em contato caso tenha interesse em alguns dos tópicos apresentados, talvez a ser trabalhado em Trabalho de Conclusão de Curso (TCC), iniciação científica ou mestrado. 
