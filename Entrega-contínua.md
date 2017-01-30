@@ -1,5 +1,5 @@
 #### Requisitos
-Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Projeto HealthDB, o que inclui as ferramentas, os recursos a serem empregados, a configuração inicial (prova de conceito) e processos correspondentes. O conjunto resultante deve passar no teste de certificação ([aqui](https://martinfowler.com/bliki/ContinuousIntegrationCertification.html)).
+Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Projeto HealthDB, o que inclui as ferramentas, os recursos a serem empregados, a configuração inicial (prova de conceito) e processos correspondentes. O conjunto resultante deve passar no teste de certificação ([aqui](https://martinfowler.com/bliki/ContinuousIntegrationCertification.html)). Adicionalmente, observar que devem ser procurados mecanimos que impeçam o uso de anti-padrões, como aqueles documentados no [Refcardz 145](https://dzone.com/refcardz/continuous-delivery-patterns).
 
 #### Ferramentas 
 - [DevOps](https://dzone.com/articles/the-ultimate-devops-tools-ecosystem-tutorial-part)
