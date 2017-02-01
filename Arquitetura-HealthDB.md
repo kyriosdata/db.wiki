@@ -12,7 +12,7 @@ A arquitetura de software é um instrumento relevante para qualquer SGBD. Uma [p
 
 A arquitetura do HealthDB está organizada em visões:
 - [Visão de camadas](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-camadas)
-- Visão de _tiers_
+- [Visão de _tiers_](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-tiers)
 
 ### Visão de camadas
 As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são exclusivamente entre camadas adjacentes (_layer bridging not allowed_) e de cima para baixo. A visão detalhada de cada uma das camadas identifica as responsabilidades de cada camada e os módulos aos quais tais responsabilidades estão atribuídas.
