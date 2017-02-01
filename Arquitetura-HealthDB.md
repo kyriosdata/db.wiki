@@ -7,10 +7,13 @@ A arquitetura de software é um instrumento relevante para qualquer SGBD. Uma [p
 - Documentação da Arquitetura de Software do HealthDB (considerar padrões aplicáveis).
 - Prova de conceito (demonstração da viabilidade da arquitetura proposta acima).
 
-### Visão de camadas (e _tiers_)
+
+***
+
+### Visão de camadas
 As camadas do HealthDB e os usos permitidos das funções que oferecem são indicadas na figura abaixo. Essa é uma organização lógica das responsabilidades do HealthDB.
 
-![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/21582970/8f1f6b26-d052-11e6-8447-72476e2e32b6.png)
+![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/22517726/48442b90-e891-11e6-9249-1b6bd829206c.png)
 
 As _tiers_ indicam como as camadas podem estar distribuídas em um ambiente de execução. À semelhança de SGBDs convencionais, o HealthDB pode ser executado em um único nó (nesse caso, todas as camadas são executadas em um único computador). O cenário mais provável, contudo, é ilustrado na figura abaixo, onde as camadas _Application layer_ e _Data layer_ são executadas em uma única _tier_. De fato, os componentes que implementam essas duas camadas são executados em um único processo (a visão de processos fornece detalhes). As demais camadas podem ser executadas em _tiers_ distintas ou não. 
 
