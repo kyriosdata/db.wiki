@@ -18,7 +18,7 @@ As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são 
 ***
 
 ### Visão de _tiers_
-Os componentes do HealthDB podem ser executados, todos eles, em um único nó (computador), ou distribuídos em várias _tiers_: (a) _client tier_; (b) _server tier_ e (c) _back end tier_.
+Os componentes do HealthDB podem ser executados, todos eles, em um único nó (computador), ou distribuídos em várias _tiers_: (a) _client tier_; (b) _server tier_ e (c) _back end tier_, conforme ilustrado abaixo.
 
 ![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/21582994/a72fa11c-d053-11e6-8920-4fd71efa6484.png) 
 
