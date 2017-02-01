@@ -19,6 +19,7 @@ O presente projeto visa definir e desenvolver um _codec_ para atender grafos de 
 ```
 
 #### Links relevantes
+- [Hollow](http://hollow.how/)
 - [Avro](http://avro.apache.org/)
 - [Kryo](https://github.com/EsotericSoftware/kryo)
 - [Data serialization formats comparison](https://en.wikipedia.org/wiki/Comparison_of_data_serialization_formats)
