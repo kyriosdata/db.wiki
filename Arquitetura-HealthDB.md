@@ -19,20 +19,11 @@ As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são 
 
 ![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/22517726/48442b90-e891-11e6-9249-1b6bd829206c.png)
 
-***
+Os módulos de cada uma das camadas são identificados abaixo. 
 
-### Visão de _tiers_
-Os componentes do HealthDB podem ser executados, todos eles, em um único nó (computador), ou distribuídos em várias _tiers_: (a) _client tier_; (b) _server tier_ e (c) _back end tier_, conforme ilustrado abaixo. Observe que os componentes em execução em cada uma das _tiers_ são omitidos nessa figura.
-
-![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/22519401/43ab18fe-e897-11e6-9b67-4659e5101cf0.png)
-
-***
-
-Os principais componentes de cada uma das camadas são identificados abaixo. 
-
-#### Client communication layer
-- Cliente Administrativo e Desenvolvimento ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Ambos oferecem acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
-- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para e do HealthDB faz uso dessa API. 
+#### Client communication layer (módulos)
+- Cliente Administrativo ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Oferece acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
+- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para e do HealthDB faz uso dessa API. Esse módulo é subdividido em dois: (a) lado cliente e (b) lado servidor. 
 
 #### Application layer
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
@@ -63,6 +54,15 @@ Embora não exibida nas figuras acima, a camada de infraestrutura oferece servi�
 - _Log Service_. Serviço responsável por registrar em meio persistente as informações fornecidas no _logging_.
 - _Task Manager_. Gerência das várias tarefas executadas concorrentemente pelo HealthDB.
 - _Config_. Fornece valores empregados para orientar o comportamento do HealthDB em tempo de execução. 
+
+***
+
+### Visão de _tiers_
+Os componentes do HealthDB podem ser executados, todos eles, em um único nó (computador), ou distribuídos em várias _tiers_: (a) _client tier_; (b) _server tier_ e (c) _back end tier_, conforme ilustrado abaixo. Observe que os componentes em execução em cada uma das _tiers_ são omitidos nessa figura.
+
+![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/22519401/43ab18fe-e897-11e6-9b67-4659e5101cf0.png)
+
+***
  
 ### Links relevantes
 - [Transação](http://narayana.io/)
