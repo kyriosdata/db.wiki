@@ -11,7 +11,7 @@ A arquitetura de software é um instrumento relevante para qualquer SGBD. Uma [p
 ***
 
 ### Visão de camadas
-As camadas do HealthDB são indicadas na figura abaixo. Os usos seguem estritamente a ordem indicada (de cima para baixo). A visão detalhada de cada uma das camadas identifica as responsabilidades de cada camada e os módulos aos quais tais responsabilidades estão atribuídas.
+As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são exclusivamente entre camadas adjacentes (_layer bridging not allowed_) e de cima para baixo. A visão detalhada de cada uma das camadas identifica as responsabilidades de cada camada e os módulos aos quais tais responsabilidades estão atribuídas.
 
 ![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/22517726/48442b90-e891-11e6-9249-1b6bd829206c.png)
 
