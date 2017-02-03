@@ -1,3 +1,4 @@
+- SWOT para o HealthDB. Há motivos para não usar: (a) bugs; (b) poucos recursos; (c) ausência de suporte comercial; (d) não experimentado (é uma promessa). 
 - Flags relevantes para a execução do HealthDB (em desenvolvimento e em produção, principalmente aqueles pertinentes à memória e geração de inline methods).
 - Usar [Java Security Manager](https://blog.frankel.ch/java-security-manager/#gsc.tab=0) e se antecipar a ambientes de produção que os empregam.
 - An Experimental (really fast) Storage Engine for a Health database. 
