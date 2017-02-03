@@ -1,6 +1,8 @@
 ### Contexto
 
-[AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta baseada em arquétipos empregada pelos clientes para requisitar informações de saúde, independente do esquema empregado para armazenamento, ao HealthDB. Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente, dentre várias outras operações, conforme ilustrado no diagrama de fluxo de dados abaixo. 
+[AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta baseada em arquétipos empregada pelos clientes para requisitar informações de saúde, independente do esquema empregado para armazenamento, ao HealthDB. Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente, dentre várias outras operações. Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
+
+![hdb-aql-compiler](https://cloud.githubusercontent.com/assets/1735792/22605132/b3833d9c-ea35-11e6-8fe6-54b133c55b21.png)
 
 ![hdb-compiler](https://cloud.githubusercontent.com/assets/1735792/21683780/0786c608-d342-11e6-9d77-d984b67e69d4.png)
 
