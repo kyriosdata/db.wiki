@@ -4,7 +4,8 @@ Embora o HealthDB permita a execução de consultas AQL, o que é valioso para d
 
 ### Objetivo
 
-O presente projeto visa a definição e o desenvolvimento de um componente de software que recebe como entrada palavras- chave, dentre outras informações, e produz como saída uma consulta AQL "aproximada".
+O presente projeto visa a definição e o desenvolvimento de um componente de software cuja função é converter 
+palavras-chave em uma consulta AQL correspondente.
 
 ### Entregáveis
 
