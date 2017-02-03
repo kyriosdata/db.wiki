@@ -1,3 +1,5 @@
+- Flags relevantes para a execução do HealthDB (em desenvolvimento e em produção, principalmente aqueles pertinentes à memória e geração de inline methods).
+- Usar [Java Security Manager](https://blog.frankel.ch/java-security-manager/#gsc.tab=0) e se antecipar a ambientes de produção que os empregam.
 - An Experimental (really fast) Storage Engine for a Health database. 
 - Como eliminar a "criação" de String em Java pelo HealthDB? Tratar apenas como vetores de bytes e definir operações sobre eles sem a necessidade de "construção" de strings?
 - Uma pessoa possui um EHR, possivelmente mais de um em uma mesma base. Nesse último caso porque mais de um "prontuário" foi criado para a mesma pessoa, isso significa que precisamos ter um recurso para "unir" EHRs distintos que se referem a uma mesma pessoa. Pode ser visto como contribuição de outros estabelecimentos de saúde desconhecidos, certo?
