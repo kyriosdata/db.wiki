@@ -1,13 +1,12 @@
-### Descrição
+### Contexto
 
-Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. Atualmente duas formas são comumente encontradas para aplicativos gráficos: web ou desktop. 
+Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. Atualmente duas formas são comumente encontradas para aplicativos gráficos: web ou desktop. O esforço inferior na perspectiva operacional faz a versão web ser preferida. 
 
 ### Objetivo
-Escolhver entre versão desktop ou web e realizar o desenvolvimento correspondente do [cliente](https://github.com/kyriosdata/db/wiki/CAD-(cliente)) do HealthDB. 
+Implementar versão web do [cliente](https://github.com/kyriosdata/db/wiki/CAD-(cliente)) do HealthDB. 
 
 ### Requisitos
 - Fazer uso da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
-- Recurso como linguagem natural poderia ser relevante nesse contexto? Por exemplo, [wit.ai](https://wit.ai/).
 - O que as estratégias como [Falcor](http://netflix.github.io/falcor/) e [GraphQL](http://graphql.org/) (veja imagem abaixo) podem fazer pelo cliente para execução de consultas AQL?
 
 #### Links relevantes
