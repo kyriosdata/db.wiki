@@ -1,19 +1,14 @@
 ### Contexto
 
-[AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta baseada em arquétipos empregada pelos clientes para requisitar informações de saúde, independente do esquema empregado para armazenamento, ao HealthDB. Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente, dentre várias outras operações. Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
+[AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta baseada em arquétipos empregada pelos clientes para requisitar informações de saúde ao HealthDB, independente do esquema empregado para armazenamento dos dados correspondentes. Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente, dentre várias outras operações. Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
 
-![hdb-aql-compiler](https://cloud.githubusercontent.com/assets/1735792/22605132/b3833d9c-ea35-11e6-8fe6-54b133c55b21.png)
+![hdb-aql-compiler](https://cloud.githubusercontent.com/assets/1735792/22605352/9f56b4ec-ea36-11e6-8ce7-13bc4b3b93b0.png)
 
-![hdb-compiler](https://cloud.githubusercontent.com/assets/1735792/21683780/0786c608-d342-11e6-9d77-d984b67e69d4.png)
-
-As funções (processos) acima são implementados pelos componentes abaixo. Observe que várias funções foram agrupadas no componente Compilador AQL, assim como no componente Compilador RI. Esses componentes, por sua vez, são utilizados pelo Processador AQL, mas não diretamente, mas pelas interfaces correspondentes, o que assegura independência do HealthDB de versões desses compiladores. A intenção é a mesma com a interface IAdaptador, contudo, nessa figura, nem a interface nem o componente que a implementa estão conectados a outros elementos do HealthDB. Isso porque o fluxo de controle do Compilador RI para o Adaptador é distinto do fluxo de dados e executado por elemento além do escopo "compilação". Dito isso, o Adaptador foi mantido para identificar a implementação de todos os processos no diagrama de fluxo de dados acima. 
-
-![hdb-compiler-components](https://cloud.githubusercontent.com/assets/1735792/21718290/b1890434-d3fd-11e6-8f9b-b439a6a05b9d.png)
-
+A análise semântica faz uso de informações sobre arquétipos e, em consequência, consulta o _Metadata Manager_.
 
 ### Objetivo
 
-O presente projeto visa construir o compilador para AQL a ser utilizado pelo HealthDB. 
+O presente projeto visa construir o compilador para AQL o que inclui a definição do formato BAQL (Binary AQL). 
 
 #### Requisitos
 - R1. Erros léxicos e sintáticos resultam em código de erro específico.
