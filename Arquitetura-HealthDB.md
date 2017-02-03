@@ -41,7 +41,9 @@ Detalhes de alguns módulos:
 #### Data layer
 Os módulos da _Data layer_ são apresentados na figura abaixo. 
 
-![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/22598209/d039dc8c-ea19-11e6-8120-369f7a42e772.png)
+![hdb-layer-data](https://cloud.githubusercontent.com/assets/1735792/22603262/d0ac5f5a-ea2d-11e6-9a21-0210eed2ef15.png)
+
+Detalhes:
 
 - [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
