@@ -21,7 +21,9 @@ As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são 
 
 Os módulos de cada uma das camadas são identificados abaixo. 
 
-#### Client communication layer (módulos)
+#### User Interface layer (módulos)
+![hdb-layer-client](https://cloud.githubusercontent.com/assets/1735792/22593226/bf93f922-ea04-11e6-8471-70095f663b66.png)
+
 - Cliente Administrativo ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Oferece acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
 - [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para e do HealthDB faz uso dessa API. Esse módulo é subdividido em dois: (a) lado cliente e (b) lado servidor. 
 
