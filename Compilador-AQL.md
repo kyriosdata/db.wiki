@@ -1,6 +1,6 @@
 ### Contexto
 
-[AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta baseada em arquétipos empregada pelos clientes para requisitar informações de saúde ao HealthDB, independente do esquema empregado para armazenamento dos dados correspondentes. Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente, dentre várias outras operações. Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
+[AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta baseada em arquétipos empregada pelos clientes para requisitar informações de saúde ao HealthDB, independente do esquema empregado para armazenamento dos dados correspondentes. Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente, inclusive gerar código em BAQL (_Binary AQL_), formato interno empregado pelo HealthDB, equivalente à sentença AQL fornecida como entrada. Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
 
 ![hdb-aql-compiler](https://cloud.githubusercontent.com/assets/1735792/22605352/9f56b4ec-ea36-11e6-8ce7-13bc4b3b93b0.png)
 
@@ -8,7 +8,7 @@ A análise semântica faz uso de informações sobre arquétipos e, em consequê
 
 ### Objetivo
 
-O presente projeto visa construir o compilador para AQL o que inclui a definição do formato BAQL (Binary AQL). 
+O presente projeto visa definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que recebe sentença em AQL e produz a BAQL correspondente. 
 
 #### Requisitos
 - R1. Erros léxicos e sintáticos resultam em código de erro específico.
