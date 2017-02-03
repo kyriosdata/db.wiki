@@ -39,6 +39,10 @@ Detalhes de alguns módulos:
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores). Assegura representação do formato empregado pelo HealthDB em XML, JSON e outros, e vice-versa.
 
 #### Data layer
+Os módulos da _Data layer_ são apresentados na figura abaixo. 
+
+![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/22598209/d039dc8c-ea19-11e6-8120-369f7a42e772.png)
+
 - [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
 - Data Schema Generator ([DSG](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))). Módulo que recebe a representação interna de um arquétipo produzida pelo compilador de ADL e produz: (a) um esquema em conformidade com a _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes. 
