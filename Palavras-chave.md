@@ -13,3 +13,4 @@ O presente projeto visa a definição e o desenvolvimento de um componente de so
 
 ### Requisitos
 - Detecção de [Voynich](https://en.wikipedia.org/wiki/Voynich_manuscript) textos (palavras chave sem sentido). 
+- Recurso como linguagem natural poderia ser relevante nesse contexto? Por exemplo, [wit.ai](https://wit.ai/).
