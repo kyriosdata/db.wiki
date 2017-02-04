@@ -80,7 +80,7 @@ Os componentes do HealthDB podem ser executados, todos eles, em um único nó (c
 
 ### Visão de dados
 
-![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/22618634/787a8fd2-eac8-11e6-813d-db921c6a6191.png)
+![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/22618650/149aeede-eac9-11e6-9ef3-81af7fa3c82e.png)
 
 ***
  
