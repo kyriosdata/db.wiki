@@ -12,6 +12,7 @@ A arquitetura de software é um instrumento relevante para qualquer SGBD. Uma [p
 
 A arquitetura do HealthDB está organizada em visões:
 - [Visão de camadas](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-camadas)
+- [Visão de dados]()
 - [Visão de _tiers_](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-tiers)
 
 ### Visão de camadas
@@ -74,6 +75,12 @@ Embora não exibida nas figuras acima, a camada de infraestrutura oferece servi�
 Os componentes do HealthDB podem ser executados, todos eles, em um único nó (computador), ou distribuídos em várias _tiers_: (a) _client tier_; (b) _server tier_ e (c) _back end tier_, conforme ilustrado abaixo. Observe que os componentes em execução em cada uma das _tiers_ são omitidos nessa figura.
 
 ![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/22519401/43ab18fe-e897-11e6-9b67-4659e5101cf0.png)
+
+***
+
+### Visão de dados
+
+![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/22618634/787a8fd2-eac8-11e6-813d-db921c6a6191.png)
 
 ***
  
