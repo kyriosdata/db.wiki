@@ -3,6 +3,13 @@ Várias operações são executadas de forma concorrente no HealthDB, em particu
 
 #### Objetivo
 Definir e implementar o _Work Manager_. Por definição entenda a escolha do modelo de execução das requisições. Por exemplo, pode ser empregado um processo por requisição (possivelmente aguardando em um _pool_ para entrarem em ação), ou um _thread_ por requisição (também em um _pool_), ou ainda uma implementação "mais leve", usando o que é conhecido por _lightweight thread_. Dado o significativo esforço realizado pelo HealthDB e a busca por eficiência, uma análise criteriosa é esperada.
+Por exemplo, alguns [experimentos](http://vlkan.com/blog/post/2014/09/01/java-fiber-test/) sugerem que Quasar Fiber é uma alternativa mais eficiente para _threads_ em Java, pelo menos para o tipo de tarefa executada pelo experimento.
+
+#### Qual a melhor linguagem de programação para desenvolver o HealthDB?
+- Quais seriam os critérios?
+- [Earlang](https://www.erlang.org/)
+- [Go](https://golang.org/)
+- [Lua](http://lua.org)
 
 #### Links relevantes
 - [Quasar](http://docs.paralleluniverse.co/quasar/)
