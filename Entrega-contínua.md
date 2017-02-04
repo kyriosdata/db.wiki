@@ -8,6 +8,7 @@ Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Pr
 - Inclui busca por ferramentas seguida da seleção, para os vários ambientes de desenvolvimento. 
 - Como empacotar o resultado (db)? Packer (https://www.packer.io/)?
 - Entrega contínua para HealthDB.
+- [Electric-Cloud](http://electric-cloud.com/)
 - [Packer](https://www.packer.io/) para auxiliar a entrega contínua.
 
 #### Entregáveis
