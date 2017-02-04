@@ -5,6 +5,9 @@ Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual adminis
 ### Objetivo
 Implementar versão web do [cliente](https://github.com/kyriosdata/db/wiki/CAD-(cliente)) do HealthDB. 
 
+### Expectativa
+A cada _commit_ que resulte em produto que passe pelos testes automáticos, a versão correspondente deve ser implantada, colocada em execução em _staging environment_, acessível pela internet, possivelmente em liberações a cada 2 horas, onde usuários anonimamente poderão interagir com o HealthDB, usando base de teste formada por dados fictícios. Nesse cenário, o acesso ao HealthDB, versão colocada à disposição de usuários, será utilizado por meio desse cliente gráfico.
+
 ### Requisitos
 - Fazer uso da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
 - O que as estratégias como [Falcor](http://netflix.github.io/falcor/) e [GraphQL](http://graphql.org/) (veja imagem abaixo) podem fazer pelo cliente para execução de consultas AQL?
