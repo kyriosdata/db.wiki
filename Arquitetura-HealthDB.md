@@ -35,7 +35,7 @@ Detalhes de alguns módulos:
 #### Application layer
 Os módulos da _Application Layer_ são apresentados no diagrama abaixo. 
 
-![hdb-layer-application](https://cloud.githubusercontent.com/assets/1735792/22622535/ddc7447e-eb23-11e6-9e2b-1754f6ab8e76.png)
+![hdb-layer-application](https://cloud.githubusercontent.com/assets/1735792/22622583/3503510a-eb25-11e6-914d-52deff7ab441.png)
 
 Detalhes:
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
