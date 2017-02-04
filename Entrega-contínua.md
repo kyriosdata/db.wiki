@@ -10,6 +10,7 @@ Definir e disponibilizar o ambiente de entrega contínua a ser utilizado pelo Pr
 - Entrega contínua para HealthDB.
 - [Electric-Cloud](http://electric-cloud.com/)
 - [Packer](https://www.packer.io/) para auxiliar a entrega contínua.
+- [Continuous Delivery and Automation](https://dzone.com/storage/assets/4152382-dzone-guidetodevopscontinuousdeliveryautomation.pdf)
 
 #### Entregáveis
 - Documentação do ambiente de entrega contínua (detalhando o processo).
