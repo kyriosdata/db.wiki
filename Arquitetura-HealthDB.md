@@ -33,6 +33,11 @@ Detalhes de alguns módulos:
 - [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para e do HealthDB faz uso dessa API. Esse módulo é subdividido em dois: (a) lado cliente e (b) lado servidor. 
 
 #### Application layer
+Os módulos da _Application Layer_ são apresentados no diagrama abaixo. 
+
+![hdb-layer-application](https://cloud.githubusercontent.com/assets/1735792/22622535/ddc7447e-eb23-11e6-9e2b-1754f6ab8e76.png)
+
+Detalhes:
 - Autenticação e Autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
 - Auditoria.
 - Conexão com serviços externos utilizados pelo HealthDB, por exemplo, CNS, CNES e outros. 
