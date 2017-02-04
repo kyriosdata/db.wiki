@@ -41,7 +41,7 @@ Detalhes de alguns módulos:
 #### Data layer
 Os módulos da _Data layer_ são apresentados na figura abaixo. 
 
-![hdb-layer-data](https://cloud.githubusercontent.com/assets/1735792/22607030/4062c708-ea3d-11e6-8632-773f80a96363.png)
+![hdb-layer-data](https://cloud.githubusercontent.com/assets/1735792/22618587/7257d7aa-eac7-11e6-9645-b095e86b18ca.png)
 
 Detalhes:
 
