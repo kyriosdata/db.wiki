@@ -12,7 +12,7 @@ Um cliente (software) em execução em dado processo usa essa API para requisita
 
 Os componentes relevantes para a interação com o HealthDB são exibidos no diagrama abaixo, no qual vários clientes distintos, por meio da HealthDB API, tem acesso ao _driver_ que, por sua vez, transfere a intenção do cliente para o HealthDB, recebida no outro extremo pelo _HealthDB API Server_. 
 
-![hdb-client-api-components](https://cloud.githubusercontent.com/assets/1735792/22630012/d1a9933a-ebd8-11e6-926c-d8be3629727a.png)
+![hdb-client-api-components](https://cloud.githubusercontent.com/assets/1735792/22630049/7eb6f982-ebd9-11e6-9a2f-62fecb0661eb.png)
 
 #### Requisitos
 - Considerar terminologia e recursos de [integração](http://www.enterpriseintegrationpatterns.com/patterns/messaging/) possivelmente relevantes nesse contexto.
