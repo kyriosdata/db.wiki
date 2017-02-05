@@ -1,6 +1,6 @@
 #### Contexto
 
-O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Essa API é o único meio de conexão com o HealthDB. Conforme ilustrado no diagrama abaixo, um Cliente (Java) faz uso da interface _HealthDB API_ (versão Java), independente da implementação _HealthDB API Client_ (versão Java).
+O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Essa API é o único meio de conexão com o HealthDB. Conforme ilustrado no diagrama abaixo, um Cliente (Java) faz uso da interface _HealthDB API_ (versão Java), independente da implementação _HealthDB API Client_ (versão Java). O diagrama ainda inclui os principais instrumentos empregados pelo Cliente para interação com o HealthDB, _Work_ e _ResultSet_, respectivamente, a classe que representa um trabalho a ser requisitado ao HealthDB e a resposta recebida para a requisição.
 
 ![hdb-client-api-modules](https://cloud.githubusercontent.com/assets/1735792/22626296/4f4d6e3a-eb91-11e6-8210-6c28aca33645.png)
 
