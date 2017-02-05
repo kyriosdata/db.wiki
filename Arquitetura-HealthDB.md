@@ -25,7 +25,7 @@ Os módulos de cada uma das camadas são identificados abaixo.
 #### User Interface layer (módulos)
 Os módulos da _User Interface Layer_ são exibidos na figura abaixo. Cinco módulos implementam a interface HealthDB API, empregando linguagens distintas. O módulo Client Console que oferece acesso às funções administrativas, inclusive consultas, do HealthDB e o módulo com conjunto de funções similar, mas acessado via _browser_. 
 
-![hdb-layer-client](https://cloud.githubusercontent.com/assets/1735792/22593571/57ae36e0-ea06-11e6-9e47-97a87eebadea.png)
+![hdb-layer-client](https://cloud.githubusercontent.com/assets/1735792/22626068/393e3e76-eb8c-11e6-9042-5e0dcfe9697f.png)
 
 Detalhes de alguns módulos:
 
