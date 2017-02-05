@@ -1,6 +1,6 @@
 #### Contexto
 
-O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Não há opção de conexão com o HealthDB senão por meio dessa API. 
+O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Não há opção de conexão com o HealthDB senão por meio dessa API. Conforme ilustrado no diagrama abaixo, um Cliente (Java) faz uso da interface _HealthDB API_ (versão Java), independente da implementação _HealthDB API Client_ (versão Java) que, de fato, estabelece contato com o HealthDB no outro extremo, nesse caso, o _HealthDB API Endpoint_. 
 
 Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, de fato, possivelmente localizado em outro continente. 
 
