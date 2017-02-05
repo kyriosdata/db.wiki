@@ -1,6 +1,10 @@
 #### Contexto
 
-O HealthDB oferece seus serviços por meio de uma API (Application Programming Interface). Um cliente em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em outro processo, possivelmente em outro continente. Dois componentes implementam essa API, um executado pelo cliente e outro executado pelo HealthDB. Esses componentes implementam, respectivamente, o _message endpoint_ utilizado pelo cliente e pelo HealthDB.
+O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Não há opção de conexão com o HealthDB senão por meio dessa API. 
+
+Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, de fato, possivelmente localizado em outro continente. 
+
+Dois componentes implementam essa API, um executado no lado cliente (_HealthDB API Client_) e outro executado pelo HealthDB (_HealthDB API Endpoint_), ou seja, cada um desses é um _message endpoint_.
 
 #### Requisitos
 - Considerar terminologia e recursos de [integração](http://www.enterpriseintegrationpatterns.com/patterns/messaging/) possivelmente relevantes nesse contexto.
