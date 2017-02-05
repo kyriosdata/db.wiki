@@ -6,7 +6,7 @@ O HealthDB oferece seus serviços por meio de uma API (_Application Programming 
 
 Não é obrigatório o uso de Java para acesso ao HealthDB. Oferecer acesso por meio de outra linguagem é oferecer uma implementação do protocolo de interação, na linguagem desejada, conforme o diagrama abaixo ilustra. Isso significa a interface _HealthDB API_ e a correspondente implementação _HealthDB API Client_. Observe que o _HealthDB API Server_ não se altera. Facilitar o uso do HealthDB por clientes em várias linguagens de programação, de forma nativa, significa definir um protocolo que "facilite" a correspondente implementação. 
 
-![hdb-client-api-general](https://cloud.githubusercontent.com/assets/1735792/22628684/a5681f30-ebbf-11e6-8e87-329e5f84cdcc.png)
+![hdb-client-api-general](https://cloud.githubusercontent.com/assets/1735792/22630126/0687140e-ebdb-11e6-89d9-6a6ccd35af01.png)
 
 Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, de fato, possivelmente localizado em outro continente. 
 
