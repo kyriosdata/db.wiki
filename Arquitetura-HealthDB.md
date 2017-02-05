@@ -18,7 +18,7 @@ A arquitetura do HealthDB está organizada em visões:
 ### Visão de camadas
 As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são exclusivamente entre camadas adjacentes (_layer bridging not allowed_) e de cima para baixo. A visão detalhada de cada uma das camadas identifica as responsabilidades de cada camada e os módulos aos quais tais responsabilidades estão atribuídas.
 
-![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/22606413/fae94668-ea3a-11e6-9565-06fe41de1236.png)
+![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/22626100/edbeb420-eb8c-11e6-937e-558e818e548b.png)
 
 Os módulos de cada uma das camadas são identificados abaixo. 
 
