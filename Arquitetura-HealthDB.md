@@ -29,8 +29,8 @@ Os módulos da _User Interface Layer_ são exibidos na figura abaixo. Cinco mód
 
 Detalhes de alguns módulos:
 
-- Cliente Administrativo ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Oferece acesso a operações administrativas, por exemplo, criação de contas e monitoramento, além de operações tipicamente executadas por desenvolvedores como a execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
-- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para e do HealthDB faz uso dessa API. Esse módulo é subdividido em dois: (a) lado cliente e (b) lado servidor. 
+- Cliente Administrativo ([CAD](https://github.com/kyriosdata/db/wiki/CAD-(cliente))). Meio de acesso de usuários humanos às funções oferecidas pelo HealthDB, por exemplo, criação de contas e monitoramento, além da execução de consultas. Há previsão de implementação do CAD em duas versões: (a) [gráfica](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e (b) [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
+- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API). Clientes (softwares) interagem com o HealthDB trocando mensagens por meio dessa API. Convém destacar que toda informação que trafega para/do HealthDB faz uso dessa API.
 
 #### Application layer
 Os módulos da _Application Layer_ são apresentados no diagrama abaixo. 
