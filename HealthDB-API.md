@@ -6,7 +6,7 @@ O HealthDB oferece seus serviços por meio de uma API (_Application Programming 
 
 No cenário geral, dado que o HealthDB pode ser usufruído por clientes produzidos com outras linguagens de programação, temos o diagrama abaixo, no qual é ressaltado que o a interação com o HealthDB é definida por especificação do protocolo de comunicação. Essa especificação deve ser bem-definida e, adicionalmente, ser projetada de tal forma a facilitar a implementação em outras linguagens. 
 
-![hdb-client-api-general](https://cloud.githubusercontent.com/assets/1735792/22626373/dc38eac6-eb92-11e6-8a59-1a56a519f366.png)
+![hdb-client-api-general](https://cloud.githubusercontent.com/assets/1735792/22628684/a5681f30-ebbf-11e6-8e87-329e5f84cdcc.png)
 
 Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, de fato, possivelmente localizado em outro continente. 
 
