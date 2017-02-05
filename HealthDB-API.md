@@ -10,7 +10,9 @@ Não é obrigatório o uso de Java para acesso ao HealthDB. Oferecer acesso por 
 
 Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, de fato, possivelmente localizado em outro continente. 
 
-Dois componentes implementam essa API, um executado no lado cliente (_HealthDB API Client_) e outro executado pelo HealthDB (_HealthDB API Endpoint_), ou seja, cada um desses é um _message endpoint_.
+Os componentes relevantes para a interação com o HealthDB são exibidos no diagrama abaixo.
+
+![hdb-client-api-components](https://cloud.githubusercontent.com/assets/1735792/22630012/d1a9933a-ebd8-11e6-926c-d8be3629727a.png)
 
 #### Requisitos
 - Considerar terminologia e recursos de [integração](http://www.enterpriseintegrationpatterns.com/patterns/messaging/) possivelmente relevantes nesse contexto.
