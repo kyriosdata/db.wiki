@@ -10,7 +10,7 @@ Não é obrigatório o uso de Java para acesso ao HealthDB. Oferecer acesso por 
 
 Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, de fato, possivelmente localizado em outro continente. 
 
-Os componentes relevantes para a interação com o HealthDB são exibidos no diagrama abaixo.
+Os componentes relevantes para a interação com o HealthDB são exibidos no diagrama abaixo, no qual vários clientes distintos, por meio da HealthDB API, tem acesso ao _driver_ que, por sua vez, transfere a intenção do cliente para o HealthDB, recebida no outro extremo pelo _HealthDB API Server_. 
 
 ![hdb-client-api-components](https://cloud.githubusercontent.com/assets/1735792/22630012/d1a9933a-ebd8-11e6-926c-d8be3629727a.png)
 
