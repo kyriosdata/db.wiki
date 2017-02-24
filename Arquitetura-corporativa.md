@@ -6,8 +6,8 @@ Definir o contexto no qual o HealthDB se insere.
 
 ***
 
-### Visão geral
-A atenção à saúde é realizada, em parte, pelo atendimento a paciente, que é apoiado por serviços oferecidos por um Sistema de Informação em Saúde (SIS). Dois serviços representativos são exibidos na figura abaixo:(a) consultar informação do paciente e (b) registrar informação do paciente gerada pelo atendimento oferecido. Adicionalmente, um SIS deve estar apto a trocar informações em saúde com outro SIS, o que implica aderência a padrões nacionais, tanto para enviar quanto para receber tais informações. 
+### Visão geral (contexto)
+A atenção à saúde é oferecida a um paciente por meio de atendimento, que é apoiado por serviços oferecidos por um Sistema de Informação em Saúde (SIS). Dois serviços representativos são exibidos na figura abaixo:(a) consultar informação do paciente e (b) registrar informação do paciente. Adicionalmente, um SIS deve estar apto a trocar informações em saúde com outro SIS, o que implica aderência a padrões nacionais, tanto para enviar quanto para receber tais informações. 
  
 ![visao geral](https://cloud.githubusercontent.com/assets/1735792/21866089/dbdea398-d82f-11e6-9d41-ddc2d999a3d5.png)
 
