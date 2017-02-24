@@ -15,6 +15,15 @@ A arquitetura do HealthDB está organizada em visões:
 - [Visão de dados](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-dados)
 - [Visão de _tiers_](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-tiers)
 
+***
+
+### Visão do contexto
+O ambiente no qual o HealthDB está inserido é ilustrado no diagrama abaixo.
+
+
+
+***
+
 ### Visão de camadas
 As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são exclusivamente entre camadas adjacentes (_layer bridging not allowed_) e de cima para baixo. A visão detalhada de cada uma das camadas identifica as responsabilidades de cada camada e os módulos aos quais tais responsabilidades estão atribuídas.
 
