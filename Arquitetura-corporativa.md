@@ -6,7 +6,7 @@ Definir o contexto no qual o HealthDB se insere.
 
 ***
 
-### Visão geral (contexto)
+### Visão geral (negócio)
 A atenção à saúde é oferecida a um paciente por meio de atendimento, que é apoiado por serviços oferecidos por um Sistema de Informação em Saúde (SIS). Dois serviços representativos são exibidos na figura abaixo:(a) consultar informação do paciente e (b) registrar informação do paciente. Adicionalmente, um SIS deve estar apto a trocar informações em saúde com outro SIS, o que implica aderência a padrões nacionais, tanto para enviar quanto para receber tais informações. 
  
 ![visao geral](https://cloud.githubusercontent.com/assets/1735792/21866089/dbdea398-d82f-11e6-9d41-ddc2d999a3d5.png)
@@ -21,7 +21,6 @@ Dentre os requisitos do HealthDB está a conformidade com os padrões nacionais 
 
 Em tempo, onde não dito diferente, o nome HealthDB é utilizado para fazer referência ao SGBD HealthDB, cuja [arquitetura de software](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) identifica os principais componentes desse software.  
 
-#### Links relevantes
+### Figuras (diagramas)
 
-- [ArchiMate Tool](http://www.archimatetool.com/)
-- [ArchiMate 3.0 Specification](http://www.opengroup.org/subjectareas/enterprise/archimate)
+Os diagramas exibidos nessa página foram feito com a ferramenta [ArchiMate Tool](http://www.archimatetool.com/) e em conformidade com a [ArchiMate 3.0 Specification](http://www.opengroup.org/subjectareas/enterprise/archimate).
