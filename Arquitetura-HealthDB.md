@@ -20,7 +20,7 @@ A arquitetura do HealthDB está organizada em visões:
 ### Visão do contexto
 O ambiente no qual o HealthDB está inserido é ilustrado no diagrama abaixo.
 
-
+![hdb-context](https://cloud.githubusercontent.com/assets/1735792/23322571/568f1162-fac3-11e6-975c-a2d540df0861.png)
 
 ***
 
