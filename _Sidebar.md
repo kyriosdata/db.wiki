@@ -13,7 +13,7 @@
 - [Bot](https://github.com/kyriosdata/db/wiki/Bot)
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
 - [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
-- Cliente CAD ([Adm & Dev](https://github.com/kyriosdata/db/wiki/CAD-(cliente)))
+- [Interface com o usuário](https://github.com/kyriosdata/db/wiki/Interface-com-o-usu%C3%A1rio)
 - [Cliente (console)](https://github.com/kyriosdata/db/wiki/Cliente-(console))
 - [Cliente (gui)](https://github.com/kyriosdata/db/wiki/Cliente-(gui))
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
