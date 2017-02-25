@@ -35,7 +35,7 @@
 - [Native Storage](https://github.com/kyriosdata/db/wiki/Native-Storage)
 - [Palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes-(big-data)) (big data)
-- [Portal](https://github.com/kyriosdata/db/wiki/Portal) e identidade visual
+- [Portal e identidade visual](https://github.com/kyriosdata/db/wiki/Portal-(identidade-visual))
 - [Prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o)
 - [Problema](https://github.com/kyriosdata/db/wiki/Problema)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
