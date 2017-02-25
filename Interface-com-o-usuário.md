@@ -1,5 +1,5 @@
 ### Contexto
-Há significativo esforço pertinente à usabilidade no Programa HealthDB. Parte dele está associado à própria apresentação do HealthDB ([portal](https://github.com/kyriosdata/db/wiki/Portal-(identidade-visual))), enquanto aqueles abaixo estão associados aos entregáveis.
+Há significativo esforço pertinente à usabilidade no Programa HealthDB. Parte dele está associado à própria apresentação do HealthDB ([portal](https://github.com/kyriosdata/db/wiki/Portal-(identidade-visual))), enquanto aqueles abaixo estão associados aos entregáveis do programa.
 
 Conforme o [diagrama](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-do-contexto) de contexto de sistema, atores humanos interagem com o HealthDB. Adicionalmente, o [SISB](https://github.com/kyriosdata/db/wiki/SISB) também oferece serviços consumidos por usuários humanos. Em consequência, é necessário fornecer os aplicativos por meio dos quais tais interações ocorrem.
 
