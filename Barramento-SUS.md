@@ -5,7 +5,7 @@ Consulte [barramento SUS](http://datasus.saude.gov.br/interoperabilidade) para d
 ### Objetivo
 O presente projeto visa produzir software cliente para acesso a tais serviços. Isso inclui a definição e desenvolvimento de componente por meio do qual pode-se obter acesso a cada um dos serviços (veja abaixo). Esse componente é uma aplicação do padrão de projeto [facade](https://en.wikipedia.org/wiki/Facade_pattern).
 
-A integração acima também se aplica ao uso de terminologias, por exemplo, [CID-10](https://github.com/kyriosdata/db/wiki/CID-10), que também deve ser contemplada.
+A integração acima também se aplica ao uso de terminologias, por exemplo, [CID-10](https://github.com/kyriosdata/db/wiki/CID-10), que também deve ser contemplada. Observe que o acesso ao CID-10 é realizado por meio do acesso a arquivos, mas aqui também considerado como "barramento SUS".
 
 ### Metodologia
 1. Identificar e obter acesso a fontes de informações sobre os serviços (links, vídeos, tutoriais e outros) e sobre as terminologias.
