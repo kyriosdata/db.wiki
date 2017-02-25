@@ -28,7 +28,7 @@ O ambiente no qual o HealthDB está inserido é ilustrado no diagrama abaixo.
 ### Visão de camadas
 As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são exclusivamente entre camadas adjacentes (_layer bridging not allowed_) e de cima para baixo. A visão detalhada de cada uma das camadas identifica as responsabilidades de cada camada e os módulos aos quais tais responsabilidades estão atribuídas.
 
-![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/22626100/edbeb420-eb8c-11e6-937e-558e818e548b.png)
+![hdb-layers](https://cloud.githubusercontent.com/assets/1735792/23333061/a76de568-fb63-11e6-9574-04dea6d6d204.png)
 
 Os módulos de cada uma das camadas são identificados abaixo. 
 
