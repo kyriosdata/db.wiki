@@ -1,6 +1,6 @@
 ### Descrição
 
-Arquétipos são modelos de informação clínica formalmente definidos. Isso assegura conteúdo não ambíguo para dados baseados em arquétipos. Contudo, um arquétipo não inclui nenhuma informação pertinente à usabilidade, ou seja, orientação acerca de como uma interface gráfica de qualidade poderia ser automaticamente gerada para um dado arquétipo. Melhor que a orientação seria a definição de um objeto de interação correspondente a cada arquétipo.
+Arquétipos são modelos de informação clínica formalmente definidos. Isso assegura conteúdo não ambíguo para dados baseados em arquétipos. Contudo, um arquétipo não inclui nenhuma informação pertinente à usabilidade, ou seja, orientação acerca de como uma interface gráfica de qualidade poderia ser automaticamente gerada tanto para exibir informação quanto para entrada de informação baseada em um dado arquétipo. Melhor que a orientação seria a definição de um objeto de interação correspondente a cada arquétipo.
 
 Para auxiliar a elaboração de SIS, um conjunto de "views" predefinidas pode ser fornecido para cada arquétipo disponível no CKM. Ou seja, um conjunto de objetos de interação previamente estabelecidos para cada arquétipo. Esses objetos permitem a entrada e a consulta das informações referentes ao arquétipo. 
 
