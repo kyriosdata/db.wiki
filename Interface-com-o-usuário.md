@@ -3,7 +3,7 @@
 Conforme o [diagrama](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-do-contexto) de contexto de sistema, atores humanos interagem com o HealthDB. Em consequência, é necessário fornecer os aplicativos por meio dos quais essa interação ocorre.
 
 ### Objetivo
-Definição da interface com os usuários (serviços a serem oferecidos aos atores humanos) e a correspondente implementação. Estão previstas duas implementações da interface com usuários: uma gráfica ([gui](https://github.com/kyriosdata/db/wiki/Cliente-(gui))) e outra textual ([console](https://github.com/kyriosdata/db/wiki/Cliente-(console)). Adicionalmente, é esperado que o usuário possa emitir consultas baseadas em [palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). 
+Definição da interface com os usuários (serviços a serem oferecidos aos atores humanos) e a correspondente implementação. Estão previstas duas implementações da interface com usuários: uma gráfica ([gui](https://github.com/kyriosdata/db/wiki/Cliente-(gui))) e outra textual ([console](https://github.com/kyriosdata/db/wiki/Cliente-(console))). Adicionalmente, é esperado que o usuário possa emitir consultas baseadas em [palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). 
 
 Acredita-se como relevante a investigação de formas diferenciadas de interação como [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR) e [Bot](https://github.com/kyriosdata/db/wiki/Bot). Embora não sejam contempladas na implementação, devem produzir entregáveis específicos que forneçam uma eventual orientação a ser considerada em posterior implementação.
 
