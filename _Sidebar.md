@@ -10,7 +10,6 @@
 - [Barramento SUS](https://github.com/kyriosdata/db/wiki/Barramento-SUS)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
-- [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
 - [Interface com o usuário](https://github.com/kyriosdata/db/wiki/Interface-com-o-usu%C3%A1rio)
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
 - [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL)
