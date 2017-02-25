@@ -1,9 +1,13 @@
 ### Contexto
 
-Conforme o [diagrama](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-do-contexto) de contexto de sistema, atores humanos interagem com o HealthDB. Em consequência, é necessário fornecer os aplicativos por meio dos quais essa interação ocorre.
+Conforme o [diagrama](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-do-contexto) de contexto de sistema, atores humanos interagem com o HealthDB. Adicionalmente, o [SISB](https://github.com/kyriosdata/db/wiki/SISB) também oferece serviços consumidos por usuários humanos. Em consequência, é necessário fornecer os aplicativos por meio dos quais tais interações ocorrem.
 
 ### Objetivo
-Definição da interface com os usuários (serviços a serem oferecidos aos atores humanos) e a correspondente implementação. Estão previstas duas implementações da interface com usuários: uma gráfica ([gui](https://github.com/kyriosdata/db/wiki/Cliente-(gui))) e outra textual ([console](https://github.com/kyriosdata/db/wiki/Cliente-(console))). Em ambos os casos é esperado que o usuário possa emitir consultas baseadas em [palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). Naturalmente, a definição da interface depende dos requisitos a serem satisfeitos pelo HealthDB.
+Definição da interface com os usuários (serviços a serem oferecidos aos atores humanos) e a correspondente implementação.
+
+Estão previstas duas implementações da interface com usuários para o HealthDB: uma gráfica ([gui](https://github.com/kyriosdata/db/wiki/Cliente-(gui))) e outra textual ([console](https://github.com/kyriosdata/db/wiki/Cliente-(console))). Em ambos os casos é esperado que o usuário possa emitir consultas baseadas em [palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). Naturalmente, a definição da interface depende dos requisitos a serem satisfeitos pelo HealthDB.
+
+Uma única interface gráfica é prevista para o [SISB](https://github.com/kyriosdata/db/wiki/SISB). Contudo, essa interface deve considerar outras questões como a edição/visualização de informações baseadas em arquétipos ([UX arquétipos](https://github.com/kyriosdata/db/wiki/UX-arqu%C3%A9tipos)) e o desenvolvimento de interfaces de forma [segura](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a) (necessidade inerente a qualquer SIS).
 
 Acredita-se como relevante a investigação de formas diferenciadas de interação como [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR) e [Bot](https://github.com/kyriosdata/db/wiki/Bot). Embora não sejam contempladas na implementação, devem produzir entregáveis específicos que forneçam uma eventual orientação a ser considerada em posterior implementação.
 
