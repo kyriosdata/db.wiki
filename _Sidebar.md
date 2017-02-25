@@ -50,8 +50,6 @@
 - [Storage Engine Connector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC))
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
-- [UX arquétipos](https://github.com/kyriosdata/db/wiki/UX-arqu%C3%A9tipos)
-- [UX segurança](https://github.com/kyriosdata/db/wiki/UX-seguran%C3%A7a)
 - [Versão Zero](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero)
 - [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
 - [Visualização (ADL, AQL, Tables, Graphs)](https://github.com/kyriosdata/db/wiki/Visualiza%C3%A7%C3%A3o)
