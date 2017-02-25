@@ -1,11 +1,11 @@
 ### Contexto
 
-Um SGBD é geralmente fornecido com um cliente por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. 
+Conforme o [diagrama](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-do-contexto) de contexto de sistema, atores humanos interagem com o HealthDB. Em consequência, é necessário fornecer os aplicativos por meio do qual essa interação ocorre.
 
 ### Objetivo
-Definição dos serviços "clássicos" oferecidos pelo cliente de administração e de desenvolvimento do HealthDB. Por "clássico" entenda um serviço que NÃO inclui formas diferenciadas de interação como [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR) e [Bot](https://github.com/kyriosdata/db/wiki/Bot). Por outro lado, é esperado que o usuário possa emitir consultas baseadas em [palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). 
+Definição dos serviços a serem oferecidos aos atores humanos e a correspondente implementação. Estão previstas duas implementações dos serviços: uma gráfica ([gui](https://github.com/kyriosdata/db/wiki/Cliente-(gui))) e outra textual ([console](https://github.com/kyriosdata/db/wiki/Cliente-(console)). Adicionalmente, é esperado que o usuário possa emitir consultas baseadas em [palavras chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). 
 
-Observe que o objetivo não inclui a implementação. Estão previstas duas: uma gráfica ([gui](https://github.com/kyriosdata/db/wiki/Cliente-(gui))) e outra textual ([console](https://github.com/kyriosdata/db/wiki/Cliente-(console)). 
+Adicionalmente, acredita-se como relevante a investigação de formas diferenciadas de interação como [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR) e [Bot](https://github.com/kyriosdata/db/wiki/Bot).
 
 ### Requisitos
 - Interagir com o HealthDB por meio da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
