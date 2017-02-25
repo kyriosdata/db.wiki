@@ -10,6 +10,7 @@ Acredita-se como relevante a investigação de formas diferenciadas de interaç�
 ### Entregáveis
 - Definição da interface com os usuários humanos. Inclui a definição das tarefas e das informações fornecidas pelo usuário e recebidas.
 - Implementações [gui](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e [console](https://github.com/kyriosdata/db/wiki/Cliente-(console)).
+- Análise e possíveis recomendações para o eventual emprego de formas alternativas de interação. Em particular, [AR/VR](https://github.com/kyriosdata/db/wiki/AR-VR) e [Bot](https://github.com/kyriosdata/db/wiki/Bot).
 
 ### Requisitos
 - Interagir com o HealthDB por meio da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
