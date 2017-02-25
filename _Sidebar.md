@@ -6,7 +6,6 @@
 - [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
-- [Autenticação & Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))
 - [Barramento SUS](https://github.com/kyriosdata/db/wiki/Barramento-SUS)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [Certificado digital](https://github.com/kyriosdata/db/wiki/Certificado-digital)
