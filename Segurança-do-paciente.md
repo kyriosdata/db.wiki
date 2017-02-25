@@ -1,6 +1,6 @@
 ### Contexto
 
-Informação em saúde é de acesso restrito, além de ser empregada em cenário crítico (exige a disponibilidade). Em consequência, o HealthDB deve considerar adequadamente um "modelo de ameaça" e "boas práticas" de segurança.
+Informação em saúde é de acesso restrito, além de ser empregada em cenário crítico (exige a disponibilidade). Em consequência, o HealthDB deve considerar adequadamente vários aspectos pertinentes.
 
 ### Objetivo
 - Definir um "modelo de ameaça" e "boas práticas" de segurança a serem observadas pelo desenvolvimento do HealthDB, além de atender o Sistema de Governança de Continuidade do Negócio ([SGCN](https://github.com/kyriosdata/db/wiki/SGCN)).
