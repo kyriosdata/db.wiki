@@ -52,7 +52,6 @@
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 - [Versão Zero](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero)
 - [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
-- [Visualização (ADL, AQL, Tables, Graphs)](https://github.com/kyriosdata/db/wiki/Visualiza%C3%A7%C3%A3o)
 - [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
 - [Work Manager](https://github.com/kyriosdata/db/wiki/Work-Manager)
 - [TODO](https://github.com/kyriosdata/db/wiki/TODO)
