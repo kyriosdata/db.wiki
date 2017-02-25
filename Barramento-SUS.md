@@ -3,7 +3,7 @@ O Brasil oferece [serviços](http://datasus.saude.gov.br/interoperabilidade/cata
 Consulte [barramento SUS](http://datasus.saude.gov.br/interoperabilidade) para detalhes.
 
 ### Objetivo
-O presente projeto visa produzir software cliente para acesso a tais serviços. Isso inclui a definição e desenvolvimento de componente por meio do qual pode-se obter acesso a cada um dos serviços (veja abaixo). Esse componente é uma aplicação do padrão de projeto "façade" para encapsular o acesso a cada um dos serviços. 
+O presente projeto visa produzir software cliente para acesso a tais serviços. Isso inclui a definição e desenvolvimento de componente por meio do qual pode-se obter acesso a cada um dos serviços (veja abaixo). Esse componente é uma aplicação do padrão de projeto [facade](https://en.wikipedia.org/wiki/Facade_pattern).
 
 ### Metodologia
 1. Identificar e obter acesso a fontes de informações sobre os serviços (links, vídeos, tutoriais e outros).
