@@ -27,5 +27,3 @@ Acredita-se como relevante a investigação de formas diferenciadas de interaç�
 - [Falcor](http://netflix.github.io/falcor/)
 - [GraphQL](http://graphql.org/)
 - [Templates](https://wrapbootstrap.com/)
-
-![image](https://cloud.githubusercontent.com/assets/1735792/19311280/0ba232f2-9064-11e6-83f6-3176d8ff3d20.png)
