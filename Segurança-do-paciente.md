@@ -3,7 +3,8 @@
 Informação em saúde é de acesso restrito, além de ser empregada em cenário crítico (exige a disponibilidade). Em consequência, o HealthDB deve considerar adequadamente um "modelo de ameaça" e "boas práticas" de segurança.
 
 ### Objetivo
-Definir um "modelo de ameaça" e "boas práticas" de segurança a serem observadas pelo desenvolvimento do HealthDB, além de atender o Sistema de Governança de Continuidade do Negócio ([SGCN](https://github.com/kyriosdata/db/wiki/SGCN)).
+* Definir um "modelo de ameaça" e "boas práticas" de segurança a serem observadas pelo desenvolvimento do HealthDB, além de atender o Sistema de Governança de Continuidade do Negócio ([SGCN](https://github.com/kyriosdata/db/wiki/SGCN)).
+* Definir e implementar mecanismo de autenticação e autorização ([A2](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2))).
 
 ### Entregáveis
 
