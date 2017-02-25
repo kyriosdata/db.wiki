@@ -5,14 +5,17 @@ Consulte [barramento SUS](http://datasus.saude.gov.br/interoperabilidade) para d
 ### Objetivo
 O presente projeto visa produzir software cliente para acesso a tais serviços. Isso inclui a definição e desenvolvimento de componente por meio do qual pode-se obter acesso a cada um dos serviços (veja abaixo). Esse componente é uma aplicação do padrão de projeto [facade](https://en.wikipedia.org/wiki/Facade_pattern).
 
+A integração acima também se aplica ao uso de terminologias, por exemplo, [CID-10](https://github.com/kyriosdata/db/wiki/CID-10), que também deve ser contemplada.
+
 ### Metodologia
-1. Identificar e obter acesso a fontes de informações sobre os serviços (links, vídeos, tutoriais e outros).
+1. Identificar e obter acesso a fontes de informações sobre os serviços (links, vídeos, tutoriais e outros) e sobre as terminologias.
 1. Analisar as fontes de informações. Compreender o que o serviço oferece, quais os dados trafegados, quais as tecnologias empregadas, o que é necessário para a integração com os serviços.
 1. Proposta de "façade" para acesso ao serviço. Isso assegura independência do SIS em relação aos serviços, além de facilitar testes. 
 1. Avaliação da proposta de integração. 
 1. Implementação da proposta.  
 
-### Subprojetos
+### Detalhes
+- [CID-10](https://github.com/kyriosdata/db/wiki/CID-10)
 - [CNS](https://github.com/kyriosdata/db/wiki/CNS)
 - [CNES](https://github.com/kyriosdata/db/wiki/CNES)
 - [Horus](https://github.com/kyriosdata/db/wiki/Horus)
