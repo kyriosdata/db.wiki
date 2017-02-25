@@ -7,5 +7,5 @@ Comunicar de forma clara e objetiva por meio do portal http://healthdb.online as
 Convém destacar que a perspectiva de desenvolvedores (interna) é fornecida por meio de wikis (essa que você está lendo é uma delas). A partir da [raiz](https://github.com/kyriosdata/db/wiki) é possível obter uma visão de interesse de desenvolvedores.
 
 ### Entregáveis
-- Definição da "papelaria" do programa: logomarca e outros. Formam a identidade visual do HealthDB. 
+- Definição da "papelaria" do programa: logomarca e outros. Formam a identidade visual do HealthDB. Atividade essencialmente de criação e exige habilidade gráfica, dentre outras.
 - _Landing page_ do programa a ser disponibilizada em http://healthdb.online.
