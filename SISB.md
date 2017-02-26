@@ -1,8 +1,6 @@
 ### Sistema de Informação em Saúde Bucal (SISB)
 
-O HealthDB é um SGBD dedicado para Sistemas de Informação em Saúde (SISs) que fazem uso do conceito de arquétipo para definição de informações em saúde. O desenvolvimento do Sistema de Informação em Saúde Bucal, ou SISB, será devidamente acompanhado e documento de tal forma que possa alimentar a identificação de requisitos a serem satisfeitos pelo HealthDB. 
-
-O [Termo de Abertura](https://docs.google.com/document/d/1-7-s9yEcUR5eE9cigPSo0GyrEhAQpxWoK1soz_29M84/edit?usp=sharing) do SISB contém outros detalhes.
+O HealthDB é um SGBD dedicado para Sistemas de Informação em Saúde (SISs) que fazem uso do conceito de arquétipo para definição de informações em saúde. O desenvolvimento do Sistema de Informação em Saúde Bucal, ou SISB, será devidamente acompanhado e documento de tal forma que possa alimentar a identificação de requisitos a serem satisfeitos pelo HealthDB. Consulte o [termo de abertura](https://docs.google.com/document/d/1-7-s9yEcUR5eE9cigPSo0GyrEhAQpxWoK1soz_29M84/edit?usp=sharing) para outros detalhes.
 
 ### Links relevantes
 
