@@ -3,7 +3,6 @@
 - [Gerenciamento](https://github.com/kyriosdata/db/wiki/Gerenciamento)
 - [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
-- [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
 - [Layer - User Interface](https://github.com/kyriosdata/db/wiki/User-Interface-layer)
