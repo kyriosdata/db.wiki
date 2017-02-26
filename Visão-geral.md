@@ -6,7 +6,7 @@
 O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do HealthDB com seus clientes. Esse contrato visa eliminar um [problema](https://github.com/kyriosdata/db/wiki/Problema), e tal perspectiva funcional precisa ser complementada com exigências de qualidade (requisitos "não funcionais"), resultando na especificação de [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos), alguns obtidos por meio de iniciativas de inovação.
 
 ##### Desenvolver o HealthDB
-Inclui a realização de experimentos e de desenvolvimento de software. Convém esclarecer que os experimentos podem fornecer insumos para a definição (item anterior). 
+Inclui a realização de experimentos ([pesquisa](https://github.com/kyriosdata/db/wiki/Pesquisa)) e de desenvolvimento de software. O desenvolvimento está organizado em função da [arquitetura](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) de software e, em particular, as unidades de implementação estão agrupadas em camadas (_layers_).
 
 ##### Estudo de caso
 O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
