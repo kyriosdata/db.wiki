@@ -18,7 +18,6 @@
 - [Data Query Generator](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))
 - [Data Schema Generator](https://github.com/kyriosdata/db/wiki/Data-Schema-Generator-(DSG))
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
-- [Ember vs Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
 - [Funções](https://github.com/kyriosdata/db/wiki/Fun%C3%A7%C3%B5es)
 - [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
