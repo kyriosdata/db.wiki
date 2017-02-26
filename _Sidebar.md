@@ -41,5 +41,4 @@
 - [Versão Zero](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero)
 - [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
 - [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
-- [Work Manager](https://github.com/kyriosdata/db/wiki/Work-Manager)
 - [TODO](https://github.com/kyriosdata/db/wiki/TODO)
