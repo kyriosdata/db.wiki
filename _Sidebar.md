@@ -15,7 +15,6 @@
 - [Layer - Storage engine](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
 - [Layer - Infrastructure](https://github.com/kyriosdata/db/wiki/Infrastructure-layer)
 - [Pesquisa](https://github.com/kyriosdata/db/wiki/Pesquisa)
-- [Prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o)
 - [Problema](https://github.com/kyriosdata/db/wiki/Problema)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
 - [Requisitos](https://github.com/kyriosdata/db/wiki/Requisitos)
