@@ -12,11 +12,9 @@ Inclui a realização de experimentos ([pesquisa](https://github.com/kyriosdata/
 O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
 
 ## Organização
-A [arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa) estabelece o ambiente no qual existe o [problema](https://github.com/kyriosdata/db/wiki/Problema) que é o motivo da existência do HealthDB. 
+A [arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa) identifica o ambiente no qual existe o [problema](https://github.com/kyriosdata/db/wiki/Problema) que é o motivo da existência do HealthDB. A [visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral), o presente texto, fornece um índice para as bases desse esforço. 
 
-A [visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral) identifica as bases de um amplo esforço. O passo seguinte é consultar a [arquitetura](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) do HealthDB, que estabelece um arranjo de vários outros elementos. 
-
-Atingir os objetivos estabelecidos acima exige um conjunto significativo de ações (classificadas abaixo).
+As demais estão contidas no espaço da solução. Talvez a  principal delas delas seja a [arquitetura](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) do HealthDB, pois estabelece uma proposta de _design_ para o problema, definido como um arranjo de vários elementos.
 
 #### Arquitetura
 - [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
