@@ -6,8 +6,6 @@
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
-- [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL)
-- [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Configuração](https://github.com/kyriosdata/db/wiki/Configura%C3%A7%C3%A3o)
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
