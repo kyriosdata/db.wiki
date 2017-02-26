@@ -25,7 +25,6 @@
 - [LMAX Disrupter](https://github.com/kyriosdata/db/wiki/LMAX-Disrupter)
 - [Monitoramento e Logging](https://github.com/kyriosdata/db/wiki/Monitoramento-e-Logging)
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
-- [Native Storage](https://github.com/kyriosdata/db/wiki/Native-Storage)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes-(big-data)) (big data)
 - [Portal e identidade visual](https://github.com/kyriosdata/db/wiki/Portal-(identidade-visual))
 - [Prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o)
