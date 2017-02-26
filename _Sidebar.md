@@ -22,4 +22,3 @@
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
 - [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
-- [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
