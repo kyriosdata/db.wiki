@@ -1,4 +1,4 @@
-## Objetivos e escopo do programa
+## Objetivos e escopo
 > * Definir e desenvolver o HealthDB.
 > * Desenvolver um estudo de caso.
 
@@ -11,8 +11,8 @@ Inclui a realização de experimentos e de desenvolvimento de software. Convém 
 ##### Estudo de caso
 O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
 
-## Organização do programa
-Os vários projetos que compõem o Programa HealthDB seguem classificados abaixo. 
+## Organização
+Atingir os objetivos estabelecidos acima exige um conjunto significativo de ações (classificadas abaixo).
 
 #### Arquitetura
 - [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
