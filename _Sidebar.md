@@ -1,5 +1,4 @@
 - [Gerenciamento](https://github.com/kyriosdata/db/wiki/Gerenciamento)
-- [Arquétipo](https://github.com/kyriosdata/db/wiki/Arqu%C3%A9tipo)
 - [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
 - [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
