@@ -1,1 +1,0 @@
-###### A database management system for health information systems based on openEHR.
