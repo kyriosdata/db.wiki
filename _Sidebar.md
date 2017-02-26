@@ -4,7 +4,6 @@
 - [Arquiteturas de SISs](https://github.com/kyriosdata/db/wiki/Arquitetura-de-SIS)
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
-- [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
