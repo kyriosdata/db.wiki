@@ -23,7 +23,6 @@
 - [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
-- [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 - [Versão Zero](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero)
 - [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
 - [WebAssembly](https://github.com/kyriosdata/db/wiki/WebAssembly)
