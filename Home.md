@@ -7,4 +7,4 @@ A partir dessa wiki você terá acesso a atividades de pesquisa, inovação e de
 Envie suas dúvidas, críticas e sugestões para o email fabio@inf.ufg.br.
 
 ## Oportunidades de orientação
-Entre em contato caso tenha interesse em alguns dos tópicos apresentados, talvez a ser trabalhado em Trabalho de Conclusão de Curso (TCC), iniciação científica ou mestrado. 
+Entre em contato caso tenha algum interesse dentre as dezenas de oportunidades de pesquisa, desenvolvimento e inovação, possivelmente a ser trabalhado em Trabalho de Conclusão de Curso (TCC), iniciação científica ou mestrado. 
