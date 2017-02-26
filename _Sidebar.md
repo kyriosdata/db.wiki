@@ -7,7 +7,6 @@
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
-- [Interface com o usuário](https://github.com/kyriosdata/db/wiki/Interface-com-o-usu%C3%A1rio)
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
 - [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL)
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL)
