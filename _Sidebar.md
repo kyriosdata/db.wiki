@@ -7,7 +7,6 @@
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
-- [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
 - [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
