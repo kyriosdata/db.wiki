@@ -96,7 +96,7 @@ Os componentes do HealthDB podem ser executados, todos eles, em um único nó (c
 
 ### Visão de dados
 
-![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/22618675/f4ba79f8-eac9-11e6-8b60-528e2b02d05e.png)
+![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/23341770/e7b10f28-fc2c-11e6-84d7-6b187d96c98f.png)
 
 ***
  
