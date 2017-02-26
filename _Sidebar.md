@@ -26,7 +26,6 @@
 - [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
-- [Storage Engine Connector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC))
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
 - [Software openEHR](https://github.com/kyriosdata/db/wiki/Software-openEHR)
 - [Versão Zero](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero)
