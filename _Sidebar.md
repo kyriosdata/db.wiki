@@ -1,3 +1,4 @@
+- [Home](https://github.com/kyriosdata/db/wiki)
 - [Gerenciamento](https://github.com/kyriosdata/db/wiki/Gerenciamento)
 - [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
