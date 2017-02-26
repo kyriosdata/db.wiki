@@ -17,7 +17,6 @@
 - [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
-- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
 - [Layer - User Interface](https://github.com/kyriosdata/db/wiki/User-Interface-layer)
 - [Layer - Application](https://github.com/kyriosdata/db/wiki/Application-layer)
