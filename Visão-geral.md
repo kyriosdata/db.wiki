@@ -3,7 +3,7 @@
 > * Desenvolver um estudo de caso.
 
 ##### Definir o HealthDB
-O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do HealthDB com seus clientes. Essa perspectiva funcional precisa ser complementada com requisitos de qualidade (requisitos "não funcionais") e por iniciativas de pesquisa, algumas de inovação.
+O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do HealthDB com seus clientes. Essa perspectiva funcional precisa ser complementada com exigências de qualidade (requisitos "não funcionais"), resultando na especificação de [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos), alguns obtidos por meio de iniciativas de inovação.
 
 ##### Desenvolver o HealthDB
 Inclui a realização de experimentos e de desenvolvimento de software. Convém esclarecer que os experimentos podem fornecer insumos para a definição (item anterior). 
