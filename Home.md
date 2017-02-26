@@ -4,7 +4,7 @@ HealthDB (_Health Database_) é um sistema de gerenciamento de banco de dados cu
 A partir dessa wiki você terá acesso a atividades de pesquisa, inovação e desenvolvimento alinhadas com a construção do produto HealthDB. A sugestão é iniciar pela [visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral). 
 
 ## Contato
-Talvez eu possa esclarecer sua dúvida e, com certeza, receber suas críticas e sugestões pelo email fabio@inf.ufg.br.
+Envie suas dúvidas, críticas e sugestões para o email fabio@inf.ufg.br.
 
 ## Oportunidades de orientação
 Entre em contato caso tenha interesse em alguns dos tópicos apresentados, talvez a ser trabalhado em Trabalho de Conclusão de Curso (TCC), iniciação científica ou mestrado. 
