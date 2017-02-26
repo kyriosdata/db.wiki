@@ -1,12 +1,10 @@
-#### Contexto
-A arquitetura de software é um instrumento relevante para qualquer SGBD. Uma [prova de conceito](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero) inicial está prevista para o HealthDB. A definição da arquitetura deve estar baseada em conjunto "sólido" de [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos).
-### Ferramentas
-- Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
+### Contexto
+A "camada de persistência" está presente em todo e qualquer Sistema de Informação em Saúde (SIS). 
+O HealthDB é uma proposta que visa "eliminar" o esforço de desenvolvimento dessa camada ([problema](https://github.com/kyriosdata/db/wiki/Problema)), em particular, no que diz respeito a informações clínicas modeladas por meio de arquétipos ([requisitos](https://github.com/kyriosdata/db/wiki/Requisitos)). Ou seja, além de reduzir os custos de desenvolvimento, essa proposta prepara o SIS em questão para a interoperabilidade semântica. Dito isso, a arquitetura de software visa definir como isso pode ser obtido. 
 
 ### Entregáveis
 - Documentação da Arquitetura de Software do HealthDB (considerar padrões aplicáveis).
-- Prova de conceito (demonstração da viabilidade da arquitetura proposta acima).
-
+- Desenvolvimento de [prova de conceito](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero) por meio da qual a arquitetura possa ser investigada além de análise "estática" e, possivelmente, orientar iniciativas posteriores. 
 
 ***
 
@@ -103,6 +101,7 @@ Os componentes do HealthDB podem ser executados, todos eles, em um único nó (c
 ***
  
 ### Links relevantes
+- Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
 - [Transação](http://narayana.io/)
 - [Transação key/value](http://infinispan.org/)
 - Livros clássicos de SGBD possuem apresentação, breve, mas explícita para documentar a arquitetura de software.
