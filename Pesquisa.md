@@ -4,6 +4,7 @@
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
+- [Garbage free](https://github.com/kyriosdata/db/wiki/Garbage-free)
 - [Hardware](https://github.com/kyriosdata/db/wiki/Hardware)
 - [Revisão sistemática](https://github.com/kyriosdata/db/wiki/Revis%C3%A3o-sistem%C3%A1tica)
 - [SO](https://github.com/kyriosdata/db/wiki/SO)
