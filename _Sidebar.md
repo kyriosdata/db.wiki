@@ -1,4 +1,5 @@
 - [Home](https://github.com/kyriosdata/db/wiki)
+- [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
 - [Gerenciamento](https://github.com/kyriosdata/db/wiki/Gerenciamento)
 - [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
@@ -20,4 +21,3 @@
 - [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
-- [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
