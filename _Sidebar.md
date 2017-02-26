@@ -5,8 +5,6 @@
 - [Arquiteturas NoSQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-NoSQL)
 - [Arquiteturas SQL](https://github.com/kyriosdata/db/wiki/Arquiteturas-SQL)
 - [Benchmark](https://github.com/kyriosdata/db/wiki/Benchmark)
-- [Codec](https://github.com/kyriosdata/db/wiki/Codec)
-- [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Configuração](https://github.com/kyriosdata/db/wiki/Configura%C3%A7%C3%A3o)
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
