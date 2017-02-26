@@ -18,7 +18,6 @@
 - [Layer - Data](https://github.com/kyriosdata/db/wiki/Data-layer)
 - [Layer - Storage engine](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
 - [Layer - Infrastructure](https://github.com/kyriosdata/db/wiki/Infrastructure-layer)
-- [LMAX Disrupter](https://github.com/kyriosdata/db/wiki/LMAX-Disrupter)
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
 - [Portal e identidade visual](https://github.com/kyriosdata/db/wiki/Portal-(identidade-visual))
 - [Prescrição](https://github.com/kyriosdata/db/wiki/Prescri%C3%A7%C3%A3o)
