@@ -1,4 +1,3 @@
-- [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador)
 - [Arquétipo](https://github.com/kyriosdata/db/wiki/Arqu%C3%A9tipo)
 - [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
@@ -23,6 +22,7 @@
 - [Layer - User Interface](https://github.com/kyriosdata/db/wiki/User-Interface-layer)
 - [Layer - Application](https://github.com/kyriosdata/db/wiki/Application-layer)
 - [Layer - Data](https://github.com/kyriosdata/db/wiki/Data-layer)
+- [Layer - Storage engine](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
 - [LMAX Disrupter](https://github.com/kyriosdata/db/wiki/LMAX-Disrupter)
 - [Monitoramento e Logging](https://github.com/kyriosdata/db/wiki/Monitoramento-e-Logging)
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
