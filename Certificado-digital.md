@@ -17,6 +17,7 @@ Definir mecanismo para uso de _smart card_ ou outro dispositivo que mantém um c
 
 ### Links relevantes
 
+- [Uso](http://www.baeldung.com/x-509-authentication-in-spring-security) de certificado digital para autenticação.
 - https://techblog.bozho.net/digital-signatures-with-javascript/
 - http://stackoverflow.com/questions/15807038/architectures-to-access-smart-card-from-a-generic-browser-or-how-to-bridge-the
 - http://stackoverflow.com/questions/6750928/smartcard-reader-access-from-a-web-browser
