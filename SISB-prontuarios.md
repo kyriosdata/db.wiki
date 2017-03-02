@@ -10,3 +10,4 @@
 - Inspeção visual por dente.
 - Exploração
 - Análise do aspecto radiográfico (tantas considerações e apenas sim ou não?) Com tantas considerações, não seria melhor fornecer logo o resultado e explicar, em vez de caracterizar cada um dos itens?
+- Exame estímulo ao frio, elétrico e oxímetro,...
