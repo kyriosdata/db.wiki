@@ -2,6 +2,7 @@
 - Modelos de dados para odonto ([aqui](https://github.com/odonto/datamodel))
 - possivelmente [útil](http://pesquisa.bvsalud.org/sms/resource/pt/lil-363294)
 - [Modelagem conceitual](http://www.lbd.dcc.ufmg.br/colecoes/wim/2008/0025.pdf) de SIS
+- Modelagem de dados da odontologia ([aqui](http://revistaseletronicas.pucrs.br/ojs/index.php/fo/article/download/5189/4506))
 
 ### Discussões Júlio
 - Pressão arterial, número de batimentos cardíacos
