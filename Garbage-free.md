@@ -1,10 +1,11 @@
 ### Descrição 
-Vários SGBDs ([SQL](), [NoSQL]()) são desenvolvidos usando a linguagem de programação Java. Adicionalmente, no ambiente em que o HealthDB é desenvolvido, trata-se da linguagem e de cuja infraestrutura de suporte é mais amplamente conhecida. Sendo assim, torna-se a principal escolha para o desenvolvimento do HealthDB. Um SGBD oferece serviços cuja latência esperada, em geral, é mínima. São ferramentas sobre as quais é exigida atenção rigorosa sobre o desempenho. 
+Vários SGBDs ([SQL](), [NoSQL]()) são desenvolvidos usando a linguagem de programação Java. Adicionalmente, um SGBD oferece serviços cuja latência esperada, em geral, deve ser mínima. São ferramentas sobre as quais é exigida atenção rigorosa sobre o desempenho. 
 
 ### Objetivo
 O sistema de execução de Java faz uso de um _garbage collector_ que, em instantes de tempo "imprevisíveis" entra em execução, causando "pausas" na execução do código que estava em execução, aumentando de forma significativa a latência. Em consequência, conforme links abaixo, várias iniciativas têm como interesse reduzir as possibilidades de pausas e, dessa forma, minimizar o impacto do _garbage collector_. O presente projeto tem como objetivo investigar esse problema no contexto de um SGBD e propor estratégia pertinente a ser considerada no desenvolvimento do HealthDB. 
 
 ### Links relevantes
+- [No GC](https://www.infoq.com/news/2017/03/java-epsilon-gc) for Java.
 - https://www.infoq.com/news/2016/05/log4j-garbage-free
 - http://quantlabs.net/blog/2011/07/zero-garbage-collection-gc-in-java/
 - https://www.azul.com/products/zing/pgc/
