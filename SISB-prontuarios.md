@@ -1,5 +1,6 @@
 ### Links relevantes
 - Modelos de dados para odonto ([aqui](https://github.com/odonto/datamodel))
+- possivelmente [útil](http://pesquisa.bvsalud.org/sms/resource/pt/lil-363294)
 
 ### Discussões Júlio
 - Pressão arterial, número de batimentos cardíacos
