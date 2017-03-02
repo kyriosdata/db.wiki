@@ -9,3 +9,4 @@
 - Características clínicas da dor, dente por dente. Inclui aparecimento, duração, frequência, ... (ver formulário fornecido pelo Júlio).
 - Inspeção visual por dente.
 - Exploração
+- Análise do aspecto radiográfico (tantas considerações e apenas sim ou não?) Com tantas considerações, não seria melhor fornecer logo o resultado e explicar, em vez de caracterizar cada um dos itens?
