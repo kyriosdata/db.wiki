@@ -6,5 +6,5 @@ O HealthDB oferece serviços de armazenamento de informação em saúde cujos de
 Adicionalmente, arquétipo é a base dos padrões de interoperabilidade definidos pela Portaria 2073 do Ministério da Saúde do Brasil. Isso significa que o SIS que faz uso do HealthDB também é "amigável" à interoperabilidade conforme percebida no Brasil. 
 
 ### Produtos com alguma similaridade...
-- [EHRServer](http://cabolabs.com/en/projects)
+- [EHRServer](http://cabolabs.com/en/projects). Fontes disponíveis [aqui](https://github.com/ppazos/cabolabs-ehrserver).
  
