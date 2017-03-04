@@ -12,7 +12,6 @@
 - [Layer - Data](https://github.com/kyriosdata/db/wiki/Data-layer)
 - [Layer - Storage engine](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
 - [Layer - Infrastructure](https://github.com/kyriosdata/db/wiki/Infrastructure-layer)
-- [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
 - [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
 - [SISB](https://github.com/kyriosdata/db/wiki/SISB)
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
