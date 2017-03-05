@@ -10,6 +10,7 @@ A definição da Arquitetura de Software do HealthDB deve ser estabelecida com b
 - [ElasticSearch](https://www.elastic.co/products/elasticsearch) (it is not a primary data store)(it is for searches)
 - [MongoDB](https://www.mongodb.com/)
 - [Neo4j](https://github.com/neo4j/neo4j)
+- [OrientDB](https://github.com/orientechnologies/orientdb)
 - [Redis](https://redis.io/)
 - [Unqlite](https://unqlite.org/)
 
