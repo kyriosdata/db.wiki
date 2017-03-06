@@ -11,4 +11,5 @@ Definir e desenvolver um software para integração com os serviços oferecidos 
 - O software deve incluir recurso para verificar número do CNS. Veja [aqui](http://esusab.github.io/integracao/docs/algoritmo_CNS.html) algoritmo de validação do CNS (número).
 - O software deverá ser gerado em um único arquivo (**cns.jar**). 
 - A classe **CNS**, contida no arquivo **cns.jar**, deverá conter métodos, um ou mais pertinentes a cada uma das possíveis requisições que podem ser enviadas para o barramento do SUS. 
+- A classe **CNS** deverá funcionar como façade para acesso aos serviços oferecidos pelo barramento.
 - Deve incluir definição de estratégia para manutenção da credencial de acesso ao serviço de tal forma que não comprometa a segurança. 
