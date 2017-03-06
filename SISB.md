@@ -8,7 +8,7 @@ Consulte o [termo de abertura](https://docs.google.com/document/d/1-7-s9yEcUR5eE
 
 ### Entregáveis
 - Definição e documentação da arquitetura de software do SISB.
-- Prova de conceito da arquitetura. 
+- Prova de conceito da arquitetura. Deverá haver um "equilíbrio" entre a prova de conceito e a documentação da arquitetura de software. A tendência é que uma documentação extensiva diminua ou até elimine a existência (necessidade) da prova de conceito e vice-versa. 
 
 ### Links relevantes
 
