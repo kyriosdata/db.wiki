@@ -4,4 +4,4 @@ A Classificação Internacional de Doenças (CID) empregada pelo Brasil é a CID
 ### Requisitos
 
 ### Links
-- [CID-10](http://www.datasus.gov.br/cid10/V2008/cid10.htm).
+- Download da [CID-10](http://www.datasus.gov.br/cid10/V2008/cid10.htm)
