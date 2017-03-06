@@ -1,6 +1,14 @@
-### Sistema de Informação em Saúde Bucal (SISB)
+### Definição
+SISB é um Sistema de Informação em Saúde Bucal. Consulte o [termo de abertura](https://docs.google.com/document/d/1-7-s9yEcUR5eE9cigPSo0GyrEhAQpxWoK1soz_29M84/edit?usp=sharing) para outros detalhes.
 
-O HealthDB é um SGBD dedicado para Sistemas de Informação em Saúde (SISs) que fazem uso do conceito de arquétipo para definição de informações em saúde. O desenvolvimento do Sistema de Informação em Saúde Bucal, ou SISB, será devidamente acompanhado e documento de tal forma que possa alimentar a identificação de requisitos a serem satisfeitos pelo HealthDB. Consulte o [termo de abertura](https://docs.google.com/document/d/1-7-s9yEcUR5eE9cigPSo0GyrEhAQpxWoK1soz_29M84/edit?usp=sharing) para outros detalhes.
+### Objetivos
+- Atender os padrões de interoperabilidade adotados pelo Brasil. 
+- Adequadamente contemplar as informações em saúde bucal, restritas ao escopo da atenção primária.
+- O SISB deve ser adequado para "amplo" uso em clínicas, hospitais e outros, possivelmente em todo o território nacional.
+
+### Entregáveis
+- Definição e documentação da arquitetura de software do SISB.
+- Prova de conceito da arquitetura. 
 
 ### Links relevantes
 
