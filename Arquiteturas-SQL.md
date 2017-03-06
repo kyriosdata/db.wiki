@@ -25,3 +25,6 @@ Alguns SGBDs são identificados abaixo, em particular são _open source_, o que 
 - Critérios de identificação de SGBDs "relevantes" e o resultado da identificação.
 - Critérios a serem observados na análise dos SGBDs "relevantes".
 - Análise das arquiteturas dos SGBDs "relevantes".
+
+### Referências
+- SQLite Database System Design and Implementation (Second Edition, Version 1): (2nd edition, version 2).
