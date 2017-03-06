@@ -6,6 +6,8 @@ Desenvolver software para busca (localização) do código de uma doença da CID
 
 ### Requisitos
 - A busca pode ser feita apenas por parte do código, parte da descrição ou de ambos. Por exemplo, a busca por "dengue" deve trazer todas as entradas da CID-10 que contêm "dengue" como parte da descrição. Nesse caso, as entradas cujos códigos são A90 e A91. Por outro lado, se a entrada inclui "90" e "dengue", então apenas a entrada de código A90 é fornecido. Observe que não é necessário fornecer nem o código nem a descrição completa.
+- O módulo **cid10.jar** deve incluir o código que implementa a busca e os dados propriamente ditos sobre os quais a busca é realizada.
+- O módulo **cid10.jar** deve incluir a classe CID10 que deve conter os métodos públicos **load** e **unload**. O primeiro carrega e mantém em RAM os códigos e eventuais estruturas para a busca eficiente e o segundo remove da memória RAM qualquer índice e/ou dados para busca eficiente (cache). O método relevante dessa classe é o método **search**, que recebe como argumento um vetor de sequências de caracteres (**String[]**).
 
 ### Links
 - Download da [CID-10](http://www.datasus.gov.br/cid10/V2008/cid10.htm)
