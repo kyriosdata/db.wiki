@@ -1,7 +1,9 @@
-### 
+### Objetivo
+Em Goiás existem milhares de unidades de atendimento ambulatorial básico. Em consequência, qualquer investimento em TI para "informatizá-las" significa recursos financeiros significativos. O objetivo desse projeto é definir um "hardware de baixo custo", o que exige "balanceamento com os recursos oferecidos", para uma configuração de referência a ser utilizada pelo HealthDB. 
 
-Em Goiás existem milhares de unidades de atendimento ambulatorial básico. Em consequência, qualquer investimento em TI para "informatizá-las" significa recursos financeiros significativos. O objetivo desse projeto é definir "hardware de baixo custo", o que exige "balanceamento com os recursos oferecidos", para uma configuração de referência a ser utilizada pelo HealthDB. O principal impacto esperado dessa definição é um conjunto de possíveis restrições para eventual software que se diz apto a ser executado em tal configuração. A configuração a ser definida deve estar baseada na Plataforma Galileo, ou seja, a configuração deverá indicar onde a Plataforma Galileo ultrapassa os requisitos esperados ou onde essa Plataforma deve ser estendida para atingir a configuração definida. Uma prova de conceito deverá fornecer indicadores de como a Plataforma Galileo se comporta para essa finalidade.
+O principal impacto esperado dessa definição é um conjunto de possíveis restrições para eventual software que se diz apto a ser executado em tal configuração de baixo desempenho, mas acessível economicamente. A configuração a ser definida deve estar baseada na Plataforma Galileo, ou seja, a configuração deverá indicar onde a Plataforma Galileo ultrapassa os requisitos esperados ou onde essa Plataforma deve ser estendida para atingir a configuração definida. Uma prova de conceito deverá fornecer indicadores de como a Plataforma Galileo se comporta para essa finalidade.
 
+### Perguntas relevantes
 As perguntas abaixo estabelecem um contexto para a definição da configuração de referência:
 - Qual o hardware de "baixo custo" e adequado para executar o healthdb, inclusive clientes? Deve ser claro que um computador "recente" é suficiente, contudo, uma plataforma de baixo custo baseada em Arduino, por exemplo, é viável?
 - Quais os hardwares que deveríamos ter como foco?
