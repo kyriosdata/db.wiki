@@ -1,6 +1,6 @@
-### Commodity hardware (definição [aqui](http://www.webopedia.com/TERM/C/commodity_hardware.html))
+### 
 
-Em Goiás existem milhares de unidades de atendimento ambulatorial básico. Em consequência, qualquer investimento em TI para "informatizá-las" significa recursos financeiros significativos. O objetivo desse projeto é definir "hardware de baixo custo", o que exige "balanceamento com os recursos oferecidos", para uma configuração de referência a ser utilizada pelo SisVida. O principal impacto esperado dessa definição é um conjunto de possíveis restrições para eventual software que se diz apto a ser executado em tal configuração. A configuração a ser definida deve estar baseada na Plataforma Galileo, ou seja, a configuração deverá indicar onde a Plataforma Galileo ultrapassa os requisitos esperados ou onde essa Plataforma deve ser estendida para atingir a configuração definida. Uma prova de conceito deverá fornecer indicadores de como a Plataforma Galileo se comporta para essa finalidade.
+Em Goiás existem milhares de unidades de atendimento ambulatorial básico. Em consequência, qualquer investimento em TI para "informatizá-las" significa recursos financeiros significativos. O objetivo desse projeto é definir "hardware de baixo custo", o que exige "balanceamento com os recursos oferecidos", para uma configuração de referência a ser utilizada pelo HealthDB. O principal impacto esperado dessa definição é um conjunto de possíveis restrições para eventual software que se diz apto a ser executado em tal configuração. A configuração a ser definida deve estar baseada na Plataforma Galileo, ou seja, a configuração deverá indicar onde a Plataforma Galileo ultrapassa os requisitos esperados ou onde essa Plataforma deve ser estendida para atingir a configuração definida. Uma prova de conceito deverá fornecer indicadores de como a Plataforma Galileo se comporta para essa finalidade.
 
 As perguntas abaixo estabelecem um contexto para a definição da configuração de referência:
 - Qual o hardware de "baixo custo" e adequado para executar o healthdb, inclusive clientes? Deve ser claro que um computador "recente" é suficiente, contudo, uma plataforma de baixo custo baseada em Arduino, por exemplo, é viável?
@@ -14,3 +14,7 @@ As perguntas abaixo estabelecem um contexto para a definição da configuração
 ### Entregáveis
 - Definição da configuração de referência (com preços) (deve ser detalhada o suficiente para identificar "restrições" impostas no software a ser nele executado. 
 - Prova de conceito usando Intel Galileo (existem 15 unidades dessa plataforma disponível para o presente projeto).
+
+### Links relevantes
+- Commodity hardware (definição [aqui](http://www.webopedia.com/TERM/C/commodity_hardware.html))
+- Raspberry Pi Zero W ([recursos](https://www.raspberrypi.org/blog/raspberry-pi-zero-w-joins-family/)) e preço de $5. 
