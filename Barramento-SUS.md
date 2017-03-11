@@ -9,7 +9,7 @@ A integração acima também se aplica ao uso de terminologias, por exemplo, [CI
 
 ### Metodologia
 1. Identificar e obter acesso a fontes de informações sobre os serviços (links, vídeos, tutoriais e outros) e sobre as terminologias.
-1. Analisar as fontes de informações. Compreender o que o serviço oferece, quais os dados trafegados, quais as tecnologias empregadas, o que é necessário para a integração com os serviços.
+1. Analisar as fontes de informações. Compreender o que o serviço oferece, quais os dados trafegados, quais as tecnologias empregadas, o que é necessário para a integração com os serviços. Por exemplo, identificar o que usar para fazer requisições, o que usar para testar, e o que usar para processar as respostas recebidas.
 1. Proposta de "façade" para acesso ao serviço. Isso assegura independência do SIS em relação aos serviços, além de facilitar testes. 
 1. Avaliação da proposta de integração. 
 1. Implementação da proposta.  
