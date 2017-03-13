@@ -16,5 +16,5 @@ A cada _commit_ que resulte em produto que passe pelos testes automáticos, a ve
 - [Electron](http://electron.atom.io/) caso opção por versão desktop seja realizada.
 - [H2](http://www.h2database.com/html/quickstart.html) cliente para exemplo
 
-### Entregávis
+### Entregáveis
 - Projeto de interação da interface gráfica (também conhecido por wireframe,...). Existem vários clientes que podem ser consultados acerca do leiaute, cores e outros.
