@@ -15,6 +15,7 @@ A cada _commit_ que resulte em produto que passe pelos testes automáticos, a ve
 - [Ember & Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Electron](http://electron.atom.io/) caso opção por versão desktop seja realizada.
 - [H2](http://www.h2database.com/html/quickstart.html) cliente para exemplo
+- [EHRServer](http://cabolabs.com/en/projects)
 
 ### Entregáveis
-- Projeto de interação da interface gráfica (também conhecido por wireframe,...). Existem vários clientes que podem ser consultados acerca do leiaute, cores e outros.
+- Projeto de interação da interface gráfica (também conhecido por wireframe,...). Existem vários clientes que podem ser consultados acerca do leiaute, cores e outros. Esse projeto deverá ser iterativo e incremental, no qual a primeira versão inclui apenas recursos básicos (sem "tanto auxílio para o responsável pela criação da consulta"). Versões posteriores deverão agregar funcionalidades com o propósito de assegurar "melhor" usabilidade.
