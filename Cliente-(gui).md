@@ -3,7 +3,7 @@
 Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. Atualmente duas formas são comumente encontradas para aplicativos gráficos: web ou desktop. O esforço inferior na perspectiva operacional faz a versão web ser preferida. 
 
 ### Objetivo
-Implementar versão web do [cliente](https://github.com/kyriosdata/db/wiki/CAD-(cliente)) do HealthDB. 
+Implementar versão web do cliente do HealthDB.
 
 ### Expectativa
 A cada _commit_ que resulte em produto que passe pelos testes automáticos, a versão correspondente deve ser implantada, colocada em execução em _staging environment_, acessível pela internet, possivelmente em liberações a cada 2 horas, onde usuários anonimamente poderão interagir com o HealthDB, usando base de teste formada por dados fictícios. Nesse cenário, o acesso ao HealthDB, versão colocada à disposição de usuários, será utilizado por meio desse cliente gráfico.
