@@ -6,7 +6,8 @@ O presente projeto tem como propósito estabelecer a gerência e o desenvolvimen
 
 #### Entregáveis
 - Plano de requisitos para o HealthDB. Deve incluir detalhes acerca de como os requisitos serão considerados durante todo o ciclo de vida do HealthDB. 
-- Lista inicial de interessados (_stakeholders_). Por exemplo, [ISO 10781](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=57757), Manual de Certificação da SBIS e outros.
+- Lista inicial de interessados (_stakeholders_). Por exemplo, [ISO 10781](http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=57757)
+- Identificação e documentação de requisitos derivados do Manual de Certificação da SBIS ([aqui](http://www.sbis.org.br/certificacao/Manual_Certificacao_SBIS-CFM_2016_v4-2.pdf)).
 - Especificação dos requisitos do HealthDB.
 
 ## Requisitos preliminares
