@@ -10,8 +10,11 @@ A cada _commit_ que resulte em produto que passe pelos testes automáticos, a ve
 
 ### Requisitos
 - Fazer uso da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
-- O que as estratégias como [Falcor](http://netflix.github.io/falcor/) e [GraphQL](http://graphql.org/) (veja imagem abaixo) podem fazer pelo cliente para execução de consultas AQL?
 
 #### Links relevantes
 - [Ember & Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Electron](http://electron.atom.io/) caso opção por versão desktop seja realizada.
+- [H2](http://www.h2database.com/html/quickstart.html) cliente para exemplo
+
+### Entregávis
+- Projeto de interação da interface gráfica (também conhecido por wireframe,...). Existem vários clientes que podem ser consultados acerca do leiaute, cores e outros.
