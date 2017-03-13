@@ -1,6 +1,6 @@
 ### Contexto
 
-Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. Atualmente duas formas são comumente encontradas para aplicativos gráficos: web ou desktop. O esforço inferior na perspectiva operacional faz a versão web ser preferida. 
+Um SGBD é geralmente fornecido com um cliente gráfico por meio do qual administradores e desenvolvedores interagem com a instância do SGBD. Atualmente duas formas são comumente encontradas para aplicativos gráficos: web ou desktop. 
 
 ### Objetivo
 Implementar versão web do cliente do HealthDB.
@@ -15,7 +15,3 @@ A cada _commit_ que resulte em produto que passe pelos testes automáticos, a ve
 #### Links relevantes
 - [Ember & Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Electron](http://electron.atom.io/) caso opção por versão desktop seja realizada.
-- [Falcor](http://netflix.github.io/falcor/)
-- [GraphQL](http://graphql.org/)
-
-![image](https://cloud.githubusercontent.com/assets/1735792/19311280/0ba232f2-9064-11e6-83f6-3176d8ff3d20.png)
