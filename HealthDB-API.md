@@ -56,3 +56,8 @@ Os componentes relevantes para a interação com o HealthDB são exibidos no dia
 - [Apache](http://hc.apache.org/)
 - [JSocket](https://github.com/czifro-tech/jsocket)
 - [Socket Client](https://github.com/socketio/socket.io-client-java)
+- O que as estratégias como [Falcor](http://netflix.github.io/falcor/) e [GraphQL](http://graphql.org/) (veja imagem abaixo) podem fazer pelo cliente para execução de consultas AQL?
+- [Falcor](http://netflix.github.io/falcor/)
+- [GraphQL](http://graphql.org/)
+
+![image](https://cloud.githubusercontent.com/assets/1735792/19311280/0ba232f2-9064-11e6-83f6-3176d8ff3d20.png)
