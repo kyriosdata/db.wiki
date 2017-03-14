@@ -19,5 +19,5 @@ Além da análise da documentação acima, o que deverá incluir a identificaç�
 - http://www.mkdocs.org/
 
 #### Entregáveis
-- Proposta de documentação para o HealthDB baseada na análise de documentação de projetos similares (citados acima).
+- Proposta de documentação para o HealthDB baseada na análise de documentação de projetos similares (citados acima). A proposta deverá considerar os critérios cuja identificação também faz parte do projeto.
 - Uso da estratégia de documentação adotada para parte da documentação do HealthDB.
