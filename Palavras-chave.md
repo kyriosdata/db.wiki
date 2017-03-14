@@ -5,13 +5,14 @@ Embora o HealthDB permita a execução de consultas AQL, o que é valioso para d
 ### Objetivo
 
 O presente projeto visa a definição e o desenvolvimento de um componente de software cuja função é converter 
-palavras-chave em uma consulta AQL correspondente.
+palavras-chave em uma consulta AQL correspondente. Ou seja, um componente que recebe como entrada uma lista de palavras (sequências de caracteres) e fornece como saída, uma ou mais consultas em AQL. Cada consulta em AQL também é uma sequência de caracteres. Naturalmente, quanto "mais próxima" a consulta AQL da "intenção" pretendida pela lista de palavras de entrada, melhor é considerado o resultado produzido pelo componente. 
 
 ### Entregáveis
 
 - Componente conversor de palavras-chave em AQL.
-- Experimentos que fornecem evidências da eficácia do componente.
+- Experimentos que fornecem evidências da eficácia do componente. O que é "eficácia", nesse contexto, também deve ser definido.
 
 ### Requisitos
+- Alguns termos relevantes para busca literária inicial: Steineer trees, Keymantic e outros. Há projetos orientados pelo Prof. João Carlos no INF.
 - Detecção de [Voynich](https://en.wikipedia.org/wiki/Voynich_manuscript) textos (palavras chave sem sentido). 
 - Recurso como linguagem natural poderia ser relevante nesse contexto? Por exemplo, [wit.ai](https://wit.ai/).
