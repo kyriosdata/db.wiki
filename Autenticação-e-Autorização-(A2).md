@@ -13,3 +13,5 @@ Definir mecanismo para manutenção de informações pertinentes à autenticaç�
 
 - [JAAS](https://docs.oracle.com/javase/8/docs/technotes/guides/security/jaas/JAASRefGuide.html)
 - [Shiro](https://shiro.apache.org/)
+- [Ranger](http://ranger.apache.org/)
+- [Spring Security](https://projects.spring.io/spring-security/)
