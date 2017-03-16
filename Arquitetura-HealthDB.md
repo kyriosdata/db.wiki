@@ -9,7 +9,6 @@ O HealthDB é uma proposta que visa "eliminar" o esforço de desenvolvimento des
 ***
 
 A arquitetura do HealthDB está organizada em visões:
-- [Visão de contexto](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-do-contexto)
 - [Visão de camadas](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-camadas)
 - [Visão de dados](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-dados)
 - [Visão de _tiers_](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-tiers)
