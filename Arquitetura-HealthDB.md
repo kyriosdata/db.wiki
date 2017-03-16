@@ -85,12 +85,6 @@ Os componentes do HealthDB podem ser executados, todos eles, em um único nó (c
 ![hdb-tiers](https://cloud.githubusercontent.com/assets/1735792/22519401/43ab18fe-e897-11e6-9b67-4659e5101cf0.png)
 
 ***
-
-### Visão de dados
-
-![hdb-domain](https://cloud.githubusercontent.com/assets/1735792/23341779/139f8a4c-fc2d-11e6-89c8-7211d11bb13f.png)
-
-***
  
 ### Links relevantes
 - Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
