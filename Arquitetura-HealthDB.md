@@ -16,18 +16,6 @@ A arquitetura do HealthDB está organizada em visões:
 
 ***
 
-### Visão do contexto
-
-#### Apresentação
-
-![hdb-context](https://cloud.githubusercontent.com/assets/1735792/23322571/568f1162-fac3-11e6-975c-a2d540df0861.png)
-
-#### Elementos
-- Client Software. Software que faz uso dos recursos do HealthDB. É o principal ator cuja interação típica pode ser modelada pelo envio de consultas (AQL) e recuperação dos resultados (ResultSet) por meio do uso de HealthDB API. 
-- DBA/Developer. Indivíduo que mantém o HealthDB em funcionamento (requisita funções de administração do HealthDB), além de requisitar serviços típicos durante o desenvolvimento, como a execução de consultas AQL.
-
-***
-
 ### Visão de camadas
 As camadas do HealthDB são indicadas na figura abaixo. Os usos permitidos são exclusivamente entre camadas adjacentes (_layer bridging not allowed_) e de cima para baixo. A visão detalhada de cada uma das camadas identifica as responsabilidades de cada camada e os módulos aos quais tais responsabilidades estão atribuídas.
 
