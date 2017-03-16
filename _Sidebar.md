@@ -9,13 +9,16 @@
 - [Requisitos](https://github.com/kyriosdata/db/wiki/Requisitos)
 - [Pesquisa](https://github.com/kyriosdata/db/wiki/Pesquisa)
 - [Gerenciamento](https://github.com/kyriosdata/db/wiki/Gerenciamento)
-- [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
+- [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
+- [SISB](https://github.com/kyriosdata/sisb)
+- [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
+
+***
+
+- [Arquitetura HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
 - [Layer - User Interface](https://github.com/kyriosdata/db/wiki/User-Interface-layer)
 - [Layer - Application](https://github.com/kyriosdata/db/wiki/Application-layer)
 - [Layer - Data](https://github.com/kyriosdata/db/wiki/Data-layer)
 - [Layer - Storage engine](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
 - [Layer - Infrastructure](https://github.com/kyriosdata/db/wiki/Infrastructure-layer)
-- [Segurança do paciente](https://github.com/kyriosdata/db/wiki/Seguran%C3%A7a-do-paciente)
-- [SISB](https://github.com/kyriosdata/sisb)
-- [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
