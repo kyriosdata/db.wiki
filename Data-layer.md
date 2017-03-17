@@ -8,7 +8,6 @@
 - [Storage Engine Conector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC)). Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manager_ requisições. No sentido inverso, o conector faz uso de um conversor dos dados produzidos pela execução do _storage engine_ no formato empregado internamente pelo HealthDB.
 - [Metadata Manager](https://github.com/kyriosdata/db/wiki/Metadata). Oferece serviços para persistência de informações sobre dados. 
 - [Keyword Processor](https://github.com/kyriosdata/db/wiki/Palavras-chave). Módulo que produz, a partir de um conjunto de palavras-chave, uma consulta AQL correspondente. 
-
 - [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL)
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL)
 - [Data Query Generator](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))
