@@ -1,3 +1,6 @@
+A _Domain layer_ compreende um controlador de trabalho (_Work Controller_) responsável por coordenar as ações necessárias para que uma função seja fornecida e outros três subsistemas, conforme ilustrado abaixo.
+
+![hdb-layer-domain-subsystems](https://cloud.githubusercontent.com/assets/1735792/24054171/0ef07b72-0b1a-11e7-9c2c-76154c5afbd3.png)
 
 ### Módulos
 
