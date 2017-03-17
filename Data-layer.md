@@ -1,5 +1,5 @@
 
-Detalhes:
+### Módulos
 
 - [ADL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
 - [AQL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
@@ -9,7 +9,6 @@ Detalhes:
 - [Metadata Manager](https://github.com/kyriosdata/db/wiki/Metadata). Oferece serviços para persistência de informações sobre dados. 
 - [Keyword Processor](https://github.com/kyriosdata/db/wiki/Palavras-chave). Módulo que produz, a partir de um conjunto de palavras-chave, uma consulta AQL correspondente. 
 
-### Módulos
 - [Compilador ADL](https://github.com/kyriosdata/db/wiki/Compilador-ADL)
 - [Compilador AQL](https://github.com/kyriosdata/db/wiki/Compilador-AQL)
 - [Data Query Generator](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))
