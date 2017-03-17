@@ -2,7 +2,9 @@ A _Domain layer_ compreende um controlador de trabalho (_Work Controller_) respo
 
 ![hdb-layer-domain-subsystems](https://cloud.githubusercontent.com/assets/1735792/24054171/0ef07b72-0b1a-11e7-9c2c-76154c5afbd3.png)
 
-### Módulos
+### Subsistema linguagens
+
+![hdb-layer-domain-languages](https://cloud.githubusercontent.com/assets/1735792/24056954/54c59f88-0b24-11e7-91a6-8f71ba6be456.png)
 
 - [ADL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
 - [AQL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
