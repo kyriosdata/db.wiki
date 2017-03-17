@@ -1,6 +1,6 @@
 - [Home](https://github.com/kyriosdata/db/wiki)
-- [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral)
+- [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa)
 - [Problema](https://github.com/kyriosdata/db/wiki/Problema)
 - [ConOps](https://github.com/kyriosdata/db/blob/master/ConOps.md)
 
