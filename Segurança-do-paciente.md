@@ -15,3 +15,6 @@ Informação em saúde é de acesso restrito, além de ser empregada em cenário
 
 - Aspectos de segurança ([doc](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-167.pdf)).
 - Lista de restrições definidas pela Certificação da SBIS ([Certificação SBIS](http://www.sbis.org.br/certificacao-sbis)).
+
+### Tarefas iniciais
+- Compreender a relevância, o processo e produzir um "modelo de ameaça" para o HealthDB. 
