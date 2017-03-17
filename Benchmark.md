@@ -15,5 +15,5 @@ O presente projeto tem como objetivo propor e construir um "gerador" de massas d
 - Gerador de dados baseados em arquétipos (em pleno funcionamento).
 
 ### Metodologia
-- Seleção de arquétipos para teste.
+- Seleção de arquétipos para teste. Uma base de arquétipos públicos é o [CKM](http://openehr.org/ckm).
 - Geração "manual" de dados com o propósito de ambientação com os arquétipos selecionados e para inspirar os geradores de informações a serem produzidos.
