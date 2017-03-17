@@ -11,3 +11,6 @@ Produzir um tutorial para introdução do conceito de arquétipo.
 
 ### Links relevantes
 - [openEHR](http://openehr.org)
+
+### Metodologia
+- Ambientação com o portal [openEHR](http://openehr.org)
