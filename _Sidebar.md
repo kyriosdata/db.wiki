@@ -19,6 +19,6 @@
 - [Arquitetura de Software](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
 - [Layer - User Interface](https://github.com/kyriosdata/db/wiki/User-Interface-layer)
 - [Layer - Application](https://github.com/kyriosdata/db/wiki/Application-layer)
-- [Layer - Data](https://github.com/kyriosdata/db/wiki/Data-layer)
+- [Layer - Domain](https://github.com/kyriosdata/db/wiki/Domain-layer)
 - [Layer - Storage engine](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
 - [Layer - Infrastructure](https://github.com/kyriosdata/db/wiki/Infrastructure-layer)
