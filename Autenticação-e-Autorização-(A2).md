@@ -1,6 +1,6 @@
 #### Contexto
 
-Informação em saúde apresenta "rigorosas" exigências quanto ao acesso. Isso significa que não apenas pessoas autenticadas (de forma segura), mas também com a devida autorização, podem ter acesso a uma determinada "parte" da informação em saúde. 
+Informação em saúde deve ser manuseada sob "rigorosas" exigências de controle de acesso. Isso significa que não apenas pessoas autenticadas (de forma segura), mas também com a devida autorização, podem ter acesso a uma determinada "parte" da informação em saúde, ou mesmo inserir informação em saúde aos registros de um paciente.
 
 #### Objetivo
 
