@@ -20,5 +20,5 @@
 - [Layer - Client](https://github.com/kyriosdata/db/wiki/Client-layer)
 - [Layer - Application](https://github.com/kyriosdata/db/wiki/Application-layer)
 - [Layer - Domain](https://github.com/kyriosdata/db/wiki/Domain-layer)
-- [Layer - Storage engine](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
+- [Layer - Storage](https://github.com/kyriosdata/db/wiki/Storage-engine-layer)
 - [Layer - Infrastructure](https://github.com/kyriosdata/db/wiki/Infrastructure-layer)
