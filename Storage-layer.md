@@ -1,8 +1,16 @@
+
+![hdb-layer-storage](https://cloud.githubusercontent.com/assets/1735792/24068111/7ddacaa6-0b65-11e7-8afe-10c72ab792bb.png)
+
 ### Módulos
-- [Adaptador](https://github.com/kyriosdata/db/wiki/Adaptador)
+
+- [Adapter](https://github.com/kyriosdata/db/wiki/Adaptador). Reúne serviços que permitem "isolar" uma implementação específica dos serviços de armazenamento da camada de dados.
+- [Native Adapter](https://github.com/kyriosdata/db/wiki/Native-Storage). Implementação personalizada de um Adapter para contemplar apenas os requisitos do HealthDB. Esse adaptador não faz uso de serviço oferecido por elemento externo (ator), ao contrário do SQL Adapter e do NoSQL Adapter.
+- SQL Adapter. Implementa adaptador para um SGBD relacional. Um SGBD SQL é externo (ator) ao HealthDB. Deve existir um adaptador específico para cada SGBD relacional empregado.
+- NoSQL Adapter. Implementa adaptador para um SGBD NoSQL. Um SGBD NoSQL é externo (ator) ao HealthDB. Deve existir um adaptador específico para cada SGBD empregado.
+
+### Outros módulos
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
-- [Native storage](https://github.com/kyriosdata/db/wiki/Native-Storage)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes-(big-data))
 - [Storage Engine Connector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC))
 
