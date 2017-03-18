@@ -1,18 +1,6 @@
-### Contexto
-A "camada de persistência" está presente em todo e qualquer Sistema de Informação em Saúde (SIS). 
-O HealthDB é uma proposta que visa "eliminar" o esforço de desenvolvimento dessa camada ([problema](https://github.com/kyriosdata/db/wiki/Problema)), em particular, no que diz respeito a informações clínicas modeladas por meio de arquétipos ([requisitos](https://github.com/kyriosdata/db/wiki/Requisitos)). Ou seja, além de reduzir os custos de desenvolvimento, essa proposta prepara o SIS em questão para a interoperabilidade semântica. Dito isso, a arquitetura de software visa definir como isso pode ser obtido. 
-
-### Entregáveis
-- Documentação da Arquitetura de Software do HealthDB (considerar padrões aplicáveis).
-- Desenvolvimento de [prova de conceito](https://github.com/kyriosdata/db/wiki/Vers%C3%A3o-Zero) por meio da qual a arquitetura possa ser investigada além de análise "estática" e, possivelmente, orientar iniciativas posteriores. 
-
-***
-
 A arquitetura do HealthDB está organizada em visões:
-- [Visão de camadas](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-camadas)
+- [Visão de camadas](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-camadas) - Define os principais módulos do HealthDB.
 - [Visão de _tiers_](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-tiers)
-
-***
 
 ***
 
