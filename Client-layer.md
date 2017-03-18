@@ -2,15 +2,20 @@ A _Client layer_ compreende vários módulos. O principal módulo é a especific
 
 ![hdb-layer-client](https://cloud.githubusercontent.com/assets/1735792/24046211/8db1e442-0b00-11e7-9243-c9a6c275a234.png)
 
-Observe ainda os módulos Client [GUI](https://github.com/kyriosdata/db/wiki/Cliente-(gui)) e Client [Console](https://github.com/kyriosdata/db/wiki/Cliente-(console)). O primeiro fornece uma interface gráfica para acesso ao HealthDB via navegador, enquanto o segundo é uma interface baseada na linha de comandos. Esses clientes ilustram como o acesso aos serviços do HealthDB podem ser requisitados por um Sistema de Informação em Saúde (SIS).
+Observe ainda os módulos . O primeiro fornece uma interface gráfica para acesso ao HealthDB via navegador, enquanto o segundo é uma interface baseada na linha de comandos. Esses clientes ilustram como o acesso aos serviços do HealthDB podem ser requisitados por um Sistema de Informação em Saúde (SIS).
 
 Ainda convém ressaltar que a implementação da HealthDB API pode ser realizada em outras linguagens de programação e não apenas em JavaScript e Java, conforme ilustrado. Detalhes dessa camada são fornecidos [aqui](https://github.com/kyriosdata/db/wiki/Client-layer).
 
-### Módulos
+### Módulos principais
+- Client [Console](https://github.com/kyriosdata/db/wiki/Cliente-(console))
+- Client [GUI](https://github.com/kyriosdata/db/wiki/Cliente-(gui))
+- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API)
+
+
+### Outros módulos
 - [Conversores](https://github.com/kyriosdata/db/wiki/Conversores)
 - [Ember vs Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Gerenciador](https://github.com/kyriosdata/db/wiki/Gerenciador) para iniciar/parar o HealthDB.
-- [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API)
 - [Instalador](https://github.com/kyriosdata/db/wiki/Instalador) para instalação do HealthDB.
 - [Interface com o usuário](https://github.com/kyriosdata/db/wiki/Interface-com-o-usu%C3%A1rio)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
