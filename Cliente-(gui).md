@@ -12,6 +12,7 @@ A cada _commit_ que resulte em produto que passe pelos testes automáticos, a ve
 - Fazer uso da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API-(Java)).
 
 #### Links relevantes
+- [SauceLabs[(https://saucelabs.com/) e [Selenium](http://www.seleniumhq.org/) para testes.
 - [Ember & Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Electron](http://electron.atom.io/) caso opção por versão desktop seja realizada.
 - [H2](http://www.h2database.com/html/quickstart.html) cliente para exemplo
