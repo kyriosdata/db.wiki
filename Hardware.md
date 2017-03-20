@@ -20,3 +20,10 @@ As perguntas abaixo estabelecem um contexto para a definição da configuração
 ### Links relevantes
 - Commodity hardware (definição [aqui](http://www.webopedia.com/TERM/C/commodity_hardware.html))
 - Raspberry Pi Zero W ([recursos](https://www.raspberrypi.org/blog/raspberry-pi-zero-w-joins-family/)) e preço de $5. 
+
+### Metodologia
+- Identificação de hardware de "baixo custo". Inclui "placa", cartão de memória (Micro SD), display (13'' ?) e outros.
+- Identificação do software para o experimento. Software "equivalente" em termos de exigências ao que é esperado para o HealthDB. Linux? Windows? Qual distribuição?
+- Processo de montagem do dispositivo (hardware, kit, computador) do experimento.
+- Processo de implantação do software no dispositivo do experimento.
+- Planejamento do experimento. (Weak) MTBF? (weak) MTTF? Aqui a intenção é produzir um conjunto de cenários e testes de aceitação. O que será executado? Por quanto tempo será executado?
