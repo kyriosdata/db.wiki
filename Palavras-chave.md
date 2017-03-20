@@ -16,3 +16,6 @@ palavras-chave em uma consulta AQL correspondente. Ou seja, um componente que re
 - Alguns termos relevantes para busca literária inicial: Steineer trees, Keymantic e outros. Há projetos orientados pelo Prof. João Carlos no INF.
 - Detecção de [Voynich](https://en.wikipedia.org/wiki/Voynich_manuscript) textos (palavras chave sem sentido). 
 - Recurso como linguagem natural poderia ser relevante nesse contexto? Por exemplo, [wit.ai](https://wit.ai/).
+
+### Metodologia
+- Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. 
