@@ -13,3 +13,6 @@ transparent to the application.
 ```
 ### Objetivo
 Definição de um gerador de esquema físico a partir do esquema lógico registrado em um arquétipo (ADL). 
+
+### Metodologia
+- Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. 
