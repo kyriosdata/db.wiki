@@ -10,3 +10,4 @@
 - Representação "interna" de AQL gerada no cliente, ainda quando se pretende validar. Pré-compilação de AQL em linguagem interna? Compressão e pré-processamento (checagens) realizadas no cliente (HealthDB API)? Versão interna de AQL pré-compilada (não necessariamente para consumo humano), mas com lexer e parser resolvidos. De fato, essa deve ser a versão "guardada" internamente para uso posterior (PreparedStatement). 
 - Enviar consulta a empresas fornecedoras de Certificados Digitais (ICP-Brasil) para averiguar "melhor arquitetura" para cliente que depende do uso de certificado? Levantar essa informação dos portais, documentos oferecidos por essas empresas?
 - [Buffers](http://stackoverflow.com/questions/28511541/libuv-allocated-memory-buffers-re-use-techniques)
+- Gerenciar memória (https://grizzly.java.net/memory.html)
