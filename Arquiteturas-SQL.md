@@ -5,7 +5,7 @@ Sistemas de Gerenciamento de Bancos de Dados (SGBDs) são ferramentas de longa e
 Produzir insumos para a definição da arquitetura de software do HealthDB. 
 
 ### Metodologia
-- Identificar SGBDs relacionais "relevantes". Critérios: (a) software livre (_open source) e (b) disponibilidade de informação detalhada.
+- Identificar SGBDs relacionais "relevantes". Critérios: (a) software livre (_open source_) e (b) disponibilidade de informação detalhada.
 
 - Analisar a arquitetura dos SGBDs "relevantes" identificados (atividade acima). A análise de cada SGBD deverá evidenciar algumas das decisões de projeto (_software design_) adotada pelo SGBD, em particular, aquelas de "maior impacto". Um SGBD é formado, possivelmente, por milhares de decisões de projeto e, em consequência, identificar com precisão o que será observado em cada SGBD para a análise faz parte do presente trabalho. Uma lista de tópicos relevantes pode ser obtida [aqui](http://csta.villanova.edu/CITIDEL/bitstream/10117/8483/1/ArchitectureOfDatabaseSystem.pdf). A análise deverá produzir uma tabela onde as linhas são os SGBDs analisados e as colunas as "questões relevantes". Cada célula indica como o SGBD resolve ou decidiu tratar a questão relevante.
 
