@@ -22,7 +22,7 @@ As perguntas abaixo estabelecem um contexto para a definição da configuração
 - Raspberry Pi Zero W ([recursos](https://www.raspberrypi.org/blog/raspberry-pi-zero-w-joins-family/)) e preço de $5. 
 
 ### Metodologia
-- Identificação de hardware de "baixo custo" ([aqui](https://docs.google.com/spreadsheets/d/1BSmOIO-MtsCLOBHnb5celwsZfJc0naPeQnReJ_hgF3o/edit?usp=sharing)). Inclui "placa", cartão de memória (Micro SD), display (13'' ?) e outros.
+- Identificação de hardware de "baixo custo" ([aqui](https://docs.google.com/spreadsheets/d/1BSmOIO-MtsCLOBHnb5celwsZfJc0naPeQnReJ_hgF3o/edit?usp=sharing)). Inclui "placa", cartão de memória (Micro SD), display (13'' ?) e outros. Há dois tipos básicos de hardware: (a) cliente (diretamente empregado por profissional de saúde) e (b) servidor (empregado por administrador, profissional de saúde não interage com esse hardware).
 - Avaliação do desempenho com Sysmark 2014. Em edital recente do Ministério da Saúde esse benchmark foi utilizado e a expectativa de estação de trabalho era para superar 700 pontos. Acompanhe a avaliação do hardware mínimo ([aqui](https://docs.google.com/spreadsheets/d/1BSmOIO-MtsCLOBHnb5celwsZfJc0naPeQnReJ_hgF3o/edit?usp=sharing)).
 - Identificação do software para o experimento. Software "equivalente" em termos de exigências ao que é esperado para o HealthDB. Linux? Windows? Qual distribuição?
 - Processo de montagem do dispositivo (hardware, kit, computador) do experimento.
