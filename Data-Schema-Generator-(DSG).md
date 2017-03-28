@@ -17,3 +17,4 @@ deve-se receber uma sequência de caracteres correspondente a um arquétipo e pr
 
 ### Metodologia
 - Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. O armazenamento baseado no openEHR significa, no caso geral, armazenar qualquer que seja o objeto desse modelo. Naturalmente, espera-se que o espaço de "entrada" seja "bem menor", decorrente das restrições impostas por um arquétipo. 
+- Identificação clara e precisa do problema. 
