@@ -10,7 +10,8 @@ Estabelecer paralelo entre Ember e Electron com o propósito de orientar a escol
 - Ambientação com Ember. Documentação básica de uso e vantagens do [Ember](http://emberjs.com/).
 - Ambientação com Electron. Documentação básica de uso e vantagens do [Electron](http://electron.atom.io/).
 - Seleção de um exemplo do uso de Ember e outro de Electron. Exemplos idealmente devem ser "próximos" (ou seja, funcionalidade similar).
-- Comparação das duas tecnologias conforme critérios que devem ser definidos como parte do projeto. 
+- Identificação de critérios para comparação.
+- Comparação das duas tecnologias. 
 
 ### Entregáveis
 - Análise comparativa entre Ember e Electron. Documentação que apresenta essas tecnologias e as compara.
