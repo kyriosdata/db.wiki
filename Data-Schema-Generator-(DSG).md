@@ -12,7 +12,8 @@ schema's and even alternate data store technology, but again this will be
 transparent to the application.
 ```
 ### Objetivo
-Definição de um gerador de esquema físico a partir do esquema lógico registrado em um arquétipo (ADL). 
+Definição de um gerador de esquema físico a partir do esquema lógico registrado em um arquétipo (ADL). Dito de outra forma, 
+deve-se receber uma sequência de caracteres correspondente a um arquétipo e produzir, como resultado, o esquema relacional para armazenar dados baseados no arquétipo de entrada.
 
 ### Metodologia
 - Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. O armazenamento baseado no openEHR significa, no caso geral, armazenar qualquer que seja o objeto desse modelo. Naturalmente, espera-se que o espaço de "entrada" seja "bem menor", decorrente das restrições impostas por um arquétipo. 
