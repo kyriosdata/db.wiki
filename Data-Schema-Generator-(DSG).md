@@ -15,4 +15,4 @@ transparent to the application.
 Definição de um gerador de esquema físico a partir do esquema lógico registrado em um arquétipo (ADL). 
 
 ### Metodologia
-- Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. 
+- Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. O armazenamento baseado no openEHR significa, no caso geral, armazenar qualquer que seja o objeto desse modelo. Naturalmente, espera-se que o espaço de "entrada" seja "bem menor", decorrente das restrições impostas por um arquétipo. 
