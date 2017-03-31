@@ -12,6 +12,7 @@ Os componentes do HealthDB podem ser executados, todos eles, em um único nó (c
 ***
  
 ### Links relevantes
+- [Architectural flaws](https://dzone.com/articles/architectural-flaws-the-enemy-of-software-security?edition=286954&utm_source=Spotlight&utm_medium=email&utm_campaign=security%202017-03-31)
 - Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
 - [Transação](http://narayana.io/)
 - [Transação key/value](http://infinispan.org/)
