@@ -2,6 +2,9 @@
 
 A execução de um SIS exige autenticação "forte" e assinatura digital. Nesses casos um certificado digital é empregado. Em consequência, faz-se necessário definir um mecanismo de acesso a um _smart card_ ou outro dispositivo para efeito de autenticação e autorização a partir de informações contidas em um certificado digital. Convém observar que o certificado digital será utilizado por código em execução no computador empregado pelo profissional de saúde que usa o SIS. 
 
+### Problema
+Fazer uso de certificado digital tanto para autenticação/autorização quanto para assinatura digital por meio do uso de um navegador.
+
 ### Objetivo
 Definir mecanismo para uso de _smart card_ ou outro dispositivo que mantém um certificado digital para atender necessidades de autenticação e assinatura digital de um SIS. Isso, por si só, impõe restrições na arquitetura de software empregada pelo Cliente. A expectativa é que tanto a autenticação quanto a assinatura digital possam ser realizadas a partir do computador empregado pelo profissional de saúde usando um browser (a intenção é não exigir software como máquinas virtuais ou plugins na estação empregada pelo profissional de saúde).
 
