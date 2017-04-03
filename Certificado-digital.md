@@ -24,3 +24,9 @@ Definir mecanismo para uso de _smart card_ ou outro dispositivo que mantém um c
 - https://techblog.bozho.net/digital-signatures-with-javascript/
 - http://stackoverflow.com/questions/15807038/architectures-to-access-smart-card-from-a-generic-browser-or-how-to-bridge-the
 - http://stackoverflow.com/questions/6750928/smartcard-reader-access-from-a-web-browser
+
+### Metodologia
+- O problema acima "procede"?
+- Revisão bibliográfica sobre o uso de certificado digital em sistemas de informação em saúde.
+- Identificação de instituições "certificadoras" (emissoras de certificados).
+- Identificação de hardware para armazenar o certificado.
