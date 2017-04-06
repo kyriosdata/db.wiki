@@ -11,3 +11,9 @@ Referências:
 
 #### Objetivo
 Conceber um SGCN para o HealthDB. O SGCN definido provavelmente induz a definição de funções compatíveis, o que deve gerar [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos). Deve-se observar, sobre esse aspecto, eventuais orientações fornecidas pela ([Certificação da SBIS](http://www.sbis.org.br/certificacao-sbis)).
+
+### Metodologia
+- Levantamento de bibliografia relevante. 
+- Ambientação com as normas especificadas acima.
+- Ambientação com SGCNs.
+- Ambientação com o SISB.  
