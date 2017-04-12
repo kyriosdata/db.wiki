@@ -11,3 +11,6 @@ O modelo de integração para sistemas "próprios" é documentado no portal do e
 #### Entregáveis
 - Modelo de integração com o SISAB.
 - Implementação do componente de integração que implementa o modelo definido. 
+
+#### Links relevantes
+- e-SUS AB ([guias](http://dab.saude.gov.br/portaldab/esus.php?conteudo=documentos&id=guias))
