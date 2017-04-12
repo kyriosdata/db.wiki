@@ -13,4 +13,5 @@ O modelo de integração para sistemas "próprios" é documentado no portal do e
 - Implementação do componente de integração que implementa o modelo definido. 
 
 #### Links relevantes
+- e-SUS AB ([home](http://dab.saude.gov.br/portaldab/esus.php))
 - e-SUS AB ([guias](http://dab.saude.gov.br/portaldab/esus.php?conteudo=documentos&id=guias))
