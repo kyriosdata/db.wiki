@@ -11,4 +11,5 @@
 - Enviar consulta a empresas fornecedoras de Certificados Digitais (ICP-Brasil) para averiguar "melhor arquitetura" para cliente que depende do uso de certificado? Levantar essa informação dos portais, documentos oferecidos por essas empresas?
 - [Buffers](http://stackoverflow.com/questions/28511541/libuv-allocated-memory-buffers-re-use-techniques)
 - Gerenciar memória (https://grizzly.java.net/memory.html)
+- Cloud Native Landscape [aqui](https://github.com/cncf/landscape)
 
