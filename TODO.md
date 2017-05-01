@@ -11,3 +11,4 @@
 - Enviar consulta a empresas fornecedoras de Certificados Digitais (ICP-Brasil) para averiguar "melhor arquitetura" para cliente que depende do uso de certificado? Levantar essa informação dos portais, documentos oferecidos por essas empresas?
 - [Buffers](http://stackoverflow.com/questions/28511541/libuv-allocated-memory-buffers-re-use-techniques)
 - Gerenciar memória (https://grizzly.java.net/memory.html)
+- Tratamento de requisições recebidas. The evolution of software architecture Mark Richards. ![image](https://cloud.githubusercontent.com/assets/1735792/25579128/479a3bf8-2e4b-11e7-97d1-202b2c42ddd0.png)
