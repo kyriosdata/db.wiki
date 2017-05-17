@@ -16,6 +16,7 @@ Informação em saúde é de acesso restrito, além de ser empregada em cenário
 - [Building secure systems](https://dzone.com/articles/how-to-build-secure-systems-part-2?edition=286954&utm_source=Spotlight&utm_medium=email&utm_campaign=security%202017-03-31)
 - Aspectos de segurança ([doc](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-167.pdf)).
 - Lista de restrições definidas pela Certificação da SBIS ([Certificação SBIS](http://www.sbis.org.br/certificacao-sbis)).
+- [Secure Coding Guidelines](http://www.oracle.com/technetwork/java/seccodeguide-139067.html)
 
 ### Tarefas iniciais
 - Compreender a relevância, o processo e produzir um "modelo de ameaça" para o HealthDB. 
