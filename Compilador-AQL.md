@@ -4,7 +4,7 @@
 
 Antes que uma sentença em AQL possa ser executada é necessário analisá-la sintática e semanticamente, inclusive gerar código em BAQL (_Binary AQL_), formato interno empregado pelo HealthDB, equivalente à sentença AQL fornecida como entrada. Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
 
-![hdb-aql-compiler](https://cloud.githubusercontent.com/assets/1735792/26277970/dc495d94-3d67-11e7-9d93-48f1164f93e7.png)
+![hdb-aql-compiler](https://cloud.githubusercontent.com/assets/1735792/26277993/4635d73c-3d68-11e7-9c61-e9db30af5a14.png)
 
 A análise semântica faz uso de informações sobre arquétipos e, em consequência, consulta o _Metadata Manager_.
 
