@@ -9,7 +9,7 @@ O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das lingua
 Inclui a realização de experimentos ([pesquisa](https://github.com/kyriosdata/db/wiki/Pesquisa)) e de desenvolvimento de software. O desenvolvimento está organizado em função da [arquitetura](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) de software e, em particular, as unidades de implementação estão agrupadas em camadas (_layers_).
 
 ##### Estudo de caso
-O Sistema de Informação em Saúde Bucal ([SISB](https://github.com/kyriosdata/db/wiki/SISB)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
+O Sistema de Informação em Saúde Bucal ([eSaudeBucal](https://github.com/kyriosdata/sisb)) é um sistema de Informação selecionado como estudo de caso de aplicação do HealthDB.
 
 ## Organização
 A [arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa) identifica o ambiente no qual existe o [problema](https://github.com/kyriosdata/db/wiki/Problema) que é o motivo da existência do HealthDB. A [visão geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-geral), o presente texto, fornece um índice para as bases desse esforço. 
