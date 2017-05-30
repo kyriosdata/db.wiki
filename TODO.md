@@ -1,3 +1,4 @@
+- Qual a unidade mais próxima é uma informação que pode ser obtida do CNES. Também uma oportunidade de trabalho.
 - WiredTiger é uma alternativa para a máquina de armazenamento (engine storage). 
 - Uma extensa compilação de SGBDs encontra-se em http://db-engines.com. 
 - SWOT para o HealthDB. Há motivos para não usar: (a) bugs; (b) poucos recursos; (c) ausência de suporte comercial; (d) não experimentado (é uma promessa). 
