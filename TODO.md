@@ -1,3 +1,4 @@
+- WiredTiger é uma alternativa para a máquina de armazenamento (engine storage). 
 - Uma extensa compilação de SGBDs encontra-se em http://db-engines.com. 
 - SWOT para o HealthDB. Há motivos para não usar: (a) bugs; (b) poucos recursos; (c) ausência de suporte comercial; (d) não experimentado (é uma promessa). 
 - Flags relevantes para a execução do HealthDB (em desenvolvimento e em produção, principalmente aqueles pertinentes à memória e geração de inline methods).
