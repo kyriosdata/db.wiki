@@ -1,3 +1,4 @@
+- [CockroachDB](https://github.com/cockroachdb/cockroach)
 - Qual a unidade mais próxima é uma informação que pode ser obtida do CNES. Também uma oportunidade de trabalho.
 - WiredTiger é uma alternativa para a máquina de armazenamento (engine storage). 
 - Uma extensa compilação de SGBDs encontra-se em http://db-engines.com. 
