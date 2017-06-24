@@ -10,4 +10,5 @@ O HealthDB oferece serviços de armazenamento e consulta de informação em saú
 
 ### Produtos com alguma similaridade...
 - [EHRServer](http://cabolabs.com/en/projects). Fontes disponíveis [aqui](https://github.com/ppazos/cabolabs-ehrserver).
+- [EtherCis](https://github.com/ethercis/ehrservice/tree/remote-github/ehrdao)
  
