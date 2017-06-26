@@ -1,6 +1,6 @@
 ### Se o HealthDB é a solução, qual é o problema?
 
-> _Armazenar informação em saúde definida por meio de [arquétipos](https://github.com/kyriosdata/db/wiki/Arqu%C3%A9tipo)._
+> _Armazenar e recuperar informação em saúde definida por meio de [arquétipos](https://github.com/kyriosdata/db/wiki/Arqu%C3%A9tipo)._
 
 Arquétipo é um instrumento formal para definição de informação em saúde. Essa definição é realizada na perspectiva semântica de profissionais da saúde. Um arquétipo, portanto, não diz como as informações devem ser armazenadas. Um arquétipo não é um esquema de dados. Um arquétipo é uma proposta no escopo da troca de informação em saúde e não para armazenar informação em saúde.
 
