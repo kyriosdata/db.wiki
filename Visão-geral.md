@@ -3,7 +3,13 @@
 > * Desenvolver um estudo de caso.
 
 ##### Definir o HealthDB
-O contrato bem-definido entre o HealthDB e o mundo exterior, por meio das linguagens ADL e AQL, caracteriza com precisão a interação do HealthDB com seus clientes. Esse contrato visa eliminar um [problema](https://github.com/kyriosdata/db/wiki/Problema), e tal perspectiva funcional precisa ser complementada com exigências de qualidade (requisitos "não funcionais"), resultando na especificação de [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos), alguns obtidos por meio de iniciativas de inovação.
+O contrato bem-definido entre o HealthDB e o mundo exterior (ou clientes) é caracterizado com precisão por duas linguagens: [ADL](http://openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) e [AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html). 
+
+A ADL é uma linguagem empregada para definir formalmente informação em saúde. Quando se usa a ADL, o escopo da informação em saúde é um conceito em saúde, por exemplo, pressão arterial, e o resultado do registro das informações pertinentes à pressão arterial é um arquétipo. A AQL é a linguagem empregada para realizar operações de consulta sobre informações em saúde registradas por meio de arquétipos, ou seja, por meio da ADL.   
+
+O HealthDB oferece serviço para definição de informações em saúde por meio de arquétipos (registrados na linguagem ADL), registro de informação em saúde em conformidade com arquétipos e, consulta das informações registradas por meio da linguagem de consulta AQL. 
+
+Esse contrato visa eliminar um [problema](https://github.com/kyriosdata/db/wiki/Problema), e tal perspectiva funcional precisa ser complementada com exigências de qualidade (requisitos "não funcionais"), resultando na especificação de [requisitos](https://github.com/kyriosdata/db/wiki/Requisitos), alguns obtidos por meio de iniciativas de inovação.
 
 ##### Desenvolver o HealthDB
 Inclui a realização de experimentos ([pesquisa](https://github.com/kyriosdata/db/wiki/Pesquisa)) e de desenvolvimento de software. O desenvolvimento está organizado em função da [arquitetura](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB) de software e, em particular, as unidades de implementação estão agrupadas em camadas (_layers_).
