@@ -6,7 +6,7 @@ Arquétipo é um instrumento formal para definição de informação em saúde. 
 
 Se arquétipos devem ser considerados por um Sistema de Informação em Saúde (SIS), então eles são analisados manualmente e as estruturas necessárias para implementá-los são realizadas de forma não automática. Isso inclui a definição de como dados correspondentes serão armazenados e posteriormente recuperados. Naturalmente, esse processo precisa ser repetido para cada arquétipo. 
 
-O HealthDB oferece serviços de armazenamento e consulta de informação em saúde definidas por meio de arquétipos. Quando um SIS faz uso do HealthDB, cabe a tal SGBD, de forma automática, armazenar os dados para o arquétipo identificado e, adicionalmente, realizar as consultas fornecidas por meio de consultas AQL. Nesse caso, os detalhes de implementação são ocultados do SIS. 
+O HealthDB oferece serviços de armazenamento e consulta de informação em saúde definidas por meio de arquétipos. Quando um SIS faz uso do HealthDB, cabe a tal sistema, de forma transparente, armazenar os dados em conformidade com um dado arquétipo e, adicionalmente, interpretar e executar uma consulta dinâmica recebida em conformidade com a AQL. Nesse caso, os detalhes de implementação são ocultados do SIS. 
 
 ### Produtos com alguma similaridade...
 - [EHRServer](http://cabolabs.com/en/projects). Fontes disponíveis [aqui](https://github.com/ppazos/cabolabs-ehrserver).
