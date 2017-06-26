@@ -3,7 +3,7 @@
 > * Desenvolver um estudo de caso.
 
 ##### Definir o HealthDB
-O contrato bem-definido entre o HealthDB e o mundo exterior (ou clientes) é caracterizado com precisão por duas linguagens: [ADL](http://openehr.org/releases/AM/latest/docs/ADL2/ADL2.html) e [AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html). 
+O contrato bem-definido entre o HealthDB e o mundo exterior (ou clientes) é caracterizado com precisão por duas linguagens: _Archetype Definition Language_ ([ADL](http://openehr.org/releases/AM/latest/docs/ADL2/ADL2.html)) e _Archetype Query Language_ ([AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html)). 
 
 A ADL é uma linguagem empregada para definir formalmente informação em saúde. Quando se usa a ADL, o escopo da informação em saúde é um conceito em saúde, por exemplo, pressão arterial, e o resultado do registro das informações pertinentes à pressão arterial é um arquétipo. A AQL é a linguagem empregada para realizar operações de consulta sobre informações em saúde registradas por meio de arquétipos, ou seja, por meio da ADL.   
 
