@@ -13,7 +13,7 @@ A _Domain layer_ compreende um controlador de trabalho (_Work Controller_) respo
 - [Palavras-chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). Módulo que produz, a partir de um conjunto de palavras-chave, uma consulta AQL correspondente. 
 - [AQL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
 _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes. 
-- Execution Plan Generator ([DQG](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG))). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema (metadados) em consulta que pode ser executada pela _storage engine_.
+- [Execution Plan Generator](https://github.com/kyriosdata/db/wiki/Data-Query-Generator-(DQG)). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema (metadados) em consulta que pode ser executada pela _storage engine_.
 
 
 ### Subsistema Storage Engine
