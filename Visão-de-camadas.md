@@ -4,4 +4,10 @@ O software do HealthDB está logicamente organizado em camadas, conforme a figur
 
 A [Client Layer](https://github.com/kyriosdata/db/wiki/Client-layer) é a camada de aplicativos clientes do HealthDB e da implementação da comunicação entre um cliente e o HealthDB. 
 
-A [Application Layer](https://github.com/kyriosdata/db/wiki/Application-layer) reúne os módulos que implementam a recepção das requisições recebidas dos clientes, as encaminha para execução e gerencia sessões, além de fazer acesso a serviços externos. A [Domain Layer](https://github.com/kyriosdata/db/wiki/Domain-layer) implementa os conceitos principais como o de arquétipos, consultas AQL e outros, sem fazer acesso a nenhum módulo externo. A [Storage Layer](https://github.com/kyriosdata/db/wiki/Storage-layer) realiza operações sobre os dados como o armazenamento e a recuperação. A [Infrastructur Layer](https://github.com/kyriosdata/db/wiki/Infrastructure-layer) reúne módulos cujas funções compartilhadas por duas ou mais camadas. 
+A [Application Layer](https://github.com/kyriosdata/db/wiki/Application-layer) reúne os módulos que implementam a recepção das requisições recebidas dos clientes, as encaminha para execução, gerencia sessões e interage com serviços externos. Apenas software que faz parte dessa camada pode receber requisições externas e enviar requisições para serviços externos ao HealthDB. 
+
+A [Domain Layer](https://github.com/kyriosdata/db/wiki/Domain-layer) implementa os conceitos principais como o de arquétipos, consultas AQL e outros, sem fazer acesso a nenhum módulo externo. Essa camada reúne todo o software que implementa o "negócio" do HealthDB. Toda a semântica de qualquer operação realizada pelo HealthDB é realizada por essa camada. 
+
+A [Storage Layer](https://github.com/kyriosdata/db/wiki/Storage-layer) realiza operações de armazenamento e recuperação de dados. 
+
+A [Infrastructur Layer](https://github.com/kyriosdata/db/wiki/Infrastructure-layer) reúne módulos cujas funções compartilhadas por duas ou mais camadas. 
