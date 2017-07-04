@@ -9,8 +9,6 @@ Os componentes do HealthDB podem ser executados, todos eles, em um único nó (c
 
 ![image](https://user-images.githubusercontent.com/1735792/27832582-8e2c955c-60a5-11e7-9e98-6274692a5d33.png)
 
-![image](https://user-images.githubusercontent.com/1735792/27832540-6393f18c-60a5-11e7-8174-a924ccbedd45.png)
-
 ***
  
 ### Links relevantes
