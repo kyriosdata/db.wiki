@@ -7,6 +7,8 @@ A arquitetura do HealthDB está organizada em visões:
 ### Visão de _tiers_
 Os componentes do HealthDB podem ser executados, todos eles, em um único nó (computador), ou distribuídos em várias _tiers_: (a) _client tier_; (b) _server tier_ e (c) _back end tier_, conforme ilustrado abaixo. Observe que os componentes em execução em cada uma das _tiers_ são omitidos nessa figura.
 
+![image](https://user-images.githubusercontent.com/1735792/27832582-8e2c955c-60a5-11e7-9e98-6274692a5d33.png)
+
 ![image](https://user-images.githubusercontent.com/1735792/27832540-6393f18c-60a5-11e7-8174-a924ccbedd45.png)
 
 ***
