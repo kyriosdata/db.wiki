@@ -5,7 +5,7 @@ A arquitetura do HealthDB está organizada em visões:
 ***
 
 ### Visão de _tiers_
-Espera-se que o HealthDB possa ser utilizado em qualquer um dos cenários exibidos na figura abaixo. Um Sistema de Informação em Saúde (SIS) executado em um notebook ilustra o primeiro dos cenários. No segundo cenário é contemplado o uso por vários usuários, cada um deles executando sua própria instância do SIS, em seu próprio computador, cada instância com acesso ao HealthDB em execução na _Server Tier_. Em um cenário que possui demanda maior, a _Business Tier_ recebe e executa requisições sobre dados armazenados na _Data Tier_. 
+Espera-se que o HealthDB possa ser utilizado em qualquer um dos cenários exibidos na figura abaixo. Um Sistema de Informação em Saúde (SIS) executado em um notebook ilustra o primeiro dos cenários. No segundo cenário é contemplado o uso por vários usuários, cada um deles executando possivelmente sua própria instância do SIS, em seu próprio computador, com acesso ao HealthDB em execução na _Server Tier_. Nesse caso, o HealthDB em execução na _Server Tier_ atende múltiplas requisições, possivelmente simultâneas, oriundas de uma ou mais instâncias de um ou mais sistemas de informação em saúde.  Por fim, o terceiro cenário visa contemplar a possibilidade dos dados serem armazenados na _Data Tier_, distinta da _Business Tier_. Nesse caso um serviço de armazenamento distribuído pode ser utilizado para o armazenamento na _Data Tier_, possivelmente contemplando escalabilidade horizontal do volume dos dados.
 
 ![image](https://user-images.githubusercontent.com/1735792/27832582-8e2c955c-60a5-11e7-9e98-6274692a5d33.png)
 
