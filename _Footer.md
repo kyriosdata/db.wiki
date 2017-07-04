@@ -1,1 +1,0 @@
-[Domínio](https://github.com/kyriosdata/db/wiki/Domain-layer)
