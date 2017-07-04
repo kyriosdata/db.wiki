@@ -17,4 +17,4 @@ _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes.
 
 
 ### Subsistema Storage Engine
-- [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC)). Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manager_ requisições. No sentido inverso, o conector faz uso de um conversor dos dados produzidos pela execução do _storage engine_ no formato empregado internamente pelo HealthDB.
+- [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language). Conexão com a _storage engine_ usada. Esse é o componente que, de fato, repassa para o _storage manager_ requisições. No sentido inverso, o conector faz uso de um conversor dos dados produzidos pela execução do _storage engine_ no formato empregado internamente pelo HealthDB.
