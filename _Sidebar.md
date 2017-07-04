@@ -4,6 +4,11 @@
 - [Problema](https://github.com/kyriosdata/db/wiki/Problema)
 - [ConOps](https://github.com/kyriosdata/db/blob/master/ConOps.md)
 
+
+***
+
+- [Arquitetura do HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
+
 ***
 
 - [Requisitos](https://github.com/kyriosdata/db/wiki/Requisitos)
@@ -13,7 +18,3 @@
 - [SISB](https://github.com/kyriosdata/sisb)
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
-
-***
-
-- [Arquitetura do HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
