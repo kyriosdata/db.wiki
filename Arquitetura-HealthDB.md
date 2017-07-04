@@ -3,13 +3,6 @@ A arquitetura do HealthDB está organizada em visões:
 - [Visão de _tiers_](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB#vis%C3%A3o-de-tiers)
 
 ***
-
-### Visão de _tiers_
-Espera-se que o HealthDB possa ser utilizado em qualquer um dos cenários exibidos na figura abaixo. Um Sistema de Informação em Saúde (SIS) executado em um notebook ilustra o primeiro dos cenários. No segundo cenário é contemplado o uso por vários usuários, cada um deles executando possivelmente sua própria instância do SIS, em seu próprio computador, com acesso ao HealthDB em execução na _Server Tier_. Nesse caso, o HealthDB em execução na _Server Tier_ atende múltiplas requisições, possivelmente simultâneas, oriundas de uma ou mais instâncias de um ou mais sistemas de informação em saúde.  Por fim, o terceiro cenário visa contemplar a possibilidade dos dados serem armazenados na _Data Tier_, distinta da _Business Tier_. Nesse caso um serviço de armazenamento distribuído pode ser utilizado para o armazenamento na _Data Tier_, possivelmente contemplando escalabilidade horizontal do volume dos dados.
-
-![image](https://user-images.githubusercontent.com/1735792/27832582-8e2c955c-60a5-11e7-9e98-6274692a5d33.png)
-
-***
  
 ### Links relevantes
 - [Architectural flaws](https://dzone.com/articles/architectural-flaws-the-enemy-of-software-security?edition=286954&utm_source=Spotlight&utm_medium=email&utm_campaign=security%202017-03-31)
