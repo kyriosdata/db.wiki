@@ -10,4 +10,3 @@ O presente projeto tem como propósito estabelecer a gerência e o desenvolvimen
 - Identificação e documentação de requisitos derivados do Manual de Certificação da SBIS ([aqui](http://www.sbis.org.br/certificacao/Manual_Certificacao_SBIS-CFM_2016_v4-2.pdf)).
 - Especificação dos requisitos do HealthDB.
 
-## Requisitos preliminares
