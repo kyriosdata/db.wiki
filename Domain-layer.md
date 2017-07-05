@@ -17,5 +17,5 @@ _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes.
 [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language).
 
 ### Subsistema Storage Engine
-- [Storage Engine Interface](). Define os serviços a serem oferecidos por qualquer implementação da [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language).
+- [Storage Engine Interface](https://github.com/kyriosdata/db/wiki/Storage-Engine-Interface). Define os serviços a serem oferecidos por qualquer implementação da [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language).
 - [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language). Linguagem que especifica os serviços ou funções exigidos para o armazenamento e consulta a dados baseados em arquétipos. 
