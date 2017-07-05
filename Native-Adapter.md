@@ -1,5 +1,5 @@
 #### Contexto
-O HealthDB mantém informações ao longo do tempo, em boa parte dele é demandado a atender inúmeras consultas concorrentemente.  Em consequência, há pressão significativa sobre o desempenho da _storage engine_ empregada. 
+O HealthDB mantém informações em saúde baseadas em arquétipos. O armazenamento dos dados correspondentes pode se basear em solução SQL ([SQL Adapter](https://github.com/kyriosdata/db/wiki/SQL-Adapter)), NoSQL ([NoSQL Adapter](https://github.com/kyriosdata/db/wiki/NoSQL-Adapter)) ou uma proposta inteiramente concebida para as necessidades específicas de tal armazenamento, aqui denominada de implementação nativa. 
 
 #### Objetivo 
 Definir e implementar (possivelmente apenas reutilização) da _storage engine_ do HealthDB.
