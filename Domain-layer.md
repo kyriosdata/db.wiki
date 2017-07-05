@@ -11,7 +11,7 @@ A _Domain layer_ compreende um controlador de trabalho (_Work Controller_) respo
 - [Constraint Checker](https://github.com/kyriosdata/db/wiki/Constraint-Checker). Verifica a conformidade de dados com o arquétipo em questão.
 - [Metadata Manager](https://github.com/kyriosdata/db/wiki/Metadata). Oferece serviços para persistência de informações sobre dados. 
 - [Keyword processor](https://github.com/kyriosdata/db/wiki/Palavras-chave). Módulo que produz, a partir de um conjunto de palavras-chave, uma consulta AQL correspondente. 
-- [AQL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
+- [AQL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta em AQL, denominada BAQL (Binary AQL).
 _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes. 
 - [Execution Plan Generator](https://github.com/kyriosdata/db/wiki/Execution-Plan-Generator). Responsável por converter a representação interna de uma consulta, em conformidade com a representação interna do esquema (metadados) em sentenças na 
 [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language).
