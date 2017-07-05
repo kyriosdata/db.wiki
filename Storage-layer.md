@@ -12,5 +12,4 @@ A Storage Layer é a camada que implementa a [Storage Engine Interface](https://
 - [Codec](https://github.com/kyriosdata/db/wiki/Codec)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes-(big-data))
-- [Storage Engine Connector](https://github.com/kyriosdata/db/wiki/Storage-Engine-Connector-(SEC))
 
