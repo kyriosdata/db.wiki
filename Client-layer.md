@@ -10,6 +10,7 @@ Ainda convém ressaltar que a implementação da HealthDB API pode ser realizada
 - Client [Console](https://github.com/kyriosdata/db/wiki/Cliente-(console))
 - Client [GUI](https://github.com/kyriosdata/db/wiki/Cliente-(gui))
 - [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API)
+- [HealthDB Driver Java](https://github.com/kyriosdata/db/wiki/HealthDB-Driver-Java)
 
 
 ### Outros módulos
