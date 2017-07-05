@@ -6,7 +6,7 @@ A _Domain layer_ compreende um controlador de trabalho (_Work Controller_) respo
 
 ![hdb-layer-domain-languages](https://cloud.githubusercontent.com/assets/1735792/24056954/54c59f88-0b24-11e7-91a6-8f71ba6be456.png)
 
-- [ADL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
+- [ADL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente (Binary ADL).
 - [Schema Generator](https://github.com/kyriosdata/db/wiki/Schema-Generator). Módulo que recebe a representação interna de um arquétipo (Binary ADL) produzida pelo compilador de ADL e produz um esquema (modelo físico) para o armazenamento de dados baseados no arquétipo.
 - [Constraint Checker](https://github.com/kyriosdata/db/wiki/Constraint-Checker). Verifica a conformidade de dados com o arquétipo em questão.
 - [Metadata Manager](https://github.com/kyriosdata/db/wiki/Metadata). Oferece serviços para persistência de informações sobre dados. 
