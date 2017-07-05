@@ -6,4 +6,5 @@ Definir e implementar (possivelmente apenas reutilização) da _storage engine_ 
 
 #### Links relevantes
 
+- [Codec](https://github.com/kyriosdata/db/wiki/Codec)
 - [Shore-MT](https://sites.google.com/site/shoremt/)
