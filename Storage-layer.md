@@ -9,7 +9,6 @@ A Storage Layer é a camada que implementa a [Storage Engine Interface](https://
 - [NoSQL Adapter](https://github.com/kyriosdata/db/wiki/NoSQL-Adapter). Implementa adaptador para um SGBD NoSQL. Um SGBD NoSQL é externo (ator) ao HealthDB. Deve existir um adaptador específico para cada SGBD empregado.
 
 ### Questões pertinentes
-- [Codec](https://github.com/kyriosdata/db/wiki/Codec)
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes-(big-data))
 
