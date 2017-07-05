@@ -5,5 +5,5 @@ O HealthDB armazena informações em saúde e, para tal, precisa também manter 
 Definir e implementar o _Metadata Manager_. 
 
 #### Requisitos
-- Administrar arquétipos. 
+- Administrar arquétipos registrados em BADL (Binary ADL). 
 - Manter _prepared statements_ acerca de consultas AQL.
