@@ -2,8 +2,6 @@ A _Domain layer_ compreende um controlador de trabalho (_Work Controller_) respo
 
 ![hdb-layer-domain-subsystems](https://cloud.githubusercontent.com/assets/1735792/24054171/0ef07b72-0b1a-11e7-9c2c-76154c5afbd3.png)
 
-![hdb-layer-domain-storage](https://user-images.githubusercontent.com/1735792/27880011-e9fec16c-6199-11e7-9307-7bdbbefc3fec.png)
-
 ### Subsistema Languages
 
 ![hdb-layer-domain-languages](https://cloud.githubusercontent.com/assets/1735792/24056954/54c59f88-0b24-11e7-91a6-8f71ba6be456.png)
@@ -19,5 +17,8 @@ _storage engine_ a ser utilizada pelo HealthDB e (b) metadados correspondentes.
 [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language).
 
 ### Subsistema Storage Engine
+
+![hdb-layer-domain-storage](https://user-images.githubusercontent.com/1735792/27880011-e9fec16c-6199-11e7-9307-7bdbbefc3fec.png)
+
 - [Storage Engine Interface](https://github.com/kyriosdata/db/wiki/Storage-Engine-Interface). Define os serviços a serem oferecidos por qualquer implementação da [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language).
 - [Storage Engine Language](https://github.com/kyriosdata/db/wiki/Storage-Engine-Language). Linguagem que especifica os serviços ou funções exigidos para o armazenamento e consulta a dados baseados em arquétipos. 
