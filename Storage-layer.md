@@ -1,3 +1,4 @@
+A Storage Layer é a camada que implementa a [Storage Engine Interface](https://github.com/kyriosdata/db/wiki/Storage-Engine-Interface)
 
 ![hdb-layer-storage](https://cloud.githubusercontent.com/assets/1735792/24068111/7ddacaa6-0b65-11e7-8afe-10c72ab792bb.png)
 
