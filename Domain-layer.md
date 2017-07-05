@@ -8,7 +8,7 @@ A _Domain layer_ compreende um controlador de trabalho (_Work Controller_) respo
 
 - [ADL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-ADL). Responsável por receber um arquétipo descrito em ADL e produzir a representação interna correspondente.
 - [Schema Generator](https://github.com/kyriosdata/db/wiki/Schema-Generator). Módulo que recebe a representação interna de um arquétipo (Binary ADL) produzida pelo compilador de ADL e produz um esquema (modelo físico) para o armazenamento de dados baseados no arquétipo.
-- Constraint Checker. Dados baseados em arquétipos devem satisfazer as restrições estabelecidas no arquétipos em questão. 
+- [Constraint Checker](https://github.com/kyriosdata/db/wiki/Constraint-Checker). Verifica a conformidade de dados com o arquétipo em questão.
 - [Metadata Manager](https://github.com/kyriosdata/db/wiki/Metadata). Oferece serviços para persistência de informações sobre dados. 
 - [Palavras-chave](https://github.com/kyriosdata/db/wiki/Palavras-chave). Módulo que produz, a partir de um conjunto de palavras-chave, uma consulta AQL correspondente. 
 - [AQL Compiler](https://github.com/kyriosdata/db/wiki/Compilador-AQL). Responsável por produzir a representação interna correspondente a uma consulta.
