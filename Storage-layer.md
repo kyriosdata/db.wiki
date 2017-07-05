@@ -4,7 +4,6 @@ A Storage Layer é a camada que implementa a [Storage Engine Interface](https://
 
 ### Módulos
 
-- [Adapter](https://github.com/kyriosdata/db/wiki/Adaptador). Reúne serviços que permitem "isolar" uma implementação específica dos serviços de armazenamento da camada de dados.
 - [Native Adapter](https://github.com/kyriosdata/db/wiki/Native-Adapter). Implementação personalizada de um Adapter para contemplar apenas os requisitos do HealthDB. Esse adaptador não faz uso de serviço oferecido por elemento externo (ator), ao contrário do SQL Adapter e do NoSQL Adapter.
 - [SQL Adapter](https://github.com/kyriosdata/db/wiki/SQL-Adapter). Implementa adaptador para um SGBD relacional. Um SGBD SQL é externo (ator) ao HealthDB. Deve existir um adaptador específico para cada SGBD relacional empregado.
 - [NoSQL Adapter](https://github.com/kyriosdata/db/wiki/NoSQL-Adapter). Implementa adaptador para um SGBD NoSQL. Um SGBD NoSQL é externo (ator) ao HealthDB. Deve existir um adaptador específico para cada SGBD empregado.
