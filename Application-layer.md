@@ -6,7 +6,7 @@ A _Application Layer_ reúne os módulos que implementam a recepção das requis
 - Auditor. Responsável pela execução de atividades de auditoria (por exemplo, produção de relatórios).
 - _Session Manager_. Responsável por manter o estado da conexão de um cliente com o HealthDB.  
 - [CDS](https://github.com/kyriosdata/db/wiki/CDS)
-- [Autenticação e Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2)).
+- [Autenticação e Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2)). Responsável por assegurar o devido acesso aos dados mantidos pelo HealthDB.
 - _Use Case Manager_. O HealthDB apresenta aos clientes alguns casos de uso: importar, exportar dados, acréscimo de arquétipo e, talvez o mais comum, consulta AQL. 
 - [_Work Manager_](https://github.com/kyriosdata/db/wiki/Work-Manager). Decide se o processamento de uma requisição deve ser iniciada imediatamente ou aguardar até que recursos considerados necessários estejam disponíveis para serem alocados à requisição. Adicionalmente, estabelece a ligação entre _worker thread_ usada para tratar a requisição (lógico) e a correspondente implementação (física) usando _threads_ em Java, _lightweight thread_, um processo ou outro mecanismo, inclusive o uso de _pool_ desses recursos físicos.
 - [Barramento SUS](https://github.com/kyriosdata/db/wiki/Barramento-SUS)
