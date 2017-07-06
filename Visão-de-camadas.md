@@ -10,4 +10,4 @@ A [Domain Layer](https://github.com/kyriosdata/db/wiki/Domain-layer) implementa 
 
 A [Storage Layer](https://github.com/kyriosdata/db/wiki/Storage-layer) realiza operações de armazenamento e recuperação de dados. 
 
-A [Infrastructur Layer](https://github.com/kyriosdata/db/wiki/Infrastructure-layer) reúne módulos cujas funções compartilhadas por duas ou mais camadas. 
+A [Infrastructure Layer](https://github.com/kyriosdata/db/wiki/Infrastructure-layer) reúne módulos cujas funções compartilhadas por duas ou mais camadas. 
