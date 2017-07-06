@@ -13,6 +13,7 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
   - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
   - adicionar arquétipo
   - executar consulta AQL
+  - localizar paciente/profissional/equipamento 
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI). Mantem informações demográficas sobre os pacientes, informações sobre os profissionais de saúde e sobre recursos (equipamentos) disponíveis. 
 
 ### Outras funcionalidades
