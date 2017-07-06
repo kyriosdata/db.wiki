@@ -1,8 +1,8 @@
 ### Descrição
-O HealthDB deverá oferecer seus serviços em cenários onde sistemas legados já estão em uso. Nesses casos, faz-se necessário oferecer mecanismos para "conversão" dos dados baseados em arquétipos usando os formatos empregados por tais sistemas para o formato definido para o HealthDB (healthcodec). 
+O HealthDB faz uso do formato HealthCodec para representar informação em saúde. O HealthCodec é usado internamente entre os componentes do HealthDB e para a comunicação com clientes. O consumo dessas informações, por outro lado, pode demandar a conversão do HealthCodec para JSON, XML ou outro. Convém observar que os clientes também podem empregar JSON ou XML para comunicar informação em saúde para o HealthDB. 
 
 ### Objetivo
-O objetivo do presente projeto é definir um modelo genérico para criação de _drivers_ que realizam a conversão entre formatos "proprietários" e aquele empregado pelo HealthDB (healthcodec), seguida da implementação para alguns casos previamente conhecidos, a saber, JSON e XML para o healthcode e vice-versa.
+Definir projeto para criação de _drivers_ que realizam a conversão entre o HealthCodec e outros formatos, em ambos os sentidos. Adicionalmente faz parte a implementação de pelo menos três drivers que realizam a conversão envolvendo JSON, XML e a implementação de referência do openEHR (Java).
 
 ### Entregáveis
 - Arquitetura (design) que possibilita a criação de "plugins" (conversores) para formatos desconhecidos previamente.
