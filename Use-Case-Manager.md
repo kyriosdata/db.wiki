@@ -9,3 +9,6 @@ O HealthDB oferece serviços cuja execução é gerenciada.
 - adicionar arquétipo
 - executar consulta AQL
 - localizar paciente/profissional/equipamento 
+
+### Links relevantes
+- [EHR REST API openEHR](http://openehr.org/releases/ITS/latest/ehr_restapi.html) ilustra funções que deveriam estar disponíveis. 
