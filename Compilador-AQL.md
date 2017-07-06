@@ -30,3 +30,4 @@ O presente projeto visa definir o formato BAQL (_Binary AQL_) e a construção d
 
 #### Outros usos da sigla AQL
 - [Annotation Query Language](https://www.ibm.com/support/knowledgecenter/en/SSPT3X_4.2.0/com.ibm.swg.im.infosphere.biginsights.aqlref.doc/doc/aql-overview.html)
+- [Arango Query Language](https://github.com/mbj/aql)
