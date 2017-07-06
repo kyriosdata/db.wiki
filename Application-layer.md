@@ -7,13 +7,7 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
 
 ### Módulos
 - [Autenticação e Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2)). Responsável por assegurar o devido acesso aos dados mantidos pelo HealthDB.
-- _Use Case Manager_. O HealthDB apresenta aos clientes alguns casos de uso: 
-  - importar/exportar dados
-  - adicionar informação em RES
-  - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
-  - adicionar arquétipo
-  - executar consulta AQL
-  - localizar paciente/profissional/equipamento 
+- [Use Case Manager](https://github.com/kyriosdata/db/wiki/Use-Case-Manager). Gerencia os serviços oferecidos pelo HealthDB.
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI). Mantem informações demográficas sobre os pacientes, informações sobre os profissionais de saúde e sobre recursos (equipamentos) disponíveis. 
 
 ### Outras funcionalidades
