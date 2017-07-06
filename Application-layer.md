@@ -11,8 +11,9 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
 - [CDS](https://github.com/kyriosdata/db/wiki/CDS). Encapsula serviços básicos de apoio à decisão clínica.
 - [Autenticação e Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2)). Responsável por assegurar o devido acesso aos dados mantidos pelo HealthDB.
 - _Use Case Manager_. O HealthDB apresenta aos clientes alguns casos de uso: 
-  - importar dados
-  - exportar dados
+  - importar/exportar dados
+  - adicionar informação em RES
+  - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
   - adicionar arquétipo
   - executar consulta AQL
 - [_Work Manager_](https://github.com/kyriosdata/db/wiki/Work-Manager). Decide se o processamento de uma requisição deve ser iniciada imediatamente ou aguardar até que recursos considerados necessários estejam disponíveis para serem alocados à requisição. Adicionalmente, estabelece a ligação entre _worker thread_ usada para tratar a requisição (lógico) e a correspondente implementação (física) usando _threads_ em Java, _lightweight thread_, um processo ou outro mecanismo, inclusive o uso de _pool_ desses recursos físicos.
