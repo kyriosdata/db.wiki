@@ -13,6 +13,9 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
   - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
   - adicionar arquétipo
   - executar consulta AQL
+
+### Outras funcionalidades
+Funcionalidades abaixo estão em estudo, se fazem parte do escopo ou não:
 - Auditor. Responsável pela execução de atividades de auditoria (por exemplo, produção de relatórios).
 - _Session Manager_. Responsável por manter o estado da conexão de um cliente com o HealthDB.  
 - [CDS](https://github.com/kyriosdata/db/wiki/CDS). Encapsula serviços básicos de apoio à decisão clínica.
