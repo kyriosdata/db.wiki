@@ -13,6 +13,7 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
   - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
   - adicionar arquétipo
   - executar consulta AQL
+- [Conversores](https://github.com/kyriosdata/db/wiki/Conversores). Assegura representação do formato empregado pelo HealthDB em XML, JSON e outros, e vice-versa.
 
 ### Outras funcionalidades
 Funcionalidades abaixo estão em estudo, se fazem parte do escopo ou não:
@@ -23,5 +24,4 @@ Funcionalidades abaixo estão em estudo, se fazem parte do escopo ou não:
 - [Barramento SUS](https://github.com/kyriosdata/db/wiki/Barramento-SUS). Serviços de interesse de um SIS.
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
 - External Service. Conexão com serviços externos utilizados pelo HealthDB, por exemplo, CNS, CNES e outros. 
-- [Conversores](https://github.com/kyriosdata/db/wiki/Conversores). Assegura representação do formato empregado pelo HealthDB em XML, JSON e outros, e vice-versa.
 
