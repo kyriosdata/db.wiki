@@ -6,9 +6,6 @@ A _Application Layer_ reúne os módulos que implementam a recepção das requis
 A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida corrente, a ser investigada é: (a) criar uma máquina virtual para o HealthDB, com sua linguagem que encapsula tudo o que de básico o HealthDB faz e oferecer essa linguagem para a criação de plugins? (b) Simplesmente registrar plugins e avisá-los de eventos relevantes em uma proposta publish-subscribe? (c) Plugins funcionariam como listeners como na arquitetura de Servlets o que admitiria alterar o fluxo das operações do HealthDB?
 
 ### Módulos
-- Auditor. Responsável pela execução de atividades de auditoria (por exemplo, produção de relatórios).
-- _Session Manager_. Responsável por manter o estado da conexão de um cliente com o HealthDB.  
-- [CDS](https://github.com/kyriosdata/db/wiki/CDS). Encapsula serviços básicos de apoio à decisão clínica.
 - [Autenticação e Autorização](https://github.com/kyriosdata/db/wiki/Autentica%C3%A7%C3%A3o-e-Autoriza%C3%A7%C3%A3o-(A2)). Responsável por assegurar o devido acesso aos dados mantidos pelo HealthDB.
 - _Use Case Manager_. O HealthDB apresenta aos clientes alguns casos de uso: 
   - importar/exportar dados
@@ -16,6 +13,9 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
   - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
   - adicionar arquétipo
   - executar consulta AQL
+- Auditor. Responsável pela execução de atividades de auditoria (por exemplo, produção de relatórios).
+- _Session Manager_. Responsável por manter o estado da conexão de um cliente com o HealthDB.  
+- [CDS](https://github.com/kyriosdata/db/wiki/CDS). Encapsula serviços básicos de apoio à decisão clínica.
 - [_Work Manager_](https://github.com/kyriosdata/db/wiki/Work-Manager). Decide se o processamento de uma requisição deve ser iniciada imediatamente ou aguardar até que recursos considerados necessários estejam disponíveis para serem alocados à requisição. Adicionalmente, estabelece a ligação entre _worker thread_ usada para tratar a requisição (lógico) e a correspondente implementação (física) usando _threads_ em Java, _lightweight thread_, um processo ou outro mecanismo, inclusive o uso de _pool_ desses recursos físicos.
 - [Barramento SUS](https://github.com/kyriosdata/db/wiki/Barramento-SUS). Serviços de interesse de um SIS.
 - [MPI](https://github.com/kyriosdata/db/wiki/MPI)
