@@ -27,3 +27,6 @@ O presente projeto visa definir o formato BAQL (_Binary AQL_) e a construção d
 - [Antlr](http://www.antlr.org/)
 - [JavaCC](http://javacc.org/)
 - [SableCC](http://www.sablecc.org/)
+
+#### Outros usos da sigla AQL
+- [Annotation Query Language](https://www.ibm.com/support/knowledgecenter/en/SSPT3X_4.2.0/com.ibm.swg.im.infosphere.biginsights.aqlref.doc/doc/aql-overview.html)
