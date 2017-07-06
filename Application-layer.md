@@ -2,6 +2,9 @@ A _Application Layer_ reúne os módulos que implementam a recepção das requis
 
 ![hdb-layer-application](https://cloud.githubusercontent.com/assets/1735792/24043407/32d9e9f8-0af5-11e7-999e-6adb2640301c.png)
 
+### Questão de projeto
+A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida corrente, a ser investigada é: (a) criar uma máquina virtual para o HealthDB, com sua linguagem que encapsula tudo o que de básico o HealthDB faz e oferecer essa linguagem para a criação de plugins? (b) Simplesmente registrar plugins e avisá-los de eventos relevantes em uma proposta publish-subscribe? (c) Plugins funcionariam como listeners como na arquitetura de Servlets o que admitiria alterar o fluxo das operações do HealthDB?
+
 ### Módulos
 - Auditor. Responsável pela execução de atividades de auditoria (por exemplo, produção de relatórios).
 - _Session Manager_. Responsável por manter o estado da conexão de um cliente com o HealthDB.  
