@@ -13,6 +13,7 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
   - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
   - adicionar arquétipo
   - executar consulta AQL
+- [MPI](https://github.com/kyriosdata/db/wiki/MPI). Mantem informações demográficas sobre os pacientes, informações sobre os profissionais de saúde e sobre recursos (equipamentos) disponíveis. 
 
 ### Outras funcionalidades
 Funcionalidades abaixo estão em estudo, se fazem parte do escopo ou não:
@@ -21,6 +22,5 @@ Funcionalidades abaixo estão em estudo, se fazem parte do escopo ou não:
 - [CDS](https://github.com/kyriosdata/db/wiki/CDS). Encapsula serviços básicos de apoio à decisão clínica.
 - [_Work Manager_](https://github.com/kyriosdata/db/wiki/Work-Manager). Decide se o processamento de uma requisição deve ser iniciada imediatamente ou aguardar até que recursos considerados necessários estejam disponíveis para serem alocados à requisição. Adicionalmente, estabelece a ligação entre _worker thread_ usada para tratar a requisição (lógico) e a correspondente implementação (física) usando _threads_ em Java, _lightweight thread_, um processo ou outro mecanismo, inclusive o uso de _pool_ desses recursos físicos.
 - [Barramento SUS](https://github.com/kyriosdata/db/wiki/Barramento-SUS). Serviços de interesse de um SIS.
-- [MPI](https://github.com/kyriosdata/db/wiki/MPI)
 - External Service. Conexão com serviços externos utilizados pelo HealthDB, por exemplo, CNS, CNES e outros. 
 
