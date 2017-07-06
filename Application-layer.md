@@ -13,7 +13,6 @@ A extensibilidade do HealthDB é influenciada pela presente camada. A dúvida co
   - sinaliza ocorrência conforme filtro (por exemplo, acréscimo de determinada CID, operação sobre dados, ...)
   - adicionar arquétipo
   - executar consulta AQL
-- [Conversores](https://github.com/kyriosdata/db/wiki/Conversores). Assegura representação do formato empregado pelo HealthDB em XML, JSON e outros, e vice-versa.
 
 ### Outras funcionalidades
 Funcionalidades abaixo estão em estudo, se fazem parte do escopo ou não:
