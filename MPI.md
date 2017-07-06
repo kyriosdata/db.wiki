@@ -8,4 +8,4 @@ Definir e desenvolver o MPI empregado pelo HealthDB. Observe que o MPI não gere
 - Definição clara do escopo do HealthDB em relação ao MPI, ao CNS e ao CNES. Possivelmente tem impacto na [Arquitetura corporativa](https://github.com/kyriosdata/db/wiki/Arquitetura-corporativa).
 
 ### Requisitos
-- Esclarecer se uma solução como [OpenEMPI](http://www.openempi.org/) deve ser acessada pelo HealthDB via plugin que pode ser substituído por outro que acessa CNS/CNES.
+- Esclarecer se uma solução como [OpenEMPI](http://www.openempi.org/) deve ser empregada completamente ou parcialmente pelo HealthDB.
