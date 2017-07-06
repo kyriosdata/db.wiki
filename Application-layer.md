@@ -1,4 +1,4 @@
-A _Application Layer_ reúne os módulos que implementam a recepção das requisições e o encaminhamento para execução. Essa camada também é responsável pelo acesso a serviços externos.
+A _Application Layer_ reúne os módulos que implementam a recepção das requisições e o encaminhamento para execução. Essa camada também é responsável pelo acesso a serviços externos. Ao contrário das demais camadas, que apresentam um conjunto relativamente estável de funções, essa camada tem como um dos principais requisitos de projeto a extensão. Ou seja, a possibilidade de acréscimo de novas funções, por exemplo, um sistema de apoio à decisão clínica ou detecção de epidemias.
 
 ![hdb-layer-application](https://cloud.githubusercontent.com/assets/1735792/24043407/32d9e9f8-0af5-11e7-999e-6adb2640301c.png)
 
