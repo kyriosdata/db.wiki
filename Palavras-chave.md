@@ -22,5 +22,6 @@ palavras-chave em uma ou mais consultas AQL. Ou seja, um componente que recebe c
 - Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. 
 
 ### Links relevantes
+-[EHR query language (EQL)--a query language for archetype-based health records](https://www.ncbi.nlm.nih.gov/pubmed/17911747)
 - [Implementing High-Level Query Language Interfaces for
 Archetype-Based Electronic Health Records Database](https://pdfs.semanticscholar.org/7a64/8a1b7bb4b47eed55601af914d2f366e7ce21.pdf)
