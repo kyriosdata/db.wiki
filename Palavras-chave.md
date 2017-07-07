@@ -20,3 +20,6 @@ palavras-chave em uma ou mais consultas AQL. Ou seja, um componente que recebe c
 ### Metodologia
 - Ambientação com arquétipos. Centenas de exemplos estão disponíveis no [CKM](http://openehr.org/ckm).
 - Ambientação com o [modelo de referência](https://github.com/openEHR/java-libs) do openEHR. 
+
+### Links relevantes
+- [High-Level Query Language for Archetype](https://pdfs.semanticscholar.org/7a64/8a1b7bb4b47eed55601af914d2f366e7ce21.pdf)
