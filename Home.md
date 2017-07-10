@@ -8,5 +8,5 @@ A partir da [Visão Geral](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-gera
 
 ## Contato
 Há várias oportunidades de orientação de Trabalho de Conclusão de Curso (TCC), iniciação científica ou mestrado. 
-Entre em contato com os professores Fábio Lucena (fabio@inf.ufg.br), João Carlos (jcs@inf.ufg.br) e Leonardo Ribeiro (laribeiro@inf.ufg.br).
+Entre em contato com os professores Fábio Lucena (fabio@inf.ufg.br), João Carlos (jcs@inf.ufg.br), Leonardo Ribeiro (laribeiro@inf.ufg.br) e Plínio de Sá Leitão Júnior (plinio@inf.ufg.br).
 
