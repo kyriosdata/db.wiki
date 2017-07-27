@@ -1,6 +1,6 @@
 #### Módulos
 
-O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Essa API é o único meio de conexão com o HealthDB. Uma possível inspiração para essa API é a proposta [openEHR EHR REST API](http://openehr.org/releases/ITS/latest/ehr_restapi.html). Uma implementação dessa API é a [HealthDB Driver Java](HealthDB Driver Java) 
+O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Essa API é o único meio de conexão com o HealthDB. Uma possível inspiração para essa API é a proposta [openEHR EHR REST API](http://openehr.org/releases/ITS/latest/ehr_restapi.html). Uma implementação dessa API é a [HealthDB Driver Java](HealthDB-Driver-Java).
 
 Conforme ilustrado no diagrama abaixo, um Cliente (Java) faz uso da interface _HealthDB API_ (versão Java), independente da implementação _HealthDB API Client_ (versão Java). O diagrama ainda inclui os principais instrumentos empregados pelo Cliente para interação com o HealthDB, _Work_ e _ResultSet_, respectivamente, a classe que representa um trabalho a ser requisitado ao HealthDB e a resposta recebida para a requisição.
 
