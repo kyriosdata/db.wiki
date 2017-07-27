@@ -2,6 +2,7 @@
 O HealthDB depende de processos e ferramentas, dentre outros, que precisam estar disponíveis e acessíveis à equipe executora do projeto. O presente documento registra decisões e questões relevantes à infraestrutura para execução do projeto HealthDB.
 
 ### Módulos
+- Controle de versões (Github)
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
 - [Radar tecnológico](https://github.com/kyriosdata/db/wiki/Radar-tecnol%C3%B3gico)
 
