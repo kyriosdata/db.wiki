@@ -1,5 +1,5 @@
 ### Contexto
-O HealthDB depende de processos e ferramentas, dentre outros. A infraestrutura refere-se a toda ação necessária para colocar à disposição da equipe executora tanto os processos quanto as ferramentas.
+O HealthDB depende de processos e ferramentas, dentre outros, que precisam estar disponíveis e acessíveis à equipe executora do projeto. O presente documento registra decisões e questões relevantes à infraestrutura para execução do projeto HealthDB.
 
 ### Módulos
 - [Entrega contínua](https://github.com/kyriosdata/db/wiki/Entrega-cont%C3%ADnua)
