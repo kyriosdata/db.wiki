@@ -10,7 +10,7 @@
 - [Arquitetura do HealthDB](https://github.com/kyriosdata/db/wiki/Arquitetura-HealthDB)
 
 ***
-
+Suporte
 - [Requisitos](https://github.com/kyriosdata/db/wiki/Requisitos)
 - [Pesquisa](https://github.com/kyriosdata/db/wiki/Pesquisa)
 - [Gerenciamento](https://github.com/kyriosdata/db/wiki/Gerenciamento)
@@ -18,3 +18,4 @@
 - [SISB](https://github.com/kyriosdata/sisb)
 - [Qualidade & Teste](https://github.com/kyriosdata/db/wiki/Qualidade-&-Teste)
 - [Infraestrutura](https://github.com/kyriosdata/db/wiki/Infraestrutura)
+- [Instalador](Instalador)
