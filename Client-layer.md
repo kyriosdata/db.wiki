@@ -18,7 +18,6 @@ Ainda convém ressaltar que a implementação da HealthDB API pode ser realizada
 - [Verificador](Verificador)
 - [Ember vs Electron](https://github.com/kyriosdata/db/wiki/Ember-vs-Electron)
 - [Gerenciador](https://github.com/kyriosdata/db/wiki/Gerenciador) para iniciar/parar o HealthDB.
-- [Instalador](https://github.com/kyriosdata/db/wiki/Instalador) para instalação do HealthDB.
 - [Interface com o usuário](https://github.com/kyriosdata/db/wiki/Interface-com-o-usu%C3%A1rio)
 - [Relatórios](https://github.com/kyriosdata/db/wiki/Relat%C3%B3rios)
 - [ResultSet](https://github.com/kyriosdata/db/wiki/ResultSet)
