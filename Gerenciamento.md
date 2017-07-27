@@ -1,3 +1,9 @@
+## Contexto
+Documenta ações de gerenciamento do projeto. 
+
+### Plano de comunicação
+A equipe do projeto deverá receber, com frequência a ser determinada posteriormente, relatórios sobre a evolução do projeto. 
+
 ### Tópicos
 - [Documentação](https://github.com/kyriosdata/db/wiki/Documenta%C3%A7%C3%A3o)
 - [Governança](https://github.com/kyriosdata/db/wiki/Governan%C3%A7a-HealthDB)
