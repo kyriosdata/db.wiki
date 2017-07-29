@@ -14,14 +14,14 @@ A análise semântica faz uso de informações sobre arquétipos e, em consequê
 
 Definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que realiza a conversão de AQL para BAQL. 
 
-## Principais requisitos
-- R1. Erros léxicos e sintáticos resultam em código de erro específico.
-- R2. Análise semântica deve incluir:
+## Orientações para o projeto
+- Deve ser produzido aplicativo de linha de comandos **aqlc** (AQL compiler).
+- Deve ser produzida tabela de códigos bem-definida de erros léxicos e sintáticos.
+- Análise semântica deve incluir:
   - Verificação da existência de arquétipos no catálogo do HealthDB.
   - Validar _paths_ referenciados.
   - Verificação de uso consistente dos tipos de atributos.
-- R3. Código em RI gerado é considerado correto da perspectiva léxica e sintática. Isso significa que o Compilador RI não precisa realizar verificações correspondentes. 
-- R4. Código RI e HML possivelmente é código binário (visando eficiência) com representação textual para facilitar a verificação.
+- Código em BAQL possivelmente é código binário (visando eficiência) com representação textual para facilitar a verificação humana.
 
 #### Links relevantes
 - [Antlr](http://www.antlr.org/)
