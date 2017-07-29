@@ -1,4 +1,4 @@
-### Contexto
+## Contexto
 
 [AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html) (Archetype Query Language) é a linguagem de consulta  empregada para requisitar informações de saúde ao HealthDB, independente do esquema empregado para armazenamento dos dados correspondentes. 
 
@@ -10,16 +10,16 @@ Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
 
 A análise semântica faz uso de informações sobre arquétipos e, em consequência, consulta o _Metadata Manager_.
 
-### Objetivo
+## Objetivo
 
 Definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que realiza a conversão de AQL para BAQL. 
 
-#### Requisitos
+## Principais requisitos
 - R1. Erros léxicos e sintáticos resultam em código de erro específico.
 - R2. Análise semântica deve incluir:
- - Verificação da existência de arquétipos no catálogo do HealthDB.
- - Validar _paths_ referenciados.
- - Verificação de uso consistente dos tipos de atributos.
+  - Verificação da existência de arquétipos no catálogo do HealthDB.
+  - Validar _paths_ referenciados.
+  - Verificação de uso consistente dos tipos de atributos.
 - R3. Código em RI gerado é considerado correto da perspectiva léxica e sintática. Isso significa que o Compilador RI não precisa realizar verificações correspondentes. 
 - R4. Código RI e HML possivelmente é código binário (visando eficiência) com representação textual para facilitar a verificação.
 
