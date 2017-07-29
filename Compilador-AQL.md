@@ -12,7 +12,7 @@ A análise semântica faz uso de informações sobre arquétipos e, em consequê
 
 ### Objetivo
 
-O presente projeto visa definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que recebe sentença em AQL e produz a BAQL correspondente. 
+Definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que realiza a conversão de AQL para BAQL. 
 
 #### Requisitos
 - R1. Erros léxicos e sintáticos resultam em código de erro específico.
