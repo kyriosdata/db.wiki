@@ -6,7 +6,7 @@ Antes que uma sentença em AQL possa ser executada é necessário analisá-la si
 
 Os módulos que compõem o AQL Compiler são ilustrados na figura abaixo.
 
-![hdb-aql-compiler](https://cloud.githubusercontent.com/assets/1735792/26277993/4635d73c-3d68-11e7-9c61-e9db30af5a14.png)
+![hdb-aql-compiler](https://user-images.githubusercontent.com/1735792/28744788-be309256-743e-11e7-9e0c-95f57bd76855.png)
 
 A análise semântica faz uso de informações sobre arquétipos e, em consequência, consulta o _Metadata Manager_.
 
