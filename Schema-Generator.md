@@ -1,7 +1,7 @@
 ### Contexto
-Um arquétipo (ADL) é interpretado pelo HealthDB como um esquema lógico dos dados. Naturalmente, para que dados correspondentes possam ser armazenados e posteriormente recuperados é necessário converter um arquétipo (esquema lógico) em um esquema físico correspondente (atribuição do Schema Generator). 
+Um arquétipo (ADL) é interpretado pelo HealthDB como um esquema lógico de dados. Naturalmente, para que dados correspondentes possam ser armazenados e posteriormente recuperados é necessário propor um esquema físico correspondente ao esquema lógico definido pelo arquétipo (atribuição do Schema Generator). 
 
-O Schema Generator não faz uso de AQL diretamente, mas do formato BADL, produzido pelo [AQL Compiler](Compilador-ADL). Adicionalmente é necessário criar metadados que serão empregados para o gerador de consultas baseadas no esquema gerado por esse componente. 
+O Schema Generator não faz uso de ADL diretamente, mas do formato BADL, produzido pelo [ADL Compiler](Compilador-ADL) e produz metadados que serão empregados pela execução de consultas em AQL.  
 
 O [email](http://lists.openehr.org/pipermail/openehr-technical_lists.openehr.org/2007-November/003133.html) abaixo, extraído das listas de discussão do openEHR fornece informações sobre o assunto:
 
