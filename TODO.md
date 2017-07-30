@@ -1,3 +1,4 @@
+- Java para executável? [Como?](https://www.excelsior-usa.com/articles/java-to-exe.html)
 - Transformar java cídigo em um único aplicativo para ser executado [aqui](https://stackoverflow.com/questions/147181/how-can-i-convert-my-java-program-to-an-exe-file). Útil para aqlc, adlc??
 - [Excelsior](https://www.excelsiorjet.com/) é free para open-source. Empacota e protege código como um executável.
 - [CockroachDB](https://github.com/cockroachdb/cockroach)
