@@ -1,3 +1,4 @@
+- [Excelsior](https://www.excelsiorjet.com/) é free para open-source. Empacota e protege código como um executável.
 - [CockroachDB](https://github.com/cockroachdb/cockroach)
 - Qual a unidade mais próxima é uma informação que pode ser obtida do CNES. Também uma oportunidade de trabalho.
 - WiredTiger é uma alternativa para a máquina de armazenamento (engine storage). 
