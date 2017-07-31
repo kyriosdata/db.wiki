@@ -9,9 +9,10 @@ Definir a "linguagem de máquina do HealthDB". Essa linguagem deve possuir uma r
 - Idealmente não deve favorecer nenhum mecanismo específico de armazenamento.
 
 #### Funções
-- ``scan <what> <criteria> <do>``
-- ``create <archetype>``
+- ``convert <data> to <format>``
 - ``insert <data> at <id>``
+- ``scan <what> <criteria> <do>``
+- ``import <archetype>``
 - ``select block <id>``
 - ``ehr all | <id-set>`` (seleciona o domínio de registros a ser considerado)
 - `` archetype <id>`` (seleciona o arquétipo identificado)
