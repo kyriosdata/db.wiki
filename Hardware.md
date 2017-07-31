@@ -1,5 +1,5 @@
 ### Contexto
-O uso da informática depende de investimento, sendo hardware um deles. Reduzir a demanda por hardware torna-se relevante para contribuir positivamente com a relação custo/benefício da informatização pretendida. 
+Hardware é um dos custos em um investimento de informatização. Reduzir tal custo torna-se relevante para contribuir positivamente com a relação custo/benefício da informatização pretendida. 
 
 ### Objetivo
 Identificar hardware de "baixo custo" no qual é possível executar o HealthDB. 
