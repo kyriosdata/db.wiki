@@ -1,12 +1,12 @@
-### Objetivo
-As unidades de atendimento ambulatorial básico são numerosas e, em consequência, qualquer investimento em TI para "informatizá-las" significa recursos financeiros significativos. O objetivo desse projeto é definir um "hardware de baixo custo", o que exige "balanceamento com os recursos oferecidos", para uma configuração de referência a ser utilizada pelo HealthDB. 
+### Contexto
+O uso da informática depende de investimento, sendo hardware um deles. Reduzir a demanda por hardware torna-se relevante para contribuir positivamente com a relação custo/benefício da informatização pretendida. 
 
-O principal impacto esperado dessa definição é um conjunto de possíveis restrições para eventual software que se diz apto a ser executado em tal configuração de baixo desempenho, mas acessível economicamente. A configuração a ser definida deve estar baseada na Plataforma Galileo, ou seja, a configuração deverá indicar onde a Plataforma Galileo ultrapassa os requisitos esperados ou onde essa Plataforma deve ser estendida para atingir a configuração definida. Uma prova de conceito deverá fornecer indicadores de como a Plataforma Galileo se comporta para essa finalidade.
+### Objetivo
+Identificar hardware de "baixo custo" no qual é possível executar o HealthDB. 
 
 ### Perguntas relevantes
 As perguntas abaixo estabelecem um contexto para a definição da configuração de referência:
-- Qual o hardware de "baixo custo" e adequado para executar o healthdb, inclusive clientes? Deve ser claro que um computador "recente" é suficiente, contudo, uma plataforma de baixo custo baseada em Arduino, por exemplo, é viável?
-- Quais os hardwares que deveríamos ter como foco?
+- Qual o hardware de "baixo custo" e adequado para executar o healthdb, inclusive clientes? Uma plataforma de baixo custo baseada em Arduino, Raspberry Pi, Intel Galileo, por exemplo, é viável?
 - Qual a capacidade desse hardware? O que ele deve oferecer como mínimo?
 - Quais as restrições que impões sobre o software?
 - Quais os dispositivos de comunicação (hubs, roteadores,)? Qual a configuração deles?
