@@ -1,4 +1,4 @@
-A Storage Layer é a camada que implementa a [Storage Engine Interface](https://github.com/kyriosdata/db/wiki/Storage-Engine-Interface). Convém observar que, embora a figura abaixo sugere três implementações dessa interface, em verdade apenas uma é utilizada em tempo de execução e, naturalmente, podem existir variantes para uma implementação baseada em um banco de dados SQL, por exemplo. 
+A Storage Layer é a camada que implementa a [Storage Engine Interface](https://github.com/kyriosdata/db/wiki/Storage-Engine-Interface). Convém observar que, embora a figura abaixo sugere três implementações dessa interface, apenas uma é suficiente. Os três módulos são úteis para refletir uma característica da arquitetura que admite variantes. 
 
 ![hdb-layer-storage](https://user-images.githubusercontent.com/1735792/28802261-faf07e60-762b-11e7-8ca3-8cbc6c9117b0.png)
 
