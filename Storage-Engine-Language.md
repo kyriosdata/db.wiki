@@ -13,6 +13,7 @@ Definir a "linguagem de máquina do HealthDB". Essa linguagem deve possuir uma r
 - ``insert <data> at <id>``
 - ``scan <what> <criteria> <do>``
 - ``import <archetype>``
+- ``projection <paths>``
 - ``selection <criteria>``
 - ``ehr all | <id-set>`` (seleciona o domínio de registros a ser considerado)
 - `` archetype <id>`` (seleciona o arquétipo identificado)
