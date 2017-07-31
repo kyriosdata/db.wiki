@@ -1,4 +1,5 @@
 A arquitetura do HealthDB está organizada em visões:
+- [Visão funcional](Visão-funcional)
 - [Visão de camadas](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-de-camadas) - Define os principais módulos e a organização deles em camadas.
 - [Visão de _tiers_](https://github.com/kyriosdata/db/wiki/Vis%C3%A3o-de-Tiers)
 
