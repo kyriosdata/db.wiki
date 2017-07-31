@@ -1,5 +1,5 @@
 ### Contexto
-O HealthDB depende de processos e ferramentas, dentre outros, que precisam estar disponíveis e acessíveis à equipe executora do projeto. O presente documento registra decisões e questões relevantes à infraestrutura para execução do projeto HealthDB.
+O HealthDB depende de processos e ferramentas, dentre outros, que precisam estar disponíveis e acessíveis à equipe executora do projeto. O presente documento registra decisões e questões relevantes à infraestrutura para execução do projeto HealthDB, inclusive requisitos de sistema ([hardware](Hardware)).
 
 ### Módulos
 - Controle de versões, gerenciamento de requisitos e do projeto (Github)
