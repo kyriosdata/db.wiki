@@ -20,4 +20,7 @@ Definir a "linguagem de máquina do HealthDB". Essa linguagem deve possuir uma r
 - ``projection <paths>``
 - ``selection <criteria>``
 - ``ehr all | <id-set>`` (seleciona o domínio de registros a ser considerado)
+
+### Arquétipos
+Faz sentido operações com arquétipos (em vez de baseadas em) na Storage Layer?
 - `` archetype <id>`` (seleciona o arquétipo identificado)
