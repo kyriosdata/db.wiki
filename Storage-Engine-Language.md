@@ -13,6 +13,6 @@ Definir a "linguagem de máquina do HealthDB". Essa linguagem deve possuir uma r
 - ``create <archetype>``
 - ``store <x> as <id>``
 - ``select block <id>``
-- ``ehr <id>`` (seleciona o EHR identificado)
+- ``ehr all | <id-set>`` (seleciona o domínio de registros a ser considerado)
 - `` archetype <id>`` (seleciona o arquétipo identificado)
 - ``criteria <criterio>``
