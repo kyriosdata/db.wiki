@@ -1,5 +1,5 @@
 ### Contexto
-Hardware é um dos custos em um investimento de informatização. Reduzir tal custo torna-se relevante para contribuir positivamente com a relação custo/benefício da informatização pretendida. 
+Hardware é um dos possíveis investimentos de informatização a ser reduzido com o propósito de se obter uma relação custo/benefício satisfatória. 
 
 ### Objetivo
 Identificar hardware de "baixo custo" no qual é possível executar o HealthDB. 
