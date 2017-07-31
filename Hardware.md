@@ -2,7 +2,7 @@
 Hardware é um dos possíveis investimentos de informatização a ser reduzido com o propósito de se obter uma relação custo/benefício satisfatória. 
 
 ### Objetivo
-Identificar hardware de "baixo custo" no qual é possível executar o HealthDB. 
+Identificar hardware de "baixo custo" no qual é possível executar o HealthDB. A identificação desse hardware faz parte dos requisitos do sistema (configuração mínima). 
 
 ### Perguntas relevantes
 As perguntas abaixo estabelecem um contexto para a definição da configuração de referência:
