@@ -8,9 +8,13 @@ Definir a "linguagem de máquina do HealthDB". Essa linguagem deve possuir uma r
 - Facilidade de compreensão e uso.
 - Idealmente não deve favorecer nenhum mecanismo específico de armazenamento.
 
-#### Funções
-- ``convert <data> to <format>``
-- ``insert <data> at <id>``
+## Funções
+
+### Dados
+- ``convert <id-data> to <format>``
+- ``insert <id-data> at <id-ehr>``
+
+### Outras
 - ``scan <what> <criteria> <do>``
 - ``import <archetype>``
 - ``projection <paths>``
