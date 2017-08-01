@@ -25,6 +25,7 @@ As perguntas abaixo estabelecem um contexto para a definição da configuração
 - [Particle.io](https://www.particle.io/)
 - [NanoPi](http://www.nanopi.org/)
 - [Odroid](http://www.hardkernel.com/main/main.php)
+- Comparison of Single Board Computers ([SBC](https://en.wikipedia.org/wiki/Comparison_of_single-board_computers)).
 
 ### Metodologia
 - Identificação de hardware de "baixo custo" ([aqui](https://docs.google.com/spreadsheets/d/1BSmOIO-MtsCLOBHnb5celwsZfJc0naPeQnReJ_hgF3o/edit?usp=sharing)). Inclui "placa", cartão de memória (Micro SD), display (13'' ?) e outros. Há dois tipos básicos de hardware: (a) cliente (diretamente empregado por profissional de saúde) e (b) servidor (empregado por administrador, profissional de saúde não interage com esse hardware).
