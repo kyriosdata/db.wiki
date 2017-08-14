@@ -15,8 +15,8 @@ Além da análise da documentação acima, o que deverá incluir a identificaç�
 - http://www.mkdocs.org/
 
 #### Tarefas
-1. Seção descrevendo critérios para seleção dos SGBDs "similares". A escolha aqui é pelo SGBD, não é pela estratégia adotada para a documentação do SGBD.
-1. Seção documentando, de forma resumida, cada um dos SGBDs selecionados: principais características.
-1. Análise da documentação de sistemas similares ao HealthDB. Seleção de uma estratégia de documentação de um dos SGBDs. Teremos que criar para tal uma tabela onde iremos nas linhas colocar os SGBDs e nas colunas os critérios relevantes, que serão atendidos ou não por cada SGBD. 
+1. Descrever os critérios para seleção dos SGBDs "similares". A escolha aqui é pelo SGBD, não é pela estratégia adotada pelo SGBD para a documentação.
+1. Documentar, de forma resumida (1 ou 2 parágrafos), cada um dos SGBDs selecionados: principais características.
+1. Analisar a documentação de sistemas similares ao HealthDB. Criar uma tabela na qual o resultado dessa análise será registrado. A tabela deve conter nas linhas os SGBDs e nas colunas os critérios relevantes, que serão atendidos ou não por cada SGBD. 
 - Proposta de documentação para o HealthDB baseada na análise de documentação de projetos similares (citados acima). A proposta deverá considerar os critérios cuja identificação também faz parte do projeto.
 - Uso da estratégia de documentação adotada para parte da documentação do HealthDB.
