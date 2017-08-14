@@ -14,7 +14,7 @@ Além da análise da documentação acima, o que deverá incluir a identificaç�
 - https://github.com/lord/slate
 - http://www.mkdocs.org/
 
-#### Entregáveis
+#### Tarefas
 1. Seção descrevendo critérios para seleção dos SGBDs "similares". A escolha aqui é pelo SGBD, não é pela estratégia adotada para a documentação do SGBD.
 1. Seção documentando, de forma resumida, cada um dos SGBDs selecionados: principais características.
 1. Análise da documentação de sistemas similares ao HealthDB. Seleção de uma estratégia de documentação de um dos SGBDs. Teremos que criar para tal uma tabela onde iremos nas linhas colocar os SGBDs e nas colunas os critérios relevantes, que serão atendidos ou não por cada SGBD. 
