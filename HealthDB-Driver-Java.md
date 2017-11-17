@@ -6,6 +6,7 @@ Implementação da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB
 - Para [compreender](http://florindragu.com/2015/10/netty-based-frameworks-comparison/) o problema.
 - [ReactiveX](http://reactivex.io/) sugestão Thoughtworks.
 - [Netty](http://netty.io/)
+- [Ratpack](https://ratpack.io/)
 - [Socket Programming in Java](http://www.javaworld.com/article/2853780/core-java/socket-programming-for-scalable-systems.html)
 - [Outra explanação](http://crunchify.com/java-nio-non-blocking-io-with-server-client-example-java-nio-bytebuffer-and-channels-selector-java-nio-vs-io/)
 - [Examples Socket](http://cs.lmu.edu/~ray/notes/javanetexamples/)
