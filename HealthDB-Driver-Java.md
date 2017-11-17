@@ -3,6 +3,8 @@ Implementação da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB
 
 
 #### Links relevantes para Java
+- [ReactiveX](http://reactivex.io/) sugestão Thoughtworks.
+- [Netty](http://netty.io/)
 - [Socket Programming in Java](http://www.javaworld.com/article/2853780/core-java/socket-programming-for-scalable-systems.html)
 - [Outra explanação](http://crunchify.com/java-nio-non-blocking-io-with-server-client-example-java-nio-bytebuffer-and-channels-selector-java-nio-vs-io/)
 - [Examples Socket](http://cs.lmu.edu/~ray/notes/javanetexamples/)
@@ -10,7 +12,6 @@ Implementação da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB
 - [QuickServer](http://www.quickserver.org/)
 - [CoralReactor](http://www.coralblocks.com/index.php/category/coralreactor/) fastest library
 - Analisar estratégias empregadas em cenários semelhantes ([EventStore](https://github.com/EventStore/EventStore)).
-- [Netty](http://netty.io/)
 - [Spray](http://spray.io/)
 - [Grizzly](https://grizzly.java.net/)
 - [Vert.x](http://vertx.io/)
