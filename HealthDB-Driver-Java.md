@@ -3,6 +3,7 @@ Implementação da [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB
 
 
 #### Links relevantes para Java
+- Para [compreender](http://florindragu.com/2015/10/netty-based-frameworks-comparison/) o problema.
 - [ReactiveX](http://reactivex.io/) sugestão Thoughtworks.
 - [Netty](http://netty.io/)
 - [Socket Programming in Java](http://www.javaworld.com/article/2853780/core-java/socket-programming-for-scalable-systems.html)
