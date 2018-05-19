@@ -17,3 +17,4 @@ Definir o formato BADL (_Binary ADL_) e construir o compilador ADL, que converte
 
 ## Links relevantes
 - [Archie](https://github.com/openehr/archie)
+- [ADL2](https://github.com/openEHR/adl2-core/)
