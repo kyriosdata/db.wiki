@@ -8,7 +8,7 @@ A execução dessas análises e a geração da representação interna é respon
 
 ## Objetivo
 
-Definir o formato BADL (_Binary ADL_) e construir o compilador ADL, que converte arquétipo em ADL no correspondente BADL. 
+Definir o formato BADL (_Binary ADL_) e construir o compilador ADL, que converte a definição de um arquétipo registrado em ADL no correspondente código em BADL. 
 
 ## Orientações para o projeto
 - Deve ser produzido o aplicativo **adlc** (ADL compiler). 
