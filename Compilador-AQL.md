@@ -24,6 +24,7 @@ Definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que real
 - Código em BAQL é código otimizado para processamento e, possivelmente, não adequado para consumo humano.
 
 #### Links relevantes
+- [AQL Ethercis](https://github.com/ethercis/ehrservice/tree/remote-github/aql-processor)
 - [Antlr](http://www.antlr.org/)
 - [JavaCC](http://javacc.org/)
 - [SableCC](http://www.sablecc.org/)
