@@ -14,3 +14,6 @@ Definir o formato BADL (_Binary ADL_) e construir o compilador ADL, que converte
 - Deve ser produzido o aplicativo **adlc** (ADL compiler). 
 - A definição da representação interna deve "otimizar" o consumo de instruções.
 - Deve existir um mecanismo que permita o consumo de BADL para facilitar verificações (possivelmente uma versão textual). 
+
+## Links relevantes
+- [Archie](https://github.com/openehr/archie)
