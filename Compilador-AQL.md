@@ -25,6 +25,7 @@ Definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que real
 
 #### Links relevantes
 - [AQL Ethercis](https://github.com/ethercis/ehrservice/tree/remote-github/aql-processor)
+- [openEHR Java libs](https://github.com/openEHR/java-libs/)
 
 #### Ferramentas
 - [Antlr](http://www.antlr.org/)
