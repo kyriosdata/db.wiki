@@ -21,7 +21,7 @@ Definir o formato BAQL (_Binary AQL_) e a construção do AQL Compiler, que real
   - Verificação da existência de arquétipos no catálogo do HealthDB.
   - Validar _paths_ referenciados.
   - Verificação de uso consistente dos tipos de atributos.
-- Código em BAQL possivelmente é código binário (visando eficiência) com representação textual para facilitar a verificação humana.
+- Código em BAQL é código otimizado para processamento e, possivelmente, não adequado para consumo humano.
 
 #### Links relevantes
 - [Antlr](http://www.antlr.org/)
