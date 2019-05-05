@@ -5,7 +5,7 @@
 ##### Definir o HealthDB
 O contrato bem-definido entre o HealthDB e o mundo exterior (ou clientes) é caracterizado com precisão por duas linguagens: _Archetype Definition Language_ ([ADL](http://openehr.org/releases/AM/latest/docs/ADL2/ADL2.html)) e _Archetype Query Language_ ([AQL](http://openehr.org/releases/QUERY/latest/docs/AQL/AQL.html)). 
 
-A ADL é uma linguagem empregada para definir formalmente informação em saúde. Quando se usa a ADL, o escopo da informação em saúde é um conceito em saúde, por exemplo, pressão arterial, e o resultado do registro das informações pertinentes à pressão arterial é um arquétipo. Por outro lado, a AQL é a linguagem empregada para realizar operações de consulta sobre informações em saúde registradas por meio de arquétipos, ou seja, por meio da ADL.   
+A ADL é uma linguagem empregada para definir formalmente a estrutura de informação em saúde. Quando se usa a ADL, o que se expressa nesta linguagem é um conceito em saúde, em particular, a estrutura rigorosa para registrar um conceito, o que é denominado de arquétipo. Por outro lado, a AQL é a linguagem empregada para registrar consultas sobre informações em saúde baseadas em arquétipos, ou seja, por meio da ADL.   
 
 O HealthDB oferece serviços para a definição de informações em saúde por meio de arquétipos (registrados na linguagem ADL), armazenamento de informação em saúde em conformidade com arquétipos e, consulta das informações registradas por meio da linguagem de consulta AQL. 
 
