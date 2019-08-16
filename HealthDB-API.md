@@ -14,7 +14,7 @@ A _HealthDB API_ pode se beneficiar, para sua definição, de APIs como [JDBC](h
 O uso de JDBC pode é atrativo para desenvolvedores Java que já escrevem código para interagir com bancos relacionais.
 Em tempo, existem várias implementações de JDBC que interagem com ferramentas que não são bancos relacionais, por exemplo [Datadotworld](https://github.com/datadotworld/dw-jdbc), [Neo4j](https://github.com/neo4j-contrib/neo4j-jdbc), [Lucene](https://github.com/bbejeck/nosql-jdbc-driver) e [JDBC for Mongo](https://github.com/erh/mongo-jdbc), dentre outras.
 
-O desafio aqui é oferecer um mapeamento "limpo" entre dados em conformidade com arquétipos (árvore) e tabelas. Um bom ponto de partida é o artigo _SQL Abstraction for NoSQL Databases_ ([Cdata](https://www.cdata.com/resources/sqltonosql/)).
+O desafio aqui é oferecer um mapeamento "limpo" entre dados em conformidade com arquétipos (árvore) e tabelas. Um bom ponto de partida é o artigo _SQL Abstraction for NoSQL Databases_ ([Cdata](https://www.cdata.com/resources/sqltonosql/)), além do livro _Bridging Relational and NoSQL Databases_ ([Amazon](https://www.amazon.com/Bridging-Relational-Databases-Advances-Management/dp/1522533850)).
 
 #### Componentes
 
