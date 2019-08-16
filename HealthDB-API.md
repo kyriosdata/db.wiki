@@ -4,11 +4,7 @@ A HealthDB API, essencialmente, permite que um Cliente se identifique, estabele�
 
 #### Ilustração 
 
-Conforme ilustrado no diagrama abaixo, um Cliente faz uso da interface _HealthDB API_, independente da implementação HealthDB Driver. No lado do HealdhDB, o módulo que recebe e reage às requisições do HealthDB Driver é o módulo HealthDB Driver Server.
-
-**Não é obrigatório o uso de Java para acesso ao HealthDB**. Oferecer acesso por meio de outra linguagem é oferecer uma implementação do protocolo de interação, na linguagem desejada, conforme o diagrama abaixo ilustra. Isso significa a interface _HealthDB API_ e a correspondente implementação _HealthDB Driver_. Observe que o _HealthDB API Server_ não se altera. 
-
-Facilitar o uso do HealthDB por clientes em várias linguagens de programação, de forma nativa, significa definir um protocolo que "facilite" a correspondente implementação. 
+Conforme ilustrado o diagrama abaixo, um Cliente faz uso da interface _HealthDB API_, independente da implementação HealthDB Driver que, de fato, juntamente com o HealthDB Driver Server, implementa o protocolo de comunicação com o HealthDB.
 
 ![hdb-client-api-general](https://cloud.githubusercontent.com/assets/1735792/22630126/0687140e-ebdb-11e6-89d9-6a6ccd35af01.png)
 
