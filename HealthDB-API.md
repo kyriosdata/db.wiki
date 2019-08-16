@@ -12,7 +12,7 @@ Conforme o diagrama abaixo, um Cliente faz uso da interface _HealthDB API_, inde
 A _HealthDB API_ pode se beneficiar, para sua definição, de APIs como [JDBC](https://www.oracle.com/technetwork/java/overview-141217.html), por exemplo, assim como se inspirar nos recursos oferecidos pela [EHR API](https://specifications.openehr.org/releases/ITS-REST/latest/ehr.html). 
 
 O uso de JDBC pode é atrativo para desenvolvedores Java que já escrevem código para interagir com bancos relacionais.
-Em tempo, existem várias implementações de JDBC que interagem com ferramentas que não são bancos relacionais, por exemplo [Datadotworld](https://github.com/datadotworld/dw-jdbc), [Neo4j](https://github.com/neo4j-contrib/neo4j-jdbc) e [JDBC for Mongo](https://github.com/erh/mongo-jdbc), dentre outras.
+Em tempo, existem várias implementações de JDBC que interagem com ferramentas que não são bancos relacionais, por exemplo [Datadotworld](https://github.com/datadotworld/dw-jdbc), [Neo4j](https://github.com/neo4j-contrib/neo4j-jdbc), [Lucene](https://github.com/bbejeck/nosql-jdbc-driver) e [JDBC for Mongo](https://github.com/erh/mongo-jdbc), dentre outras.
 
 O desafio aqui é oferecer um mapeamento "limpo" entre dados em conformidade com arquétipos (árvore) e tabelas.
 
