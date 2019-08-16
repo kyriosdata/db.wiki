@@ -1,4 +1,6 @@
-A _Client layer_ é uma das camadas do HealthDB ([Visão de camadas](Visão-de-camadas)). A _Client layer_ compreende vários módulos. O principal módulo é a especificação do protocolo HealthDB (no centro da figura abaixo). Observe que cinco módulos dependem dessa especificação: a interface [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API) em JavaScript e a implementação do driver correspondente; a interface [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API) em Java e a correspondente implementação e, por fim, a implementação da HealthDB API no lado do servidor. 
+A _Client layer_ é uma das camadas do HealthDB ([Visão de camadas](Visão-de-camadas)). A _Client layer_ compreende vários módulos, todos eles dependentes do protocolo HealthDB (no centro da figura abaixo). Este protocolo estabelece como um cliente de software se conecta com o HealthDB. 
+
+Observe que cinco módulos dependem do protocolo HealthDB: a interface [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API) em JavaScript e a implementação do driver correspondente; a interface [HealthDB API](https://github.com/kyriosdata/db/wiki/HealthDB-API) em Java e a correspondente implementação e, por fim, a implementação da HealthDB API no lado do servidor. 
 
 ![hdb-layer-client](https://cloud.githubusercontent.com/assets/1735792/24046211/8db1e442-0b00-11e7-9243-c9a6c275a234.png)
 
