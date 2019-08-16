@@ -4,7 +4,7 @@ A HealthDB API, essencialmente, permite que um Cliente se identifique, estabele�
 
 #### Ilustração 
 
-Conforme o diagrama abaixo, um Cliente faz uso da interface _HealthDB API_, independente da implementação HealthDB Driver que, de fato, juntamente com o HealthDB Driver Server, implementa o protocolo de comunicação com o HealthDB.
+Conforme o diagrama abaixo, um Cliente faz uso da interface _HealthDB API_, independente da implementação _HealthDB Driver_ que, de fato, juntamente com o _HealthDB API Server_, implementa o protocolo de comunicação com o HealthDB.
 
 ![hdb-client-api-general](https://cloud.githubusercontent.com/assets/1735792/22630126/0687140e-ebdb-11e6-89d9-6a6ccd35af01.png)
 
