@@ -2,7 +2,7 @@
 
 O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Essa API é o único meio de conexão com o HealthDB. Ou seja, a HealthDB API encapsula a comunicação entre um Cliente e uma instância do HealthDB. Uma possível estratégia para essa comunicação pode se inspirar no [openEHR EHR REST API](http://openehr.org/releases/ITS/latest/ehr_restapi.html). 
 
-Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, de fato, possivelmente localizado em outro continente. A _HealthDB API_ encapsula as operações necessárias para essa comunicação, qualquer que seja a estratégia empregada para implementá-la. 
+Um cliente (software) em execução em dado processo usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, não necessariamente no mesmo computador, possivelmente em outro continente. A _HealthDB API_ encapsula as operações necessárias para essa comunicação, qualquer que seja a estratégia empregada para implementá-la. 
 
 Conforme ilustrado no diagrama abaixo, um Cliente (Java) faz uso da interface _HealthDB API_ (versão Java), independente da implementação HealthDB Driver (versão Java). O diagrama ainda inclui os principais instrumentos empregados pelo Cliente para interação com o HealthDB, a classe _Work_, que representa um trabalho a ser submetido para execução pelo HealthDB, e a classe _ResultSet_, cuja instância recebida oferece acesso aos dados propriamente ditos correspondentes à requisição submetida. 
 
