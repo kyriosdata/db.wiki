@@ -1,6 +1,6 @@
 O HealthDB oferece seus serviços por meio de uma API (_Application Programming Interface_). Essa API é o único meio de conexão com o HealthDB. Ou seja, a interação entre Cliente (software) e HealthDB está definida na HealthDB API. Em geral, um cliente, em execução em dado processo, usa essa API para requisitar a realização de operações pelo HealthDB, executado em processo distinto, possivelmente em outro computador de uma rede. 
 
-A HealthDB API, essencialmente, permite que um Cliente se identifique e estabeleça uma conexão com o HealthDB, caso devidamente autorizado o acesso a uma determinada base de dados e, uma vez criada a conexão, possa submeter requisições em AQL e receber, como resposta, os dados requisitados. 
+A HealthDB API, essencialmente, permite que um Cliente se identifique, estabeleça uma conexão com o HealthDB caso devidamente autorizado e, uma vez criada a conexão, possa submeter requisições em AQL e receber, como resposta, os dados requisitados. 
 
 Conforme ilustrado no diagrama abaixo, um Cliente (Java) faz uso da interface _HealthDB API_ (versão Java), independente da implementação HealthDB Driver (versão Java). O diagrama ainda inclui os principais instrumentos empregados pelo Cliente para interação com o HealthDB, a classe _Work_, que representa um trabalho a ser submetido para execução pelo HealthDB, e a classe _ResultSet_, cuja instância recebida oferece acesso aos dados propriamente ditos correspondentes à requisição submetida. 
 
