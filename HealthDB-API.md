@@ -9,7 +9,7 @@ Conforme o diagrama abaixo, um Cliente faz uso da interface _HealthDB API_, inde
 ![hdb-client-api-general](https://cloud.githubusercontent.com/assets/1735792/22630126/0687140e-ebdb-11e6-89d9-6a6ccd35af01.png)
 
 #### Design da HealthDB API
-A _HealthDB API_ pode se beneficiar, para sua definição, de APIs como [JDBC](https://www.oracle.com/technetwork/java/overview-141217.html), por exemplo, assim como se inspirar nos recursos oferecidos pela [EHR API](https://specifications.openehr.org/releases/ITS-REST/latest/ehr.html).
+A _HealthDB API_ pode se beneficiar, para sua definição, de APIs como [JDBC](https://www.oracle.com/technetwork/java/overview-141217.html), por exemplo, assim como se inspirar nos recursos oferecidos pela [EHR API](https://specifications.openehr.org/releases/ITS-REST/latest/ehr.html). O uso de JDBC pode ser relevante para reutilizar a base de desenvolvedores Java que já fazem uso de JDBC para acesso a dados relacionais. Existem várias implementações de JDBC que interagem com ferramentas que não são bancos relacionais, por exemplo [Datadotworld](https://github.com/datadotworld/dw-jdbc).
 
 #### Componentes
 
