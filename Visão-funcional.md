@@ -1,6 +1,6 @@
 As principais funções que caracterizam o escopo de atuação do HealthDB são ilustradas pelo diagrama de fluxo de dados abaixo.
 
-![visao-funcional](https://user-images.githubusercontent.com/1735792/63167258-20da6b00-c007-11e9-9bdc-4648a8668fb8.png)
+![visao-funcional](https://user-images.githubusercontent.com/1735792/63610696-6b805800-c5b0-11e9-976d-3bdc4051c180.png)
 
 As funções (processos) AQL Compiler, ADL Compiler e Execution Plan Generator, pertencem à camada de negócio ([Domain Layer](Domain-layer)), e são desempenhadas independentemente de como os dados são armazenados. 
 
