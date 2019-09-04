@@ -6,6 +6,7 @@ A arquitetura do HealthDB está organizada em visões:
 ***
  
 ### Links relevantes
+- [Database Internals](https://learning.oreilly.com/library/view/database-internals/9781492040330/) e [Understanding MySQL internals](https://learning.oreilly.com/library/view/database-internals/9781492040330/) são livros relevantes para o escopo do HealthDB.
 - [gRPC](https://grpc.io/) apresenta distribuição (modelo) que parece adequado para o HealthDB (comunicação entre clientes e serviço do HealthDB).
 - [Architectural flaws](https://dzone.com/articles/architectural-flaws-the-enemy-of-software-security?edition=286954&utm_source=Spotlight&utm_medium=email&utm_campaign=security%202017-03-31)
 - Documentação da arquitetura [(Documenting Architecture Decisions)](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) [(exemplos)](https://github.com/npryce/adr-tools/tree/master/doc/adr)
