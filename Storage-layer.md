@@ -11,4 +11,7 @@ A Storage Layer é a camada que implementa a [Storage Engine Interface](https://
 ### Questões pertinentes
 - [Compressão](https://github.com/kyriosdata/db/wiki/Compress%C3%A3o)
 - [Petabytes](https://github.com/kyriosdata/db/wiki/Petabytes-(big-data))
+- Empregar alguma _storage engine_?
+  - [BerkeleyDB](https://www.oracle.com/technical-resources/articles/database/oracle-berkeley-db-storage-layer.html)
+  - [LevelDB](https://github.com/google/leveldb)
 
